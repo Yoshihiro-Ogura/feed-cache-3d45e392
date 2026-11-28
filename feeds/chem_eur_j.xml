@@ -5,6 +5,72 @@
 <link>http://onlinelibrary.wiley.com/rss/journal/10.1002/(ISSN)1521-3765</link>
 <description>Chemistry—A European Journal (mirrored feed)</description>
 <item>
+<title>Design and Synthesis of Low Energy Absorbing and Water‐Processable Isothianaphthene Copolymers for Organic Electronics</title>
+<link>https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/chem.71957?af=R</link>
+<guid>10.1002/chem.71957</guid>
+<pubDate>Fri, 27 Nov 2026 19:55:02 -0800</pubDate>
+<description>&lt;!-- publisher-bridge-image:start --&gt;&lt;p&gt;&lt;a href="https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/chem.71957?af=R"&gt;&lt;img src="https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/299f7a0e-69b5-42ef-986b-44de9739fa57/chem71957-gra-0001-m.png" alt="Graphical abstract" style="max-width:100%;height:auto;" /&gt;&lt;/a&gt;&lt;/p&gt;&lt;!-- publisher-bridge-image:end --&gt;
+&lt;p&gt;We have designed theoretically a polymer absorbing deeper into the red compared to PEDOT as a first step toward the development of more transparent and conductive materials. The original structure incorporating isothianaphthene units has next been synthesized and characterized, confirming the theoretical predictions.
+
+&lt;/p&gt;
+&lt;br/&gt;
+&lt;h2&gt;ABSTRACT&lt;/h2&gt;
+&lt;p&gt;The design, synthesis and characterization of new transparent and conductive π-conjugated polymers is essential for next-generation organic electronic devices. Among these, PEDOT:PSS and its derivatives are good alternatives to conventional ITO electrodes due to their unique combination of high visible-light transmittance and excellent conductivity in the doped state. Aiming to further enhance transparency in the doped state, we provide here a comprehensive investigation toward the development of copolymers absorbing deeper into the near-infrared compared to PEDOT, with the added asset of water-processability, as a first step toward potentially promising materials. By combining state-of-the-art quantum-chemical (TD-)DFT analysis, environmentally friendly synthesis (DHAP) and detailed monomer/polymer characterization, we demonstrate that the newly synthesized P((PS-EDOT)-ITN(COOEt)) and P((PS-ProDOT-ITN(COOEt)) match the main requirements by yielding in thin film a lowest absorption band red shifted by 0.52 and 0.23 eV compared to the prototypical PEDOT chains.&lt;/p&gt;</description>
+</item>
+<item>
+<title>Study of Repetition in a Chan–Evans–Lam Reaction Dataset Using Bayesian Optimization</title>
+<link>https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/chem.71930?af=R</link>
+<guid>10.1002/chem.71930</guid>
+<pubDate>Fri, 27 Nov 2026 19:16:27 -0800</pubDate>
+<description>&lt;!-- publisher-bridge-image:start --&gt;&lt;p&gt;&lt;a href="https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/chem.71930?af=R"&gt;&lt;img src="https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/8c26b9eb-9658-46aa-82af-0ebcd2f63e0f/chem71930-gra-0001-m.png" alt="Graphical abstract" style="max-width:100%;height:auto;" /&gt;&lt;/a&gt;&lt;/p&gt;&lt;!-- publisher-bridge-image:end --&gt;&lt;p&gt;Is triplication worth the cost? Using a Chan–Evans–Lam dataset of over 3500 conditions, we show that under a limited experimental budget, pure exploration finds higher-performing conditions, while repetition improves condition identification. Mandatory triplication significantly restricts search performance, highlighting the importance of matching replication strategy to the aim of the optimization campaign. 
+
+&lt;/p&gt;
+&lt;br/&gt;
+&lt;h2&gt;ABSTRACT&lt;/h2&gt;
+&lt;p&gt;When time and cost constraints limit the experimental budget available for reaction optimization, chemists must decide whether to repeat a reaction to improve confidence in its outcome or use that experiment to explore a new condition. Despite the widespread use of replication in reaction optimization, there is little guidance on when repetition is actually beneficial. Here, we investigate this trade-off using an offline Bayesian optimization framework applied to a Chan–Evans–Lam dataset containing 3541 unique reaction conditions with replicate measurements. A heteroscedastic Gaussian Process was used to compare pure exploration, fixed repeat-share policies, as well as mandatory duplication and triplication, across 30 random seeds and two optimization objectives. Replication did not improve the discovery of high-performing conditions, while mandatory triplication significantly reduced search performance. However, replication substantially improved the reliability of what a campaign reports. Repeated measurements also substantially reduced identification loss, making campaigns more reliable at recognizing the best condition they had encountered. No consistent significant improvement was observed in the true recommended value of the model across distinct replication campaigns. These findings show that different replication strategies offer distinct advantages and disadvantages, which practitioners should consider when designing an optimization campaign according to their experimental goals and available resources.&lt;/p&gt;</description>
+</item>
+<item>
+<title>Organic Borohydrides: Beyond Metal Cations</title>
+<link>https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/chem.71974?af=R</link>
+<guid>10.1002/chem.71974</guid>
+<pubDate>Fri, 27 Nov 2026 19:06:54 -0800</pubDate>
+<description>&lt;!-- publisher-bridge-image:start --&gt;&lt;p&gt;&lt;a href="https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/chem.71974?af=R"&gt;&lt;img src="https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/c127079c-158c-4412-874f-3527e9a74c12/chem71974-gra-0001-m.png" alt="Graphical abstract" style="max-width:100%;height:auto;" /&gt;&lt;/a&gt;&lt;/p&gt;&lt;!-- publisher-bridge-image:end --&gt;
+&lt;p&gt;Replacing conventional metal cations with organic ones unlocks unprecedented electronic control over the borohydride anion. Driven by molecular charge delocalization and directional dihydrogen bonding, organic borohydrides enable improved reactivity in hydrogen storage, green hypergolic propellants, organic and ambient CO&lt;sub&gt;2&lt;/sub&gt; reduction. This perspective highlights these emerging applications while delivering a critical roadmap to overcome persisting stability and recycling challenges.
+
+&lt;/p&gt;
+&lt;br/&gt;
+&lt;h2&gt;ABSTRACT&lt;/h2&gt;
+&lt;p&gt;Metal borohydrides have attracted significant attention for their roles in reduction chemistry, hydrogen storage, solid-state electrolytes, and other energy-related applications. Replacing the metal cation with organic species profoundly alters reactivity and stability, often yielding improved or novel properties owing to the higher electronegativity and tunability of organic cations. This perspective highlights the history and recent progress in organic borohydrides and discusses their primary applications as reducing agents, hydrogen storage materials, and hypergolic fuels. Despite their promising performance, often surpassing that of metal-based analogues, only a limited number of organic borohydrides have been reported to date, with tetrabutylammonium borohydride being the most extensively studied. This work is expected to provide key research directions for the future development of organic borohydrides.&lt;/p&gt;</description>
+</item>
+<item>
+<title>Light‐Harvesting in Large‐Size Benzothiadiazole and Hexaazatrinaphthylene‐Centred Polyphenylene Dendrimers</title>
+<link>https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/chem.71954?af=R</link>
+<guid>10.1002/chem.71954</guid>
+<pubDate>Fri, 27 Nov 2026 19:02:20 -0800</pubDate>
+<description>&lt;!-- publisher-bridge-image:start --&gt;&lt;p&gt;&lt;a href="https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/chem.71954?af=R"&gt;&lt;img src="https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/c17a9100-fa7f-4538-9498-4e548cf2f200/chem71954-gra-0001-m.png" alt="Graphical abstract" style="max-width:100%;height:auto;" /&gt;&lt;/a&gt;&lt;/p&gt;&lt;!-- publisher-bridge-image:end --&gt;
+&lt;p&gt;Polyphenylene dendrimers with either a benzothiadiazole or a hexaazatrinaphthylene core have been synthesized by a divergent approach. For the two series of dendrimers, extraordinary light-harvesting efficiencies have been evidenced as all the light absorbed by the peripheral dendrons is quantitatively transferred to the emissive photoactive central core.
+
+&lt;/p&gt;
+&lt;br/&gt;
+&lt;h2&gt;ABSTRACT&lt;/h2&gt;
+&lt;p&gt;Two series of polyphenylene dendrimers (up to the third generation) featuring either 2,1,3-benzothiadiazole (BTD) or hexaazatrinaphthylene (HATN) cores have been synthesized via iterative Diels–Alder cycloaddition and comprehensively characterized in comparison to smaller analogues. BTD-based dendrimers exhibit extraordinary light-harvesting efficiency (&lt;i&gt;ε&lt;/i&gt;
+&lt;sub&gt;265 nm&lt;/sub&gt; up to 6.25 × 10&lt;sup&gt;5&lt;/sup&gt; M&lt;sup&gt;−1&lt;/sup&gt; cm&lt;sup&gt;−1&lt;/sup&gt;) and high fluorescence quantum yields (64%–87% in dichloromethane solution at 298 K), representing record values for this chromophore class. HATN-based dendrimers display even higher light-harvesting properties with the largest dendrimer displaying an &lt;i&gt;ε&lt;/i&gt;
+&lt;sub&gt;265 nm&lt;/sub&gt; of 2.07 × 10&lt;sup&gt;6&lt;/sup&gt; M&lt;sup&gt;−1&lt;/sup&gt; cm&lt;sup&gt;−1&lt;/sup&gt;. Quantitative energy transfer from peripheral polyphenylene units to the central core has been shown to always occur in every dendrimer. All compounds were also characterized by electrochemical methods showing an increase in the redox gap by increasing the dendrimer generations in both series. DFT calculations correlate this effect with the increase in torsional deformation of the core upon dendrimer expansion. This effect is particularly evident for the HATN-based systems and is also evidenced in small model molecules equipped with bulky substituents.&lt;/p&gt;</description>
+</item>
+<item>
+<title>Catch and Release Multicomponent Approach of a Resin‐Bound Convertible Isonitrile: Access to Peptoids, 2,5‐diketopiperazines, and Macrocycles</title>
+<link>https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/chem.71956?af=R</link>
+<guid>10.1002/chem.71956</guid>
+<pubDate>Fri, 27 Nov 2026 19:00:29 -0800</pubDate>
+<description>&lt;!-- publisher-bridge-image:start --&gt;&lt;p&gt;&lt;a href="https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/chem.71956?af=R"&gt;&lt;img src="https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/54664aa6-75b0-4376-8aa1-56d0e053355a/chem71956-gra-0001-m.png" alt="Graphical abstract" style="max-width:100%;height:auto;" /&gt;&lt;/a&gt;&lt;/p&gt;&lt;!-- publisher-bridge-image:end --&gt;
+&lt;p&gt;A polymer-supported version of 4-isocyano-&lt;i&gt;O&lt;/i&gt;-permethylbutane-1,1,3-triol (IPB) convertible isonitrile was developed and its use as a storable and versatile reagent for the on-resin synthesis of both acyclic peptoids/peptides and heterocyclic moieties explored. This included classical multicomponent reactions such as Ugi-4CRs and Ugi-Smiles reactions, and biologically important heterocycles like 2,5-diketopiperazines. Its use in Ugi-based macrocyclization strategies toward challenging synthetic targets was also investigated.
+
+&lt;/p&gt;
+&lt;br/&gt;
+&lt;h2&gt;ABSTRACT&lt;/h2&gt;
+&lt;p&gt;Convertible isonitriles are very versatile building blocks widening the scope of isonitrile mediated multicomponent reactions (IMCRs) by enabling several post-condensation modifications of highly functionalized backbones. Toward this end, the development of resin-bound versions of convertible isonitriles is the next step for cleaner and more efficient on-resin strategies which pave the way for automated processes, as required for example, in ai-driven automated syntheses. Solid supported 4-isocyanopermethylbutane-1,1,3-triol (IPB) was identified as an ideal candidate for multicomponent catch-and-release access to several different chemotypes, exploiting its enhanced stability and convertibility. The synthesis of solid supported IPB was achieved in an efficient route starting from commercially available 4-benzyloxybenzaldehyde, easily affording the target product in batches up to 24 g. The reagent was then employed to prepare a small collection of acyclic Ugi and Ugi-Smiles products through a straightforward catch and release protocol. Its use in combination with Fmoc-protected amino acids as the carboxylic partners in the multicomponent reaction provided 2,5-diketopiperazines as an example of a medicinally important heterocyclic framework accessible via such solid supported IPB. Finally, it is shown that the reagent can enable clean Ugi-based solid-phase peptide macrocyclizations toward challenging targets, as was demonstrated by the non-optimized synthesis of an eledoisin analog.&lt;/p&gt;</description>
+</item>
+<item>
 <title>Competition Between Aryl CH Hydrogen Bond and Sigma‐Hole Bonds</title>
 <link>https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/chem.71966?af=R</link>
 <guid>10.1002/chem.71966</guid>
@@ -1962,71 +2028,6 @@
 &lt;br/&gt;
 &lt;h2&gt;ABSTRACT&lt;/h2&gt;
 &lt;p&gt;The light-driven, spatially controlled covalent functionalization of single-walled carbon nanotube films requires control over precursor reactivity and irradiation conditions. In this study, chirality-enriched (6,5)-SWCNT films were coated with dibenzoyl peroxide, a diazonium salt, or a diaryliodonium salt and locally irradiated with a focused laser. The post-functionalization Raman mapping revealed an increase in the ID/IG+${{I}_D}/{{I}_{{{G}^ + }}}$ ratio along the laser-written pathways, which is consistent with the spatially confined covalent attachment of precursor-derived functional groups. The degree of functionalization and the spatial definition of the written patterns depended strongly on the precursor system. Laser-triggered covalent functionalization with an excitation wavelength of 457 and 532 nm yielded comparable functionalization-related Raman responses, whereas the response at 633 nm was weaker. This wavelength dependence shows that an exact E&lt;sub&gt;22&lt;/sub&gt; resonance excitation is not required and suggests that nanotube-mediated photoactivation and local heating may both contribute to the reaction. The patterned regions remained detectable after heating to 300°C. These results extend laser-triggered covalent patterning of (6,5)-SWCNT films to chemically distinct radical precursor classes.&lt;/p&gt;</description>
-</item>
-<item>
-<title>Molecular Miniaturization of Carbon–Nitrogen‐Coupled Biphenylmethyl Radicals Enables Efficient Near‐Infrared Electroluminescence</title>
-<link>https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/chem.71927?af=R</link>
-<guid>10.1002/chem.71927</guid>
-<pubDate>Thu, 19 Nov 2026 20:06:03 -0800</pubDate>
-<description>&lt;!-- publisher-bridge-image:start --&gt;&lt;p&gt;&lt;a href="https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/chem.71927?af=R"&gt;&lt;img src="https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/eb5d1672-4d55-49d7-a8a3-a13636a6a4cc/chem71927-gra-0001-m.png" alt="Graphical abstract" style="max-width:100%;height:auto;" /&gt;&lt;/a&gt;&lt;/p&gt;&lt;!-- publisher-bridge-image:end --&gt;
-&lt;p&gt;Molecular miniaturization with compact dimethylaminophenyl units resolves the trade-off between luminescence efficiency and processability in carbon–nitrogen-coupled BTM radicals. The synthesized DMA-PyID-BTM enables vacuum-deposited near-infrared OLEDs at 771 nm with an EQE of 2.7%, offering a practical design for high-performance radical emitters.
-
-&lt;/p&gt;
-&lt;br/&gt;
-&lt;h2&gt;ABSTRACT&lt;/h2&gt;
-&lt;p&gt;Stable luminescent radicals can enable efficient electroluminescence through spin-allowed doublet emission. In particular, carbon–nitrogen-coupled bis(2,4,6-trichlorophenyl)methyl (BTM) radicals have attracted attention as NIR emitters with tunable excited-state properties, and recent donor engineering has resulted in markedly enhanced photoluminescence quantum yields (PLQYs). However, bulky donors inevitably elevate molecular weights and sublimation temperatures, precluding vacuum thermal evaporation and device fabrication. Herein, we report a molecular miniaturization strategy to resolve this efficiency-processability trade-off. By replacing bulky donor moieties with compact 4-(&lt;i&gt;N&lt;/i&gt;,&lt;i&gt;N&lt;/i&gt;-dimethylamino)phenyl groups, two new carbon–nitrogen-coupled radicals, DMA-Cz-BTM and DMA-PyID-BTM, were designed and synthesized. Both radicals retain the favorable excited-state characteristics of donor-substituted BTM systems, including efficient donor–acceptor charge transfer, reduced excited-state structural relaxation, and suppressed nonradiative decay. Consequently, DMA-Cz-BTM and DMA-PyID-BTM exhibit near-infrared (NIR) emission at 756 and 776 nm with PLQYs of 24% and 21%, respectively. Importantly, the reduced molecular weight improves thermal processability and enables vacuum deposition of DMA-PyID-BTM for OLED fabrication. The resulting device achieves near-infrared electroluminescence at 771 nm with a maximum external quantum efficiency of 2.7%. This work establishes molecular miniaturization as an effective strategy to reconcile emission efficiency and device manufacturability, guiding the design of efficient radical emitters and radical OLEDs.&lt;/p&gt;</description>
-</item>
-<item>
-<title>Defluoro–Dechloro Dearomative [5,5]‐Rearrangement–Diels–Alder Cascade Toward Naphthalene Construction</title>
-<link>https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/chem.71950?af=R</link>
-<guid>10.1002/chem.71950</guid>
-<pubDate>Thu, 19 Nov 2026 20:02:52 -0800</pubDate>
-<description>&lt;!-- publisher-bridge-image:start --&gt;&lt;p&gt;&lt;a href="https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/chem.71950?af=R"&gt;&lt;img src="https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/bd4ecd9f-00b0-4b94-b9db-980a170c7bec/chem71950-gra-0001-m.png" alt="Graphical abstract" style="max-width:100%;height:auto;" /&gt;&lt;/a&gt;&lt;/p&gt;&lt;!-- publisher-bridge-image:end --&gt;
-&lt;p&gt;We show that a cascade of dearomative [5,5]-rearrangement, Diels–Alder cyclization, and defluorinative/dechlorinative rearomatization assembles three distinct partners into polysubstituted naphthalenes.
-
-&lt;/p&gt;
-&lt;br/&gt;
-&lt;h2&gt;ABSTRACT&lt;/h2&gt;
-&lt;p&gt;In this study, we report a defluoronative–dechloronative synthesis of naphthalenes enabled by a sequential [5,5]-sigmatropic rear-rangement followed by a Diels–Alder reaction. The [5,5]-rearrangement of fluorinated aryl sulfoxides with β,γ-unsaturated nitriles forms highly unstable dearomatized sulfonium salts, which subsequently undergo Diels–Alder cycloaddition with chlorinated 1,3-diene derivatives. The resulting rearrangement–cycloaddition adducts then experience defluoronative–dechloronative rearomatization to furnish multisubstituted naphthalenes. The efficiency of this sequence depends on two factors: (1) fluorine on aryl sulfoxides ensures high regioselectivity of rearrangement and suppresses premature rearomatiza-tion; (2) chloride on the diene promotes the final aromatization to the desired structures. Moreover, each component of this three‑component process can be flexibly tuned, offering a modular strategy for accessing structurally diverse naphthalene derivatives.&lt;/p&gt;</description>
-</item>
-<item>
-<title>Heteroatom‐Synergistic Modulation of Emission Bandwidth in Multi‐Resonance Thermally Activated Delayed Fluorescence Molecules</title>
-<link>https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/chem.71922?af=R</link>
-<guid>10.1002/chem.71922</guid>
-<pubDate>Wed, 18 Nov 2026 20:58:18 -0800</pubDate>
-<description>&lt;!-- publisher-bridge-image:start --&gt;&lt;p&gt;&lt;a href="https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/chem.71922?af=R"&gt;&lt;img src="https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/4237c6a6-cddd-435e-8733-b7eef7c060a2/chem71922-gra-0001-m.png" alt="Graphical abstract" style="max-width:100%;height:auto;" /&gt;&lt;/a&gt;&lt;/p&gt;&lt;!-- publisher-bridge-image:end --&gt;
-&lt;p&gt;Heteroatom synergy modulates color purity by selectively regulating structural relaxation in two representative MR-TADF series. O→S replacement narrows the emission bandwidth in the B-centered series by restraining bond-length alterations, whereas it broadens the emission bandwidth in the N-centered series through more pronounced dihedral-angle alterations.
-
-&lt;/p&gt;
-&lt;br/&gt;
-&lt;h2&gt;ABSTRACT&lt;/h2&gt;
-&lt;p&gt;Multi-resonance thermally activated delayed fluorescence (MR-TADF) molecules are promising emitters for high-end displays offering narrowband emission with high color purity. This advantage is related to heteroatom-enabled resonance effects that reduce the reorganization energy, an effective descriptor of the full width at half-maximum (FWHM). Here, we elucidate the physicochemical origin of the color purity differences arising from heteroatom synergy in two representative MR-TADF series. In the B-centered MR-TADF molecules, the B-π-S analogues exhibit smaller FWHM (higher color purity) than the corresponding B-π-O analogues, owing to the decreased bond-length (BL) contribution to the reorganization energy. Conversely, in the N-centered MR-TADF molecules, the N-π-S analogues exhibit larger FWHM (lower color purity) than the corresponding N-π-O analogues, which is associated with the increased dihedral-angle (DA) contribution to the reorganization energy. Building on the above insights, we suggest two possible molecular-design approaches to enhance the color purity of MR-TADF molecules: (i) engineering the frontier-orbital distribution to suppress BL alterations; (ii) mitigating the orbital antibonding interaction to suppress DA alterations. To assess these approaches, four N-centered MR-TADF molecules were designed and computationally evaluated. The reductions in calculated reorganization energy and FWHM further support the proposed molecular-design approaches, highlighting their potential for improving the color purity of MR-TADF emitters.&lt;/p&gt;</description>
-</item>
-<item>
-<title>Engineering Oxygen‐Vacancy‐Rich Cobalt‐Doped Alumina Washcoat on Monolithic Supports for Durable Peroxymonosulfate Activation via High‐Efficiency Singlet Oxygen Evolution</title>
-<link>https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/chem.71921?af=R</link>
-<guid>10.1002/chem.71921</guid>
-<pubDate>Tue, 17 Nov 2026 21:20:53 -0800</pubDate>
-<description>&lt;!-- publisher-bridge-image:start --&gt;&lt;p&gt;&lt;a href="https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/chem.71921?af=R"&gt;&lt;img src="https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/8343bec3-bda4-445e-a2d8-f90cc26400d1/chem71921-gra-0001-m.png" alt="Graphical abstract" style="max-width:100%;height:auto;" /&gt;&lt;/a&gt;&lt;/p&gt;&lt;!-- publisher-bridge-image:end --&gt;
-&lt;p&gt;This work presents a scalable monolithic catalyst (CAO@PAC) with oxygen-vacancy-rich Co-doped alumina washcoat on porous substrates. It activates PMS to generate &lt;sup&gt;1&lt;/sup&gt;O&lt;sub&gt;2&lt;/sub&gt; dominantly, achieving &lt;i&gt;k &lt;/i&gt;= 0.218 min&lt;sup&gt;−1&lt;/sup&gt; for RhB removal and ultralow Co leaching (0.045 mg L&lt;sup&gt;−1&lt;/sup&gt;). Oxygen vacancies enhance PMS adsorption and lower decomposition barriers. The catalyst sustains &amp;gt;20 cycles with easy recovery, offering a practical route for durable water treatment.
-
-&lt;/p&gt;
-&lt;br/&gt;
-&lt;h2&gt;ABSTRACT&lt;/h2&gt;
-&lt;p&gt;Singlet oxygen (&lt;sup&gt;1&lt;/sup&gt;O&lt;sub&gt;2&lt;/sub&gt;) is increasingly recognized as a key reactive species in advanced oxidation processes (AOPs) due to its long lifetime, wide pH tolerance, and selective oxidation behaviours toward electron‑rich organic contaminants. Nevertheless, rationally designing low-cost, durable, and easily recoverable catalysts for sustained high-yield &lt;sup&gt;1&lt;/sup&gt;O&lt;sub&gt;2&lt;/sub&gt; production remains challenging. Herein, we present a scalable method to fabricate a hierarchical monolithic catalyst (CAO@PAC) comprising an oxygen-vacancy-rich cobalt-doped alumina washcoat anchored on a porous substrate. The optimized CAO@PAC exhibited superior performance in activating peroxymonosulfate (PMS) for degrading rhodamine B (RhB) and other recalcitrant organic pollutants. Combined experimental and DFT studies revealed that oxygen vacancies at the Co─Al interface act as effective electron donors, enhancing PMS adsorption and lowering the energy barrier for its decomposition, thus promoting the dominant &lt;sup&gt;1&lt;/sup&gt;O&lt;sub&gt;2&lt;/sub&gt; generation pathway. Notably, the catalyst retained excellent structural integrity and catalytic activity over 20 consecutive cycles, with minimal cobalt leaching (0.026–0.077 mg L&lt;sup&gt;−1&lt;/sup&gt;). Its monolithic porous architecture further facilitates mass transfer and enables easy recycling without post-treatment separation. This work establishes critical structure–property relationships in PMS activation and offers a practical route toward designing efficient, stable, and operationally simple catalytic oxidation systems for environmental remediation.&lt;/p&gt;</description>
-</item>
-<item>
-<title>Engineering Axle Obstacles in Slide‐Ring Materials: From Molecular Stations to Programmable Mechanics</title>
-<link>https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/chem.71920?af=R</link>
-<guid>10.1002/chem.71920</guid>
-<pubDate>Tue, 17 Nov 2026 21:06:38 -0800</pubDate>
-<description>&lt;!-- publisher-bridge-image:start --&gt;&lt;p&gt;&lt;a href="https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/chem.71920?af=R"&gt;&lt;img src="https://chemistry-europe.onlinelibrary.wiley.com/cms/asset/88c59c58-3e77-4ced-bff5-b55e86b10047/chem71920-gra-0001-m.png" alt="Graphical abstract" style="max-width:100%;height:auto;" /&gt;&lt;/a&gt;&lt;/p&gt;&lt;!-- publisher-bridge-image:end --&gt;
-&lt;p&gt;Inspired by molecular stations, force-labile “speed bumps” along the polymer axle of SR networks convert continuous sliding into discrete, force-threshold energy dissipation. This arrest-and-release mechanism can enhance modulus, strength, extensibility, and toughness in mechanically interlocked polymers. This review summarizes recent progress in engineering axle obstacles for programmable mechanics and energy dissipation.
-
-&lt;/p&gt;
-&lt;br/&gt;
-&lt;h2&gt;ABSTRACT&lt;/h2&gt;
-&lt;p&gt;Slide-ring (SR) materials consist of cross-linked polyrotaxane macrocycles and show high toughness and fatigue resistance through the well-known “pulley effect”. Nevertheless, ring sliding within conventional SR networks proceeds in a continuous fashion, lacking intrinsic force thresholds, spatial programmability, and temporal control over energy-dissipation events. This review traces the conceptual evolution from stimulus-responsive molecular machines relying on molecular-scale “stations” for macrocycle shuttling toward the emerging paradigm of mechanically gated SR polymers. Along this line, it surveys the strategies developed by engineering obstacles along polymer axles, tracing a progression from geometric friction control and sacrificial dethreading to binding-site/threading-topology regulation and pushing-activated mechanochemistry, which collectively convert continuous sliding into discrete, force-programmed energy dissipation. Among these, force-labile “speed bumps” are highlighted as one emerging direction, in which pushing from a sliding macrocycle triggers mechanochemical cleavage and an “arrest-and-release” cycle. This strategy offers a modular platform for mechanically interlocked polymers with programmable mechanoresponses.&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
