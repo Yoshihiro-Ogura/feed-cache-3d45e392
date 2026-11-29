@@ -5,6 +5,44 @@
 <link>https://pubs.acs.org/rss/jcisd8/asap.xml</link>
 <description>J.Chem.Inf.Model. (mirrored feed)</description>
 <item>
+<title>Full-Length Structural
+Modeling of Mitofusins with
+AlphaFold Reveals a Novel Cross-Type Dimerization and Insights into
+Oligomerization</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c01713/5478426/Full-Length-Structural-Modeling-of-Mitofusins-with</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c01713</guid>
+<pubDate>Sat, 28 Nov 2026 15:00:34 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c01713/1/ci6c01713_0006.png?Expires=2147483647&amp;amp;Signature=WIVzSMsr3guF5DhU4iFdEIGQHciUL7lwb~L~QvLz1nDjl2kjBezf8ONxwvM8m5w0fsfg0iB9GWBP2O2wNew75356vA~M-RLty2Gizynw-uZfFFWhm8rXOyCyekvvq7zhmb1WjxXup2Dbf2uZnAYkX9NsC9-NdRQAtko7i00LJoGTcHHCkSe4Jo9Tx47-oQAVm8mXSXpam6EamFk~yQor7W0uzrOPT81JrHpfuDZV6R23K1S7eozqkXrC83WOw0~G~wJMy48Rdj5g3SVOnAyFAFtuDNVByFB6fE4Fes2MIaoFDHZsUjeMa2SXgdjNXUkPKmUjKOAHHmPEI55M1V9AWg__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Full-Length Structural
+Modeling of Mitofusins with
+AlphaFold Reveals a Novel Cross-Type Dimerization and Insights into
+Oligomerization" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Mitochondrial dynamics, involving fission and fusion,
+are critical
+for the maintenance, function, distribution, and inheritance of mitochondria,
+allowing their morphology to adapt to the physiological needs of the
+cell. Mitofusins, large GTPase transmembrane proteins, play a role
+in this process by driving the tethering and fusion of mitochondrial
+outer membranes. Dysfunction in mitofusins has been associated with
+neurodegenerative diseases such as Parkinson’s, Alzheimer’s,
+Huntington’s, and Charcot-Marie-Tooth type 2A, as well as various
+cancers, where their dysregulated expression influences cell proliferation,
+invasion, and chemotherapy resistance. Despite their importance, the
+precise molecular mechanisms underlying mitofusin-mediated fusion
+remain unclear and require further structural elucidation. In fact,
+no complete high-resolution structures exist for mitofusins, including
+their yeast homologue, Fzo1. Here, we generated and analyzed full-length
+structural models of mitofusins using AlphaFold. Monomeric, dimeric,
+and tetrameric assemblies were produced, including complexes with
+the fusion partners Ugo1 and SLC25A46. While AlphaFold predicted limited
+conformational diversity for isolated monomers, structural variability
+emerged for predicted homo- and heterooligomers. Notably, our models
+reveal a previously undescribed cross-type dimerization mode involving
+interactions between heptad repeat domains, not reported in current
+experimental structures. A comparison with recently resolved experimental
+data further supports the structural relevance of this interface.
+These full-length models allowed us to propose a new hypothetical
+mechanism for outer mitochondrial membrane fusion.&lt;/span&gt;</description>
+</item>
+<item>
 <title>Deciphering Antigen–Antibody
 Interactions via
 Geometric Graph Representations and Transfer Learning</title>
@@ -5093,37 +5131,6 @@ microstates can be reweighted or calibrated with experiments, the
 ensembles shed light on not just the folding mechanism but also on
 the structural excursions that determine function and opening of otherwise
 buried binding pockets.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Hiccup: A Resource-Efficient Automated Platform for
-High-Performance Global Neural Network Potentials Training</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02301/5449454/Hiccup-A-Resource-Efficient-Automated-Platform-for</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c02301</guid>
-<pubDate>Tue, 13 Oct 2026 04:00:33 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02301/1/m_ci6c02301_0006.png?Expires=2147483647&amp;amp;Signature=BruH9nrci571tz4DR2XLuFNU6mmZpgQ95BysL8TlBWO7ZBGlYQnc0vLzsgNAWFJFkwYmZI6TEtBx1mxmdpGrwgEioNJsBvA10itSGjTI0mCYWx-wyXpYGmql-3iUO7nbPYqI~nZvaWd8m4jhbl~tRl--Dggl2oc-fAjoEzaFr8hgvQwOxym1GMRaozD2wWQYItU4VGs-SIGZmeX-7Ptz6FH2X0zV~dbwBGlPz7Do3~fFHbzUBnFVq-fet5utcqBlDqE5F5ABPFqLiiRpFwJUwVnwLnx9kDCiMR~YPWbKih5Cjh5~uypm6SbCOnCXoYY8oG2NrEgJAuo~HJZ2VRGwRQ__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Hiccup: A Resource-Efficient Automated Platform for
-High-Performance Global Neural Network Potentials Training" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Neural
-network potentials (NNPs) enable atomistic simulations with
-near-first-principles accuracy at greatly reduced cost, yet the construction
-of specialized high-accuracy NNPs for complex systems remains limited
-by expert-dependent workflows and the challenge of achieving high
-accuracy and robust generalization under limited computational budgets.
-Here we present Hiccup, a resource-efficient automated platform for
-training high-performance global NNPs. Hiccup leverages prior guidance
-from universal NNPs to overcome the cold-start bottleneck of active
-learning, and integrates this initialization with hierarchical genetic
-algorithm–molecular dynamics (GA–MD) sampling to enable
-both broad configurational exploration and targeted refinement of
-low-energy basins. Building on these algorithmic advances, the platform
-further implements an asynchronous submit-and-forget scheduling mechanism
-that minimizes resource idling by overlapping first-principles labeling
-with subsequent sampling, training, and evaluation on the GPU. We
-demonstrate the application and efficiency of Hiccup using the Cu–Y–O
-ternary system as a case study. The resulting system-specific NNP
-achieves near-first-principles accuracy in static predictions and
-exhibits robust long-time dynamical fidelity across a broad thermodynamic
-range. These results establish Hiccup as a practical and scalable
-infrastructure for automated construction of high-quality interatomic
-potentials for chemically complex systems.&lt;/span&gt;</description>
 </item>
 </channel>
 </rss>
