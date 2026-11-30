@@ -5,6 +5,142 @@
 <link>https://pubs.acs.org/rss/acsodf/asap.xml</link>
 <description>ACS Omega (mirrored feed)</description>
 <item>
+<title>Explainable Machine Learning Models for Predicting
+Hydrate Formation Temperature in Multi-Ions Systems: A Comparative
+and Optimization Study</title>
+<link>https://pubs.acs.org/acsodf/article/doi/10.1021/acsomega.6c07560/5478499/Explainable-Machine-Learning-Models-for-Predicting</link>
+<guid>http://dx.doi.org/10.1021/acsomega.6c07560</guid>
+<pubDate>Sun, 29 Nov 2026 15:00:34 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/pap/10.1021_acsomega.6c07560/1/ao6c07560_0008.png?Expires=2147483647&amp;amp;Signature=fwfv0EU3UMUreB8j1306CXm~yf9YQod~RPjaN8M-BHUfnMIfQbEwz6~KAwcTv0Syiwzti0vWYI8L49g86KrfOUWQ1Jf6ITnEGSX7iTsg7fVyE8Ju3yU~Ozb4sY7dc83NiQqN11D1UtB3ZXYE2M7IL89-9b2~wiqkvyP0fs7T5sfKSZLp1DkNwE~evrqJy4kS0PzZ40nW30nAMTVzlaY83mZkJXz95L0WwsQx6iViJq~VWr0mp~3lkqPkIxp2ykHBEI4WU~RF2cZ-KGaZ23khxY5iqurdQlhDZIL~hnTw63axsR8oWJUaIj47Rq26Relp6JvaMwVNmF3Mcpz~vWwFLw__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Explainable Machine Learning Models for Predicting
+Hydrate Formation Temperature in Multi-Ions Systems: A Comparative
+and Optimization Study" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Prediction of the
+hydrate formation temperature is a vital component
+of flow assurance, hydrate risk management, and safe operation of
+oil and gas systems under salty and high-pressure conditions. This
+research paper builds on an explainable machine-learning model to
+predict the hydrate formation temperature in multicomponent aqueous
+systems with pressure and individual ion concentrations as input variables.
+The data set was assembled based on published experimental studies
+in the past and transformed bulk salt concentrations into ion-based
+concentrations expressed in ppm, including Na&lt;sup&gt;+&lt;/sup&gt;, K&lt;sup&gt;+&lt;/sup&gt;, NH&lt;sub&gt;4&lt;/sub&gt;&lt;sup&gt;+&lt;/sup&gt;, Zn&lt;sup&gt;2+&lt;/sup&gt;, Ca&lt;sup&gt;2+&lt;/sup&gt;, Mg&lt;sup&gt;2+&lt;/sup&gt;, Cl&lt;sup&gt;–&lt;/sup&gt;, Br&lt;sup&gt;–&lt;/sup&gt;, I&lt;sup&gt;–&lt;/sup&gt;, HCOO&lt;sup&gt;–&lt;/sup&gt;, CO&lt;sub&gt;3&lt;/sub&gt;&lt;sup&gt;2–&lt;/sup&gt;, and
+SO&lt;sub&gt;4&lt;/sub&gt;&lt;sup&gt;2–&lt;/sup&gt;. We tested six regression algorithms:
+Extra Trees Regressor, HistGradientBoosting Regressor, Random Forest
+Regressor, Bagging Regressor, Decision Tree Regressor, and Gaussian
+Process Regressor. The train test evaluation, cross-validation, &lt;span style="font-style:italic;"&gt;R&lt;/span&gt;&lt;sup&gt;2&lt;/sup&gt;, RMSE, and MAE were used to evaluate the model
+performance. Baseline results indicated that tree-based ensemble models
+have the best performance, with Extra Trees obtaining the highest
+baseline test &lt;span style="font-style:italic;"&gt;R&lt;/span&gt;&lt;sup&gt;2&lt;/sup&gt; of 0.961. The final model
+chosen was the hyperparameter optimization with RandomizedSearchCV,
+which improved the HistGradientBoosting Regressor by increasing its
+test &lt;span style="font-style:italic;"&gt;R&lt;/span&gt;&lt;sup&gt;2&lt;/sup&gt; of 0.9518 to 0.9758. SHAP analysis
+was used to explain the optimized model and found that the most influential
+variables are on the hydrate formation temperature. The findings indicated
+pressure to be the most significant factor, followed by the major
+ionic species, including Cl&lt;sup&gt;–&lt;/sup&gt; and Na&lt;sup&gt;+&lt;/sup&gt;.
+In general, the proposed framework offers correct, optimized, and
+interpretable hydrate temperature predictions with practical ion-based
+inputs that can be used with industrial water analysis data.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Detection and Targeted
+Eradication of an O6-Serotype
+Subset of Colorectal Cancer-Associated Colibactin-Producing  E. coli</title>
+<link>https://pubs.acs.org/acsodf/article/doi/10.1021/acsomega.6c07272/5478498/Detection-and-Targeted-Eradication-of-an-O6</link>
+<guid>http://dx.doi.org/10.1021/acsomega.6c07272</guid>
+<pubDate>Sun, 29 Nov 2026 15:00:34 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/pap/10.1021_acsomega.6c07272/1/ao6c07272_0008.png?Expires=2147483647&amp;amp;Signature=EosPpZY26UvlFT20iroVys-8O6KZicNn~Sha1aPZNSbYrfK2EtMubGCQRMcQTf1fAHXqtzTLaGncYvb5D7iF10XXDVFAhB9sRydic~Hkfl0xTAoo9oDS1PyEt6V1zB4N52AucIlrWJZU84TovSm5184DrVQzGMvqgzLB2ndgVGt5cioDTAeVKyePmYKPDZrjVBNv6UDjeKWHjQvUVupRewCiB5Jcs9GMqaHB10hDz0ogo41zjSGZS1QDX~iIGS~gRfZptzW8VdK~usMmPEqt68uv-tbV1tUtE24iJd9BR-xViVFQneXf9g39iepjTmwW2dsEy6AXwPjpAqZhrC~KRw__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Detection and Targeted
+Eradication of an O6-Serotype
+Subset of Colorectal Cancer-Associated Colibactin-Producing  E. coli " /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Colorectal cancer (CRC) is the third leading cause of
+cancer-related
+mortality worldwide, and its global incidence and disease burden continue
+to grow. Studies have shown that the bacterial secondary metabolite
+colibactin can form interstrand cross-links in double-stranded DNA
+and induce carcinogenesis. Clinical surveys indicated 60–70%
+of CRC patients, instead of 20–30% of healthy individuals,
+carry colibactin-producing &lt;span style="font-style:italic;"&gt;Escherichia coli&lt;/span&gt; (&lt;span style="font-style:italic;"&gt;clb&lt;/span&gt;&lt;sup&gt;+&lt;/sup&gt;&lt;span style="font-style:italic;"&gt;E. coli&lt;/span&gt;). Therefore, &lt;span style="font-style:italic;"&gt;clb&lt;/span&gt;&lt;sup&gt;+&lt;/sup&gt;&lt;span style="font-style:italic;"&gt;E. coli&lt;/span&gt; was considered
+as an environmental factor affecting the development of CRC, and agents
+selective against &lt;span style="font-style:italic;"&gt;clb&lt;/span&gt;&lt;sup&gt;+&lt;/sup&gt;&lt;span style="font-style:italic;"&gt;E. coli&lt;/span&gt; would not only be useful in detecting but also eradicating the pathogen.
+Here, we developed monoclonal antibodies and an antibody–drug
+conjugate (ADC) targeting the O6-antigen of CRC-associated &lt;span style="font-style:italic;"&gt;E. coli&lt;/span&gt;. The antibodies raised against the O6-antigen polysaccharide
+permitted histochemical staining of O6 &lt;span style="font-style:italic;"&gt;E. coli&lt;/span&gt; in
+a CRC sample. Furthermore, using an &lt;span style="font-style:italic;"&gt;in vitro&lt;/span&gt; macrophage
+phagocytosis and intracellular killing assay, we demonstrated that
+the ADC achieved selective internalization and concentration-dependent
+eradication of O6-serotype &lt;span style="font-style:italic;"&gt;E. coli&lt;/span&gt;. Comprehensive
+genomic analysis of clinical isolates further revealed that the O6
+serotype represents a major subset among &lt;span style="font-style:italic;"&gt;clb&lt;/span&gt;&lt;sup&gt;+&lt;/sup&gt; strains. Our study provides a proof-of-concept strategy for
+antibody-based targeting of specific tumor-associated bacterial serotypes,
+offering a novel foundation for therapeutic interventions against
+CRC-associated pathobionts.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Mycosporine-like
+Amino Acids: A High-Value Frontier
+for Low-Value Macroalgae as Natural Antioxidants, Moisturizers, and
+Anti-inflammatory Agents</title>
+<link>https://pubs.acs.org/acsodf/article/doi/10.1021/acsomega.6c09733/5478482/Mycosporine-like-Amino-Acids-A-High-Value-Frontier</link>
+<guid>http://dx.doi.org/10.1021/acsomega.6c09733</guid>
+<pubDate>Sun, 29 Nov 2026 14:00:36 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/pap/10.1021_acsomega.6c09733/1/ao6c09733_0009.svg?Expires=2147483647&amp;amp;Signature=xVtKJQeFNQeOJcZ0CGxioQInp5GiyKGCCUblrU70fEpIaJBaOxpu71wgbommGJ3CBlvYUBLr8x3tU-9YlqNAA1e7QMbmUcrmX~EUnIAvgSNbEHIEYGOCoVaM0sPt~i9Jfsy9j~E9v-TmZtnu7BfQ~T1Y0VSzRJ7oXRZiQmhlrf8xdmRQyAAV9JKPG~2RK5r-Q4eZ09E9WjKBJaWQF0Jlcsk4IcXx8vOF10EmxAn2UNkjwWbm7mAHDqKAHVsfwWUbczP~Z5bEiClhhdj2oOAwmj8fEN~YqH~McDgFvH13-03qAly-5WtFKaqCaMKGQHtyMsXnC5Zrc9h0bLziW8SPbw__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Mycosporine-like
+Amino Acids: A High-Value Frontier
+for Low-Value Macroalgae as Natural Antioxidants, Moisturizers, and
+Anti-inflammatory Agents" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Mycosporine-like amino acids (MAAs) are a class of high-value
+bioactive
+compounds derived from marine macroalgae and offer a promising route
+for the high-value utilization of underutilized seaweed resources.
+In this study, MAAs were extracted from &lt;span style="font-style:italic;"&gt;Corallina officinalis&lt;/span&gt;, &lt;span style="font-style:italic;"&gt;Chorda filum&lt;/span&gt;, and &lt;span style="font-style:italic;"&gt;Ulva prolifera&lt;/span&gt; under optimized conditions determined
+through single-factor experiments. The extracts were evaluated for
+their moisture absorption capacity, moisturizing ability, and antioxidant
+activity. Notably, the extract from &lt;span style="font-style:italic;"&gt;U. prolifera&lt;/span&gt; exhibited superior moisturizing and antioxidant performance compared
+with sodium alginate and significantly suppressed lipid oxidation
+in soybean oil. Further optimization using a Box-Behnken design yielded
+a maximum extraction yield of 11.82% ± 0.58%. The MAAs in the &lt;span style="font-style:italic;"&gt;U. prolifera&lt;/span&gt; extract were then enriched using ODS
+column chromatography, and analyzed by HPLC, TLC and NMR. Three compounds
+(porphyra-334, mycosporine-Gly, and palythine) were identified in
+the enriched fraction. &lt;span style="font-style:italic;"&gt;In vivo&lt;/span&gt; anti-inflammatory
+assays using a zebrafish model demonstrated significant inhibition
+of inflammation at 50, 75, and 100 μg/mL. These results indicate
+that MAAs from &lt;span style="font-style:italic;"&gt;U. prolifera&lt;/span&gt; serve as
+high-value natural ingredients with dual functionality as antioxidants
+and moisturizers, highlighting their potential for applications in
+functional foods, cosmetics, and health product formulations.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Effect of the Type
+of Gelling Agent in Gel Casting
+on the Green Body of Polycrystalline Yttria</title>
+<link>https://pubs.acs.org/acsodf/article/doi/10.1021/acsomega.6c10766/5478481/Effect-of-the-Type-of-Gelling-Agent-in-Gel-Casting</link>
+<guid>http://dx.doi.org/10.1021/acsomega.6c10766</guid>
+<pubDate>Sun, 29 Nov 2026 14:00:36 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/pap/10.1021_acsomega.6c10766/1/ao6c10766_0011.svg?Expires=2147483647&amp;amp;Signature=r0GgJf9SgU-ypNfzXgsnJmzdXxYuvG87vnmX0Mt3QAMvBwBQc0Zllk1b9Xexx0D~iu6Vjk-yMyW1zYc60DpRzfsG3SIV2CCVlGuqoolDdkajg8IJ15REg9ny9u7kka-BMS0j5mPyHocSCXNyzlVw3T931yiZtacPOv3uQ5jaWxRgkKNXMoC5y6Abg861MdoatGrAQrBIATh8w06tonltmgOGTyQ~aR3lIC9qIll9VaxRcH7g-QTYo8Otxp-aB~LoHPi0J59XsP4ciWjf6izOlUkBvcqlJZzQudt7bS5emS3iQefIbGCNCwkTf9C2~CVtzDJcTU3rnUU8QI~ykB6e0w__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Effect of the Type
+of Gelling Agent in Gel Casting
+on the Green Body of Polycrystalline Yttria" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Yttria ceramics were
+fabricated through an aqueous gel-casting
+process using yttria nanopowder, and the influence of different gelling
+agents on the rheological behavior of the slurry and the resulting
+green density was systematically investigated. Carrageenan, Isobam,
+and gelatin were evaluated as gelling agents under identical processing
+conditions. Unlike our previous optimization of a carrageenan-based
+Y&lt;sub&gt;2&lt;/sub&gt;O&lt;sub&gt;3&lt;/sub&gt; gel-casting system, the present work treats
+gelling-agent type as the main variable and directly compares its
+influence on slurry rheology and green-body densification. To optimize
+slurry stability and casting behavior, the effects of pH, dispersant
+concentration, solid loading, and deagglomeration time were carefully
+studied. The green densities of the gel-cast samples were determined
+using the Archimedes method to examine the relationship between slurry
+rheology and densification behavior. The results showed that the optimum
+processing conditions were achieved using 0.4 wt % carrageenan, 1.5
+wt % Dolapix CE64 dispersant, 75 wt % solid loading, and 5 h deagglomeration
+in a three-dimensional mixer. Under these conditions, the slurry exhibited
+the lowest viscosity and produced the highest green density, reaching
+62% of the theoretical density. X-ray diffraction (XRD) was used to
+evaluate the phase purity of the commercially purchased yttria nanopowder,
+while field-emission scanning electron microscopy (FESEM) was employed
+to investigate the morphology and particle-size distribution of the
+powder. In addition, the rheological properties of the suspensions
+were analyzed using a Brookfield viscometer.&lt;/span&gt;</description>
+</item>
+<item>
 <title>Structural and
 Physical Properties of Bionanocomposite
 Films Reinforced with Genipap-Derived Bacterial Cellulose Nanofibers
@@ -5225,149 +5361,6 @@ Osteogenesis”</title>
 <guid>http://dx.doi.org/10.1021/acsomega.6c12003</guid>
 <pubDate>Thu, 19 Nov 2026 16:00:35 GMT</pubDate>
 <description>&lt;span class="paragraphSection"&gt;National Research Foundation of Korea10.13039/5011000037252021R1I1A3051395&lt;/span&gt;</description>
-</item>
-<item>
-<title>Food Waste-to-Biochar
-from Low-Temperature Microwave-Assisted
-and Conventional Pyrolyses for Supermarket Food Waste Sustainability</title>
-<link>https://pubs.acs.org/acsodf/article/doi/10.1021/acsomega.6c10253/5473386/Food-Waste-to-Biochar-from-Low-Temperature</link>
-<guid>http://dx.doi.org/10.1021/acsomega.6c10253</guid>
-<pubDate>Thu, 19 Nov 2026 15:00:41 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/pap/10.1021_acsomega.6c10253/1/m_ao6c10253_0008.png?Expires=2147483647&amp;amp;Signature=07mWSYODe3A5Qdhzdx1A81fJH03d7GrN9BRJmebHxG1BuKVdoWEzdI7pWqextg21EImzHkWmc2GVBr~xI~rwi6hjp2cLueeW8LzfiVtQx-R~0iUY3oVQFpQnbOrnxdr4UZ7-lmgawXyOHFMrvcNnKzzjbI5ZhHDlIp2eWnlS0M7~UJRwschaCPZaLUemgnGK4tOPi4Q1doIK30QgNvZHupX2mZz7B4xz6L~NzN4ZMHCDKCwEtZeVrOx2ZcfUuAoEiqcp6062TArWZUfU0zYnnwqisUQVoXN-tzAAH24vjONxxYk26MaY1DusO9oDlfRYATg3ds6~zTTebUPgCf8FiQ__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Food Waste-to-Biochar
-from Low-Temperature Microwave-Assisted
-and Conventional Pyrolyses for Supermarket Food Waste Sustainability" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;This study investigated the physicochemical characteristics
-of
-supermarket food waste (SFW) biochar produced through low-temperature
-conventional pyrolysis (CP) and microwave-assisted pyrolysis (MP)
-to evaluate its potential for sustainability applications. Conventional
-pyrolysis at 300 °C (CP-SFW-300) produced biochar with high fixed
-carbon (FC) (48.1 wt % db), ash (11.8 wt % db), and carbon (C) (57.1
-wt % db) contents, high higher heating value (HHV) (22.9 MJ/kg db),
-high N:C (0.1) but low H:C (0.9) ratios, and reduced abundance of
-oxygen-containing functional groups. In contrast, microwave-assisted
-pyrolysis at 240 °C (MP-SFW-240) produced biochar with high volatile
-matter (VM) (66.5 wt % db), abundant oxygen-containing functional
-groups, and more developed porosity and surface area (11.0 m&lt;sup&gt;2&lt;/sup&gt;/g). These characteristics indicate that both CP-SFW-300 and MP-SFW-240
-have potential as quality solid fuels and as substitutes for low-rank
-coals as their HHVs are comparable while offering the potential for
-lower greenhouse gas emissions. Furthermore, MP-SFW-240 may offer
-advantages for soil amendment by improving water retention and organic
-matter supply, although its lower ash content may reduce its contribution
-of mineral nutrients compared with CP-SFW-300. These findings demonstrate
-that low-temperature pyrolysis can tailor the characteristics of SFW
-biochar for specific sustainability applications while providing a
-sustainable pathway for SFW recovery.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Codelivery of Docetaxel
-and Dexamethasone from Microcapsules
-Based on  Dimorphandra mollis  Galactomannan
-and  Syagrus coronata  Oil Nanoemulsion</title>
-<link>https://pubs.acs.org/acsodf/article/doi/10.1021/acsomega.6c07759/5473381/Codelivery-of-Docetaxel-and-Dexamethasone-from</link>
-<guid>http://dx.doi.org/10.1021/acsomega.6c07759</guid>
-<pubDate>Thu, 19 Nov 2026 15:00:41 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/pap/10.1021_acsomega.6c07759/1/m_ao6c07759_0006.png?Expires=2147483647&amp;amp;Signature=sbhjVqXYBK1tsJooVJlkIgOmqpK4qAsnrlymX0MVLdyFwPE~zePEDkFuHev1kqrdY8l66nPTQgbKZTd-7vLvGs5ypyY8ThG~s~iRw6wUlVYoDqWzJ7lno53ahdXiC9sqr-JDXN1EQUm1MX-u~2FeVExP3uEyhCrDvYHPne9-XISp-rD7K1n8-GjlJz4f5xBXUs-mGq2nz259i1Z~mMfNfGiN4EauHu91x~1APA5crr0cafW3RaPC4oWQSPVVegrrCQymB5VKSX9Y47BidKLnop8jkly-u1ORBsFUMGizXcJ0SrW6D224p4A6Optn3qmL6N7i975KMw8MFdiRp3ANfw__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Codelivery of Docetaxel
-and Dexamethasone from Microcapsules
-Based on  Dimorphandra mollis  Galactomannan
-and  Syagrus coronata  Oil Nanoemulsion" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Docetaxel (DTX) is a chemotherapeutic agent widely used
-in the
-treatment of solid tumors; however, its clinical application is limited
-by poor aqueous solubility, rapid systemic distribution, and dose-dependent
-toxicity. Dexamethasone (DEX) is commonly coadministered to reduce
-adverse effects associated with taxane-based therapies. In this study,
-a polysaccharide-based codelivery system was proposed to improve the
-controlled release and therapeutic performance of both drugs. Microcapsules
-were developed using the spray-drying technique, employing galactomannan
-extracted from &lt;span style="font-style:italic;"&gt;Dimorphandra mollis&lt;/span&gt; as
-the polymeric matrix and incorporating an oil-in-water nanoemulsion
-based on &lt;span style="font-style:italic;"&gt;Syagrus coronata&lt;/span&gt; oil loaded
-with both drugs. The systems were characterized in terms of structural
-morphology, thermal properties, encapsulation efficiency, &lt;span style="font-style:italic;"&gt;in vitro&lt;/span&gt; cytotoxicity, and release profile. The results
-demonstrated the formation of amorphization within the polymeric matrix,
-as well as the formation of spherical microcapsules containing the
-drug-loaded nanoemulsion, with an average size of 2.57 ± 0.92
-μm. High encapsulation efficiency was observed for DEX (96.19
-± 1.78%), whereas DTX showed moderate retention (52.15 ±
-1.08%) after microencapsulation. &lt;span style="font-style:italic;"&gt;In vitro&lt;/span&gt; release
-studies indicated a diffusion-controlled release mechanism. Cytotoxicity
-assays revealed that both the free drugs and the encapsulated system
-showed cytotoxic activity against HCT-116 colorectal carcinoma cells,
-whereas no cytotoxicity was observed for the encapsulated system in
-the L929 cell line. Overall, the system developed represents a promising
-strategy for the simultaneous delivery of different drugs.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Study on a Solid
-Retarded Acid System for Acid Fracturing
-in High-Temperature Carbonate Reservoirs</title>
-<link>https://pubs.acs.org/acsodf/article/doi/10.1021/acsomega.6c07495/5473179/Study-on-a-Solid-Retarded-Acid-System-for-Acid</link>
-<guid>http://dx.doi.org/10.1021/acsomega.6c07495</guid>
-<pubDate>Thu, 19 Nov 2026 11:00:36 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/pap/10.1021_acsomega.6c07495/1/m_ao6c07495_0013.png?Expires=2147483647&amp;amp;Signature=FSH4lOZGqkA-Lt0~69F0hHGXWvyEobwRdce39eSrkzf~8JMa4D~119FSOlkiwr3Gcf4n-N2eqiNYG67lbgQ-OA8gHC3iZB9FjciZprsjTZdRdRTQul2Law-CTeHMYPjllCOGs6as2fZGdTLfYOTir6iF3a6bSaibxuhcNe0fLkdjJW5r3Ccr34JNdbXLCOGud-WSxMcjwiikJfWaCbKw0wjXSyZT~gzG30S9laSvai7ZXzQysPApifGjcJ1rsAhnhVthst8eOyFEkEV3~XdRFscAQ3svmBCJnbCbuCqs-QpGDp8apNpQyAF00sEBQYojXTH9DYeb1GReiUlXsuachA__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Study on a Solid
-Retarded Acid System for Acid Fracturing
-in High-Temperature Carbonate Reservoirs" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Acid fracturing is a key stimulation technology for high-temperature
-carbonate
-geothermal and hydrocarbon reservoirs. However, conventional hydrochloric
-acid systems suffer from rapid acid–rock reactions at high
-temperatures, strong corrosivity, large storage demands, and safety
-and environmental concerns. Here, a novel solid acid, MA-A (Modified
-Anhydride-based Acid), was prepared by modifying an organic acid anhydride,
-followed by metathesis and high-temperature calcination. FT-IR confirmed
-the introduction of carboxyl groups, providing the basis for sustained
-acid release. The acid-generation performance, dissolution behavior,
-acid–rock reaction kinetics, corrosion resistance, etched-fracture
-morphology, and fracture conductivity of MA-A were systematically
-evaluated. The results showed that 17% MA-A at 120 °C generated
-an effective acid concentration equivalent to 11.4% HCl and sustained
-H&lt;sup&gt;+&lt;/sup&gt; release for approximately 140 min, confirming its excellent
-retarded acid-generation capability. For Maokou Formation carbonate
-rock, 25% MA-A achieved an average dissolution rate of 90.2%, while
-its acid–rock reaction rate was lower than that of conventional
-hydrochloric acid systems. Moreover, MA-A maintained superior fracture
-conductivity retention under high closure stress. In addition, under
-the experimental conditions, MA-A caused much less corrosion of N80
-steel than conventional acids, and with corrosion inhibitor GT, the
-system met high-temperature application requirements. Although the
-initial conductivity of MA-A-etched fractures was lower than that
-of gelled acid, it declined more slowly under high closure pressure,
-indicating better flow-channel retention. Overall, MA-A exhibited
-favorable acid-release, corrosion-control, and fracture-conductivity
-characteristics under the investigated laboratory conditions.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Nose-to-Brain Co-delivery
-of Temozolomide and  Ganoderma lucidum  Spore Oil in
-a Microemulsion for Enhanced
-Glioblastoma Therapy</title>
-<link>https://pubs.acs.org/acsodf/article/doi/10.1021/acsomega.6c07252/5473162/Nose-to-Brain-Co-delivery-of-Temozolomide-and</link>
-<guid>http://dx.doi.org/10.1021/acsomega.6c07252</guid>
-<pubDate>Thu, 19 Nov 2026 09:00:37 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/pap/10.1021_acsomega.6c07252/1/m_ao6c07252_0009.png?Expires=2147483647&amp;amp;Signature=LxlNdgfVZTk9oivU3LZ4dXWrh6dL6KDD~VBc0Lk~g59KDykjfYYJ3ir0bEhm6lurwku-1bniHacLi~Ilh8TkCIE9av~lopTE77~N1-6sWrtN5EvW6oPnE9croZUKNyUR4~tKtbbixitn~MoQ-SKMtjVj1WLjG9~6d6Ew~IdbJMPMvyv7RnGKy30d6BRHp3OX17FNJHcAl~mLBjGBEHtpTsyOb7tDXImvhbJRHFs8ITMBSrB6mdxHyfmFl97PvWVMjH7uz3OWbQmYnQBvkVoIvgA9sTBXddU2vlAopSQzn2dB6PaUT4U6MdZUkbvPtaNprxd6cvLBXWzfS2Q5Eh6qkw__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Nose-to-Brain Co-delivery
-of Temozolomide and  Ganoderma lucidum  Spore Oil in
-a Microemulsion for Enhanced
-Glioblastoma Therapy" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Temozolomide (TMZ)-based chemotherapy for glioblastoma
-(GBM) is
-severely limited by the blood–brain barrier (BBB) and the highly
-immunosuppressive tumor microenvironment (TME). &lt;span style="font-style:italic;"&gt;Ganoderma lucidum&lt;/span&gt; spore oil (GSO) has TME-remodeling capacity, but
-its efficient delivery to the brain remains challenging. Here, we
-developed a TMZ and GSO coloaded microemulsion (TMZ&amp;amp;GSO-MEs) optimized
-for intranasal nose-to-brain delivery. Using an “active ingredient-as-excipient”
-design, GSO partially replaced the conventional oil phase, resulting
-in a uniform nanoscale formulation (∼35 nm), high encapsulation
-efficiency (92.6%), and sustained release. TMZ&amp;amp;GSO-MEs significantly
-enhanced cellular uptake of both TMZ and GSO and exhibited superior
-antiproliferative activity in GL261 cells compared to free TMZ. In
-an orthotopic Luc-GL261 glioma model, intranasal administration of
-TMZ&amp;amp;GSO-MEs markedly suppressed tumor growth (inhibition rate
-66.5%) and extended survival (25% of mice alive at day 60). Mechanistically,
-GSO reprogrammed the TME by increasing M1-type tumor-associated macrophages,
-CD8&lt;sup&gt;+&lt;/sup&gt; T cells, and activated dendritic cells, while decreasing
-M2-type macrophages and TGF-β1 and shifting serum cytokines
-toward a Th1-dominant profile. Notably, the formulation showed a favorable
-safety profile with no significant body weight loss or hepatorenal
-toxicity. Collectively, this nose-to-brain microemulsion integrates
-enhanced intracranial delivery, chemo-immunotherapeutic synergy, and
-reduced toxicity, offering a promising strategy for GBM therapy.&lt;/span&gt;</description>
 </item>
 </channel>
 </rss>
