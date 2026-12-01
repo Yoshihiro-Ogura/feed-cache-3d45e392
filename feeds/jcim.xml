@@ -5,6 +5,109 @@
 <link>https://pubs.acs.org/rss/jcisd8/asap.xml</link>
 <description>J.Chem.Inf.Model. (mirrored feed)</description>
 <item>
+<title>Data Splits Define
+the Prediction Task: A Perspective
+on Protein–Protein Binding ΔΔ G  Model Evaluation</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03191/5478699/Data-Splits-Define-the-Prediction-Task-A</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c03191</guid>
+<pubDate>Mon, 30 Nov 2026 13:00:56 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c03191/1/m_ci6c03191_0005.png?Expires=2147483647&amp;amp;Signature=ewMNbLzreOM2iyQ-Oaf9HhXw11rC7KqnAcfKjjMUqMNHhBI42u2WLlUp9UzqPCHlbRXMNdHAnntEEb8x1Woe1p~el5CZt0bIcAkRENL37AL-1fsgezq~bO6HPSCr~Dodx94SMcHq16Gwny2z22nRS1EYl7FgchXkVRa-8GJcp3TlxE6cgws8qEiR1UJGn8OP7KUXGs3YcAVmFndNEvJS6SX4BTF88i0lkmuhnfPY~DJCN0DCahJLKRdXNypiliWE--gPez-8jzxbF~hZQZI1S4JSONu~0fUjUmRpvhpn6lonr9WXxordtX9qMOzzOUa-uyYdNRJzAVwhEg-UNY0deQ__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Data Splits Define
+the Prediction Task: A Perspective
+on Protein–Protein Binding ΔΔ G  Model Evaluation" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Reliable prediction of protein–protein
+binding
+free-energy
+changes (ΔΔ&lt;span style="font-style:italic;"&gt;G&lt;/span&gt;) requires explicit evaluation
+of molecular novelty and model development boundaries. This perspective
+presents bilateral molecular exposure audits and compares nine adapted
+predictors on S1131 and M1101. Five split seeds are used to evaluate
+random cross-validation at record level (RCSV), cross-validation grouped
+by Protein Data Bank entry (PCSV), and sequence-group cross-validation
+with controlled identity (ICSV). Antigen-entity grouping (AGCV) is
+additionally assessed on M1101. Under RCSV, paired global-partner
+structural exposure is 99.2 ± 0.2% for S1131 and 100.0 ±
+0.0% for M1101. Under PCSV, the corresponding values are 44.7 ±
+1.5% and 58.9 ± 3.6%, respectively. Under ICSV, exposure is 0.0
+± 0.0% for both data sets. Across 36 grouped versus random comparisons,
+same-target absolute error increases in 33, with 18 significant after
+multiplicity correction. ICSV reduces prediction standard deviation
+in all 18 model-data set comparisons. A training-size control further
+shows that reducing ESM-FNN fitting records lowers performance on
+both data sets. These findings highlight the influence of molecular
+novelty, training size, and model implementation on predictive performance.
+We provide practical guidance for split design, exposure auditing,
+baseline comparison, mutation ranking, and uncertainty estimation.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Evaluation of Custom
+REINVENT Priors Trained on Synthetically
+Accessible Chemical Spaces for Generative Molecular Design</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02707/5478575/Evaluation-of-Custom-REINVENT-Priors-Trained-on</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c02707</guid>
+<pubDate>Mon, 30 Nov 2026 09:00:57 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02707/1/m_ci6c02707_0011.png?Expires=2147483647&amp;amp;Signature=wdygw9PgbDEuurXCgbVw6OaA33Pvyt3E6AtCFTIvXqm3HwOi~8-7Pk2PeWKXhePnqH5MKEm66llfqzR8aF71xChEAvKz7lbxzxO1Z8cnZ2-x2VjCpNtf-F7p8~DHXZhadyfEqyQQwCmen5bYTeyrArezYiIpLVYCmJi~qWQPHGdeGjWOB6uoS3YPF8~4xQ1005ZC4Q8fb2JW579fALpXP4rAeN0I97E~-0EuFP1dVZV7VXvQogP5VKUEkeRO46sbr0ejUUNOOXRtFjxzAO29pkEsKKKldl9SwDYtq6SVUkikZ-4chIBb6EQDhttdmLfUq~DclQOS0dk6ZHGhBYF8Lw__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Evaluation of Custom
+REINVENT Priors Trained on Synthetically
+Accessible Chemical Spaces for Generative Molecular Design" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Generative molecular
+design is gaining popularity as
+a promising
+way to create novel drug candidates with desired properties. However,
+generated compounds often have low synthetic accessibility, which
+limits their practical use. At the same time, combinatorial chemical
+spaces can provide a strong alternative, providing access to hundreds
+of billions of molecules with guaranteed synthetic feasibility and
+predictable pricing. In this work, we propose a novel computational
+methodology in generative molecular design that allows one to generate
+molecular structures that, on the one hand, are optimized against
+a selected end point, and, on the other hand, remain within a desired
+chemical space. Our approach extends REINVENT, a widely used framework
+for molecular generative design, with a set of custom Priors trained
+on samples from large combinatorial chemical spaces. Then, we evaluated
+the performance of fine-tuned REINVENT Agent models derived from these
+Priors using both structure-based (molecular docking) and ligand-based
+computational objectives. We demonstrate that custom Priors guide
+the generation of molecules with high predicted potency and substantial
+in-space enrichment, without requiring a synthesizability oracle or
+additional computational overhead during Agent optimization. All Priors
+developed in this work are freely available to the community.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Catalytic Mechanism
+of Russell’s Viper Venom
+Factor V Activator (RVV-V): A Hemostatic Troublemaker</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03270/5478530/Catalytic-Mechanism-of-Russell-s-Viper-Venom</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c03270</guid>
+<pubDate>Mon, 30 Nov 2026 06:00:56 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c03270/1/m_ci6c03270_0010.png?Expires=2147483647&amp;amp;Signature=R0P~JTqaq6pWPCpcvKGGXVuc4wVNpMu9OvNrzc0F0kMNh5cAyeZZvAKEQYtoPkfULjB4qFipnYc00ueXHKUWTs4EGW4-a7D-5XrupkKG1shfm4VyNBA-llkxxb4UAer5Sl9XJQUfPi2hiXpO2SWO37V5R6kL2p5swplLSbfmZOy8BaQ9kI3iUiXiM0zv3EAL68zm2Vg6d97pLfKjji5Ye6jMFvQAM13au3cEP6-wDZJ5Qw~-hW2Xpz0hZcs-D6O8X9gORAw8udTvfaVP4RQn0V1izofADCkUgKj9joWAO70EwGv8ZcOZsvTcF2BDu674BB~5MoVGsNY-edPEcj2PMQ__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Catalytic Mechanism
+of Russell’s Viper Venom
+Factor V Activator (RVV-V): A Hemostatic Troublemaker" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Snake venom serine proteases (svSPs) are versatile proteolytic
+enzymes that disrupt coagulation pathways and compromise hemostasis.
+This is a major pathologic response that characterizes snakebite envenoming,
+a vastly neglected health crisis that takes over a hundred thousand
+lives per year. The Russell’s viper  venom factor V (FV) activator
+(RVV-V) is an ideal model for studying svSPs, as it cleaves FV while
+bypassing endogenous regulation. This leads to uncontrolled thrombin
+generation and consumptive coagulopathy. Despite their clinical relevance,
+the catalytic mechanisms and structural features of svSPs remain underexplored,
+limiting rational inhibitor design. Here, we use umbrella sampling
+hybrid quantum mechanics/molecular mechanics molecular dynamics simulations
+at the B3LYP/AMBER level to elucidate the proteolytic mechanism underlying
+FV activation. We identify a catalytic pathway in which acylation
+exhibits the highest calculated activation free energy of 24.8 kcal·mol&lt;sup&gt;–1&lt;/sup&gt;. The acylation reaction proceeds through a single
+transition state, with no intermediate minimum in the free energy
+profile, supporting a concerted mechanism. On the other hand, the
+deacylation reaction proceeds via a stepwise mechanism involving two
+transition states separated by an intermediate minimum. Structural
+comparison of the computed transition state for the potentially rate-limiting
+acylation step and crystallographic inhibitor-bound complexes reveals
+remarkable correspondence, reinforcing the validity of the proposed
+mechanism and supporting its relevance for antivenom inhibitor design.
+These findings provide mechanistic insights into svSP catalysis and
+a framework for the future design of transition state analogue inhibitors.
+Given the central role of serine proteases in human coagulation, the
+mechanistic principles identified here may instruct the development
+of anticoagulant and other coagulation-modulating therapeutics beyond
+the context of snakebite envenoming.&lt;/span&gt;</description>
+</item>
+<item>
 <title>Full-Length Structural
 Modeling of Mitofusins with
 AlphaFold Reveals a Novel Cross-Type Dimerization and Insights into
@@ -5027,110 +5130,6 @@ workflow also produced broader recombinant chemical spaces, including
 higher entropy in a four-molecule diversity analysis (2.78 versus
 2.70). Both tools are open-source, platform-agnostic, and available
 for academic and commercial use.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Latent Style-Based
-Quantum Wasserstein GAN for Drug
-Design</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c01249/5450225/Latent-Style-Based-Quantum-Wasserstein-GAN-for</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c01249</guid>
-<pubDate>Tue, 13 Oct 2026 17:00:36 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c01249/1/m_ci6c01249_0012.png?Expires=2147483647&amp;amp;Signature=5D26TLARrJHENp9P31UhQpvG0aiFl-1SXBCgLOJNL-amS4qq1gMidootIDEHoD~y2dwLm8CQMtjnL~KLaYI7Pnuh1~WjpV7EpnuXKH~43OPsJYVPJ722QqKd-dRJua62Su78s8E8dsTNZIjQhGiooz2iK9vULRvIUA~AwwwXqw6qJxaMAC7pNoRjADb8DMWdgnGBx1nm1d34YTh7TfnX-GAYnWOh8mYxXwoCll4bUD-HeBmIdPIWFAwPn9MApBKKrNo3dNwrLfLq9j4RSSgE7skQznxVWkSfr1qdWtesEK~v5DxeY9CZoMKXg~~YVgZiCYw2QQMb16ZWbrCT8xdF4w__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Latent Style-Based
-Quantum Wasserstein GAN for Drug
-Design" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;The development of new drugs is a tedious, time-consuming,
-and
-expensive process for which the average costs are estimated to be
-up to around $2.5 billion. The first step in this long process is
-the design of the new drug, for which de novo drug design, assisted
-by artificial intelligence, has blossomed in recent years and has
-revolutionized the field. In particular, generative artificial intelligence
-has delivered promising results in drug discovery and development,
-reducing costs and time to solution. However, classical generative
-models, such as generative adversarial networks (GANs), can be difficult
-to train and are prone to mode collapse. Quantum computing may be
-an avenue to overcome some of these issues, providing compact models
-with far fewer trainable parameters and thereby enhancing the generalizability
-of GANs. We propose a new latent style-based quantum Wasserstein GAN
-(QGAN) for drug design, combining a variational autoencoder that maps
-molecular structures into a latent space with a hybrid quantum GAN.
-Our pipeline is benchmarked against the classical models of the industry-relevant
-MOSES suite. Style-based noise reuploading at every rotational gate
-and a Wasserstein gradient penalty are used to improve trainability
-and to mitigate mode collapse. Training and large-scale sampling with
-circuits of up to 15 qubits are performed on noiseless quantum simulators
-to validate our architecture. We present an inference-only demonstration
-on a 156-qubit IBM Heron quantum computer using a five-qubit setup,
-sampling 2,500 new molecules, to investigate the effect of quantum
-noise. Our default QGAN, using 110 trainable generator parameters,
-reaches statistically comparable overall performance and statistically
-significant gains on selected drug-relevant metrics relative to both
-the MOSES classical latent GAN baseline, which contains about 700,000
-trainable parameters for the generator, and a classical latent GAN
-with matched generator capacity.&lt;/span&gt;</description>
-</item>
-<item>
-<title>RNADaemon: Reinforcement
-Learning-Guided Molecular
-Dynamics for RNA Tertiary Structure Prediction</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02247/5449784/RNADaemon-Reinforcement-Learning-Guided-Molecular</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c02247</guid>
-<pubDate>Tue, 13 Oct 2026 13:00:42 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02247/1/m_ci6c02247_0007.svg?Expires=2147483647&amp;amp;Signature=pG57vOLtVWN2ZKQimprjO9CvkxzlAturisle301PI~V0YDxtQgVHp6A4K2HsvxQTDbyLY~NUiiIWlLRY~PirRIWy-cLNELCgE74T6Nx1tinPhqVyPXtHyZGw2V7hJsTZNPZ1yqPW8cQTG26SalJ3c36AOpCuJuiCJcP5cwzTX~yV4KmP4DAArZwuRltiaBvJkjqaTS-kCCSggs65L1PvKXJMgcxQUC6YHQUVpA3qtYUpekbifKqv6HHXWLwC-O0AZTrX7gnmqeiiUYDth4QvGhwg6zvZmNLCFqX1P7Nnqn~46HOkMA-E6MIeAQ4H-puJYALo4djmN95R4O7rxlf6Jw__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="RNADaemon: Reinforcement
-Learning-Guided Molecular
-Dynamics for RNA Tertiary Structure Prediction" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Accurate prediction of RNA tertiary structure remains
-a central
-challenge in structural biology, yet existing computational approaches
-face fundamental limitations arising from the ruggedness of the RNA
-free-energy landscape and the scarcity of experimentally resolved
-structures. Here we present RNADaemon, a framework that formulates
-RNA tertiary structure prediction as a Markov Decision Process and
-trains a Soft Actor-Critic agent to apply adaptive external force-field
-biases that steer all-atom molecular dynamics toward native-like conformations
-to minimize the eRMSD metric. Trained on 479 monomeric RNA structures
-and evaluated on 14 test cases from CASP16, RNA-Puzzles, and the PDB,
-the agent trains stably, approaches SimRNA and FARFAR2 in median RMSD,
-and recovers the global fold of most reference structures. However,
-performance remains markedly inferior to that of AlphaFold 3 and trRosettaRNA.
-We identify the scalar Bellman error as a fundamental information
-bottleneck that currently limits the performance of the agent. To
-our knowledge, this is the first application of continuous-action
-deep reinforcement learning (RL) with all-atom force fields to RNA
-tertiary structure prediction. This study establishes a benchmark
-for future comparisons and provides diagnostic insights for RL-guided
-RNA structure modeling.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Hashi : Bridging Statistical Model
-Derived 1D Microstate Encodings and Protein 3D Structural Ensembles</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c01760/5449549/Hashi-Bridging-Statistical-Model-Derived-1D</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c01760</guid>
-<pubDate>Tue, 13 Oct 2026 08:00:36 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c01760/1/m_ci6c01760_0005.png?Expires=2147483647&amp;amp;Signature=3tEvDQzR~1OnF9HGvgu0ufbaCD7hVlHzzDRH19w3ddTnJDhRmGLoNTPRkNHfMRbXZ783hwKHUpteRjIBYKvA9-0yyuRtMz0W6A~gCb5ENTLoYgsEAMZ5iGUf0cTVLHalrdT~4GwuOdmozEAE5atO-iM~fxO~JWUJ2GNhMVL9uR4cWMBj24jzHHi9UjWxmh5meqPzHQOrJSAO~iBC7A5Ce1hRt~0EkLwROowVcYaZjaGiA3GduFaqH8e29H3A2n~dvf7QaPt1666oIGaJlxxt1zY20PK8KG6Nlp2B1scnt7wBYe8e354~qoWdaBB~xdPPwN~tI1C9uY5gg3cCG6eOgg__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt=" Hashi : Bridging Statistical Model
-Derived 1D Microstate Encodings and Protein 3D Structural Ensembles" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;The functioning of proteins is intimately linked to the
-conformational
-states they sample within the native ensemble. Generating ensembles
-from a single static structure is therefore a research domain receiving
-considerable attention. In this application note, we introduce &lt;span style="font-style:italic;"&gt;Hashi&lt;/span&gt;, a pipeline to rapidly generate realistic structural
-ensembles from the outputs of the structure-based Wako–Saitô–Muñoz–Eaton
-(WSME) statistical mechanical model of protein folding. This approach
-relies on integrating the block WSME model outputs─strings
-of zeros and ones describing the conformational status of every residue
-over thousands or millions of microstates, each assigned a statistical
-weight derived from physically grounded energy-entropy terms, and
-free energy profiles─with the RANCH module of the ensemble
-optimization method from the ATSAS software suite, providing three-dimensional
-views of the structural ensembles within the model framework. It is
-applicable to a variety of single-chain monomeric systems with lengths
-ranging from 30 to 500 residues, including globular and repeat proteins.
-Ensembles can be generated within seconds to minutes on a standard
-computer, without recourse to high-performance computational clusters.
-The generated structural ensembles can also be rank-ordered according
-to their free energies within a given macrostate or a range of reaction
-coordinate values. Since the statistical weights of the WSME model
-microstates can be reweighted or calibrated with experiments, the
-ensembles shed light on not just the folding mechanism but also on
-the structural excursions that determine function and opening of otherwise
-buried binding pockets.&lt;/span&gt;</description>
 </item>
 </channel>
 </rss>

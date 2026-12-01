@@ -5,6 +5,60 @@
 <link>https://pubs.acs.org/rss/chreay/asap.xml</link>
 <description>Chem.Rev. (mirrored feed)</description>
 <item>
+<title>Domain-Specific
+Language Models for Materials Science</title>
+<link>https://pubs.acs.org/chreay/article/doi/10.1021/acs.chemrev.6c00310/5478900/Domain-Specific-Language-Models-for-Materials</link>
+<guid>http://dx.doi.org/10.1021/acs.chemrev.6c00310</guid>
+<pubDate>Mon, 30 Nov 2026 22:00:42 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/chreay/pap/10.1021_acs.chemrev.6c00310/1/m_cr6c00310_0023.png?Expires=2147483647&amp;amp;Signature=m90WtnQeJ6QlP4UnLRUx70MqrPWX5HYn9o8VkB1aarW9PrSdqtg9Hp-R-b5DF7ATVhIKKw7hnPqQzS4zr0N2qXQ6R5kB8hcfV3RcwU~rt14JYb8xZJDlqam52ULISffyiyxdI4RWy7PjdA5NmhTGo1GAFD98X1osDH9RWrkMvO8r37hc-uJVSCob~7nl61~-5awugVc7MIMCt11~wwZYxwxkc8bVXnRBcjU9j~Mvkrrqdn1CExH0vB-9621QlZ~jY2VBJ9bpkxOz68o9MWbXE~AOfGn3NkBQXCrXtmDss-nxsQA-u-Gk6aDJL2Ge3La1CJiWq192yLlcVBX5wP2b3g__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Domain-Specific
+Language Models for Materials Science" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;General-purpose language models have revolutionized our
+daily routines
+to automate myriad mundane tasks. However, these language models struggle
+to learn the highly specialized and complex vernacular of chemistry
+and materials science, which limits their scientific application.
+This limitation is being overcome via the development of domain-specific
+language models for materials chemistry, which can be created by training
+vanilla language models with high-quality, information-rich, datasets
+about a particular area of chemistry or materials science. This review
+begins by describing the fundamental building blocks of language models,
+using a pedagogical approach that explains the operation of each component
+and how they can be pieced together to create a language model that
+performs downstream tasks. The pedagogical approach is anchored on
+an encoder-only architecture; the decoder-only and encoder–decoder
+families and their generative capabilities are surveyed separately.
+We then survey the current landscape of domain-specific language models
+for chemical and materials-science applications. The design, training
+and evaluation strategies for such language models are then explained.
+The future of domain-specific language models for materials chemistry
+is next envisioned, whereby multimodal language models, agentic artificial
+intelligence, knowledge-distillation methods and large reasoning models
+are discussed. The interpretability of language models is also considered.
+The review concludes by prospecting the salient opportunities and
+challenges that could govern the future of domain-specific language
+models for chemical and materials-science applications.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Halide Perovskite
+Operation in Resistive Switching
+Memories, Artificial Synapses, and Neurons for Neuromorphic Computing</title>
+<link>https://pubs.acs.org/chreay/article/doi/10.1021/acs.chemrev.6c00133/5478767/Halide-Perovskite-Operation-in-Resistive-Switching</link>
+<guid>http://dx.doi.org/10.1021/acs.chemrev.6c00133</guid>
+<pubDate>Mon, 30 Nov 2026 16:00:53 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/chreay/pap/10.1021_acs.chemrev.6c00133/1/m_cr6c00133_0016.png?Expires=2147483647&amp;amp;Signature=3Cxh7IAnb3Ez1TLzSiJXhB-3uLiEURaTmg2XmZoNLONk0EBewxAILxRg~V6XFzzZv2fu8DZenVuzkeeIueYZFrnZ75dISxY54WpsWZv1y9WtgMOKykj35WKp97nLFa5QkLNynBaeJUTJUpAJDS-fTfWLAMAdNQMy0pcstdGOZvOy--QeX9GD1QE0FuwhinwANqXIHRt2MCjDna~LRSGVcdpxQ1FGbp0n4zpxpkD8kc4DhUUvldOxDNh-nmrsJgzJzpy7xR88dqPe7A7uttyOsVh9LSfHe-6p0QHVKiHIWNOcLTrP~7CoLzgDaBcBaKGx8sz7n1Rn1OLEfLX43Q2B4w__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Halide Perovskite
+Operation in Resistive Switching
+Memories, Artificial Synapses, and Neurons for Neuromorphic Computing" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Metal halide perovskites have recently emerged as promising
+mixed
+ionic-electronic conductors in resistive switching  memory elements,
+such as artificial synapses and neurons for brain-inspired (neuromorphic)
+computing. However, the underlying operation mechanisms remain elusive
+or disputed in the research community. This review discusses recent
+developments relying on metal halide perovskites in resistive switching
+memories, artificial synapses, and neurons, addressing the underlying
+operation mechanisms, methodologies to monitor and model them, as
+well as challenges for new-generation memories, while outlining opportunities
+for their application in neuromorphic technologies.&lt;/span&gt;</description>
+</item>
+<item>
 <title>Molecular Knowledge
 Representations in the Era of
 Artificial Intelligence</title>
