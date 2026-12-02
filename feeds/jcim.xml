@@ -5,6 +5,60 @@
 <link>https://pubs.acs.org/rss/jcisd8/asap.xml</link>
 <description>J.Chem.Inf.Model. (mirrored feed)</description>
 <item>
+<title>MolForge: Building
+Reproducible Molecular Data Sets
+at Speed and Scale</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02843/5479135/MolForge-Building-Reproducible-Molecular-Data-Sets</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c02843</guid>
+<pubDate>Tue, 01 Dec 2026 13:01:04 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02843/1/m_ci6c02843_0006.png?Expires=2147483647&amp;amp;Signature=m8k3m2L3SwN5uGZTotl4u3yjP1mUwiUd9y5N6-5U2~Ri0-AWYWb999pEtShkABjV5fmAgpCdRhKQfzZQGnCYC49PuU9-TDWMOkigdhxGmIp~c4zncqhrNRrwfUMjjMXtyor~T8Pq5JzkfoAeQRmgDjvcyduFadF~6cngXbAxFC7Qq4XUpPAT9NPVSVl5oToM9~H02N9HsXMtQIwWSVFOCNW0g7X1ll2lETfgkL3yal5U8wUM53xUnd9LSrgRfoDtUlFonptnx-PA5aZP1y0HVDTMk0tuMk~PClL9rwrtPejiGmP-S5UqivGx6x2ht44jQFhiy77UNnUH~Gsn4N7v4w__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="MolForge: Building
+Reproducible Molecular Data Sets
+at Speed and Scale" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Molecular machine learning studies can be hard to reproduce
+because
+data set curation choices (e.g., structure standardization, bioactivity
+aggregation) are rarely captured in a machine-readable form. Similarly,
+while evaluation across many targets can provide robust insights,
+it is labor-intensive. We present MolForge, an open-source Python
+framework, built on RDKit, that constructs analysis-ready, large-scale
+molecular data sets from ChEMBL or user-provided data through a configuration-driven,
+checkpointed pipeline. Modular actors span data acquisition, structure
+and bioactivity curation, and conformer generation. The complete protocol
+allows data sets to be (re)generated exactly, shared alongside publications,
+or systematically perturbed for ablation studies. We demonstrate the
+use of MolForge on 381 human kinase targets across four activity end
+points, harvested and curated at speed and scale. We benchmark per-target
+performance and quantify the effect of individual curation choices
+across machine learning approaches. Model performance was governed
+more by data set properties and splitting strategy than by model selection─indicating
+that a reliable method comparison requires many uniformly curated
+targets, motivating the usage of MolForge. MolForge is available at https://github.com/molML/molforge.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Allostery in Protein–Nucleic
+Acid Complexes:
+Computational Approaches and Opportunities for Drug Discovery</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03361/5478947/Allostery-in-Protein-Nucleic-Acid-Complexes</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c03361</guid>
+<pubDate>Tue, 01 Dec 2026 04:00:33 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c03361/1/m_ci6c03361_0008.png?Expires=2147483647&amp;amp;Signature=OsrouKc6y3yXCZn2N-cI3H2AyIQwpEmOLsBZSu2oGa1R13P5ZHlJzNIb7wpTUFX36mDbP8ID3wajwcfx2KG~ervrWfv9-JA4~LGAFIv5l5SaeSx5eCsK8UQzZtlCBh6xRLg464MFTMTX4P2hSfJEVOW5T~n7T5ZRpJo1z0rezRtXh101G1KP3pHOQIhxpH2bmadWwseL-NhD~BTMQGHC4eqU5ZWSVUj2OjYgooRxeZNxyyWlHNBNFJ~zLcXbL7JHUgOsmogjwXU0iHE6-2gw~h6vOR~zhZ0w1~~Rjyia6LmodXWzUie-M3WK8ACCtzxpnp04pP-kX6B6GnMQpSlmQQ__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Allostery in Protein–Nucleic
+Acid Complexes:
+Computational Approaches and Opportunities for Drug Discovery" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Allostery enables
+biomolecular complexes to couple events at spatially
+separated sites and is fundamental to molecular recognition and biological
+regulation. Although protein allostery has been studied extensively,
+allosteric regulation in protein–nucleic acid complexes remains
+comparatively less well understood, particularly from computational
+and drug-discovery perspectives. This review traces the conceptual
+evolution of allostery and presents computational approaches for investigating
+allosteric regulation in protein–nucleic acid complexes, encompassing
+elastic network models, graph-theoretic network analysis, kinetic
+approaches, and machine-learning methods. Representative applications
+illustrate how these approaches reveal the active roles of DNA and
+RNA in long-range coupling, identify candidate regulatory regions,
+provide mechanistic insights into diverse protein–nucleic acid
+assemblies, and support the discovery and design of allosteric modulators.&lt;/span&gt;</description>
+</item>
+<item>
 <title>Data Splits Define
 the Prediction Task: A Perspective
 on Protein–Protein Binding ΔΔ G  Model Evaluation</title>
@@ -5067,69 +5121,6 @@ on retrospective performance. We find that building poses against
 an ensemble of feasible side-chain conformers is useful in generating
 improved binding poses but that the tested scoring functions are unable
 to successfully pick out native structures from the generated ensemble.&lt;/span&gt;</description>
-</item>
-<item>
-<title>TMC-LewisGen: Automated
-Generation of Lewis-like Structures
-for Transition–Metal Complexes</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02278/5450802/TMC-LewisGen-Automated-Generation-of-Lewis-like</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c02278</guid>
-<pubDate>Wed, 14 Oct 2026 12:00:36 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02278/1/m_ci6c02278_0006.png?Expires=2147483647&amp;amp;Signature=Fn~TsgcmUrbjkTtbXCfHjww6zkEpq06H~M~ivr~ZxkeaDNIZa8zeym~SOlyKXNpPHwB-jstmVIYJIdPNsQOSnbFP7QM3HQODTB8NS5kFNu3M32h0UrSAU6b2A~svi5FSvnUIRmiinUchDZiWrYDln0kK8mY-BJzlqHQqF-Fs5oQRkN4m4IKYtpm2axYH~zr23cTHhXjPd8Fu8Jt6AOyN2fQD41db2hTnShfrN0rmIBNCvUM2h2PRRp1IwjvjQQOtPiptwzTO68tNrr9GMbrsvsXQUl04wql-pXUDxUeVWLp02y9EW77nRHJW0x3JkmjsGAJJTOuq5yf3vC0tx~3Q5A__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="TMC-LewisGen: Automated
-Generation of Lewis-like Structures
-for Transition–Metal Complexes" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Lewis structures constitute a foundational language in
-chemical
-education, mechanistic reasoning, synthesis, and modern cheminformatics.
-With the accelerating shift toward data-driven and AI-assisted molecular
-science, the ability to rapidly generate Lewis-like representations,
-including RDKit-parsable SMILES, has become essential for large-scale
-analysis and predictive modeling. While mature tools exist for organic
-molecules, transition-metal complexes (TMCs) remain systematically
-underserved owing to their inherently diverse coordination patterns.
-To address this gap, we develop TMC-LewisGen, an automated tool for
-generating Lewis-like structures of TMCs directly from Cartesian coordinates.
-The task is formulated as a discrete variable optimization problem,
-where a comprehensive set of explicit chemical rules defines the feasible
-solution space and integer linear programming (ILP) identifies a globally
-optimal assignment of bond orders, lone pairs, and formal charges,
-followed by postprocessing corrections. The final outputs include
-Lewis-like structures, RDKit-parsable SMILES, and interpretive bonding
-reports framed within the covalent bond classification (CBC) formalism,
-in which ligands are categorized as L-, X-, or Z- type donors. Benchmarking
-on nearly 29,000 TMCs demonstrates robust performance, with valid
-SMILES generated for 100% of the structures and subsecond ILP solution
-times in most cases. Representative examples, including Werner-type
-complexes, η-coordinated π-ligands, and metal–carbene
-motifs, demonstrate broad applicability. The framework supports large-scale
-structural annotation, automated chemical interpretation, and data-driven
-modeling of TMCs. A freely accessible web server for 3D TMC analysis
-and visualization is available at https://tmc-lewis-structure.streamlit.app/.&lt;/span&gt;</description>
-</item>
-<item>
-<title>e  MolFrag 2
-and  e  Synth 2: Sound Fragment-Based
-Molecular Decomposition and Reconstruction</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c01714/5450559/eMolFrag2-and-eSynth2-Sound-Fragment-Based</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c01714</guid>
-<pubDate>Wed, 14 Oct 2026 03:00:36 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c01714/1/m_ci6c01714_0006.svg?Expires=2147483647&amp;amp;Signature=oa-jPEmYBUtjpuD3tvgVC4lF59de0PzNVImKY1K84kcwu-PEKmw7-cZCyXQAW2v5rD2q3SgFmmGpRJ5650~Q8tBmgLu3MKnro3uFl8h~NCNpBN7Tm6Gj6rqwzpBSn61FzDB3~FVr0Pd8wu7OCnsyIwozCzcO~6LCVa6nC2NAgKPoRnwAGRs2sUDRdazXf~QfUR29mmGt-2T5ntaqtxJRWJk4yHh1nXzkAxGT-bUcQGvuP--Ko1j5PcAu0WtuVQMz8vb3J7J0qutCsMKUjc9HXWVK1engz-MOUVrfWANf18IRkzahdsHe96N9XsQCE74o1dYkmOR9LHMC88-~sT4hrg__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt=" e  MolFrag 2
-and  e  Synth 2: Sound Fragment-Based
-Molecular Decomposition and Reconstruction" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;We present &lt;span style="font-style:italic;"&gt;e&lt;/span&gt;MolFrag2 and &lt;span style="font-style:italic;"&gt;e&lt;/span&gt;Synth2, enhanced successors to &lt;span style="font-style:italic;"&gt;e&lt;/span&gt;MolFrag and &lt;span style="font-style:italic;"&gt;e&lt;/span&gt;Synth for fragment-based molecular decomposition and
-reconstruction. &lt;span style="font-style:italic;"&gt;e&lt;/span&gt;MolFrag2
-is a complete reimplementation of &lt;span style="font-style:italic;"&gt;e&lt;/span&gt;MolFrag in Python, using RDKit and graph-based molecular representations
-to preserve connectivity, identify free atoms, combine adjacent linkers,
-and avoid aromaticity ambiguities that impair downstream reconstruction. &lt;span style="font-style:italic;"&gt;e&lt;/span&gt;Synth2 generalizes fragment recombination
-by removing hard-coded molecular-property filters, supporting multiple
-bonds to a single brick atom, and adding a targeted reconstruction
-mode for soundness validation. Across 36,534 nonredundant DUD-E active
-compounds, the &lt;span style="font-style:italic;"&gt;e&lt;/span&gt;MolFrag2 → &lt;span style="font-style:italic;"&gt;e&lt;/span&gt;Synth2 workflow reconstructed every
-input molecule exactly (Tanimoto coefficient, &lt;span style="font-style:italic;"&gt;TC&lt;/span&gt; =
-1.0), whereas the original &lt;span style="font-style:italic;"&gt;e&lt;/span&gt;MolFrag→ &lt;span style="font-style:italic;"&gt;e&lt;/span&gt;Synth workflow
-reconstructed 51 of the 100 molecules in a benchmark subset. The upgraded
-workflow also produced broader recombinant chemical spaces, including
-higher entropy in a four-molecule diversity analysis (2.78 versus
-2.70). Both tools are open-source, platform-agnostic, and available
-for academic and commercial use.&lt;/span&gt;</description>
 </item>
 </channel>
 </rss>
