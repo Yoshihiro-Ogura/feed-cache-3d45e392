@@ -5,6 +5,13 @@
 <link>https://pubs.rsc.org/dd/latest-articles</link>
 <description>Digital Discovery (mirrored feed)</description>
 <item>
+<title>QMzyme: a Python package for automated and systematic QM-based enzyme modeling</title>
+<link>https://pubs.rsc.org/dd/article/doi/10.1039/d6dd00327c</link>
+<guid>urn:rsc-latest:d6dd00327c</guid>
+<pubDate>Wed, 02 Dec 2026 17:57:28 +0000</pubDate>
+<description>Authors: Arkanil Roy, Young Woo Kim, Heidi Klem&lt;br/&gt;DOI: 10.1039/d6dd00327c</description>
+</item>
+<item>
 <title>Synthesis-constrained molecular design with direct optimization of reaction conditions</title>
 <link>https://pubs.rsc.org/dd/article/doi/10.1039/d6dd00391e</link>
 <guid>urn:rsc-latest:d6dd00391e</guid>
@@ -26,7 +33,7 @@
 <description>Authors: Jack Stephen Baker, Gaurav Saxena, Thi Ha Kyaw&lt;br/&gt;DOI: 10.1039/d6dd00529b</description>
 </item>
 <item>
-<title>Machine Learning-Guided Tuning of Coordination Environment in Tungsten Single-Atom Catalysts for Enhanced Polysulfide Conversion in Li-S Batteries</title>
+<title>Machine learning-guided tuning of coordination environment in tungsten single-atom catalysts for enhanced polysulfide conversion in Li–S batteries</title>
 <link>https://pubs.rsc.org/dd/article/doi/10.1039/d6dd00509h</link>
 <guid>urn:rsc-latest:d6dd00509h</guid>
 <pubDate>Fri, 27 Nov 2026 12:02:46 +0000</pubDate>
@@ -1046,13 +1053,6 @@
 <guid>urn:rsc-latest:d6dd00315j</guid>
 <pubDate>Thu, 10 Sep 2026 16:03:35 +0000</pubDate>
 <description>Authors: Makenna Pennel, Akash Ramdas, Sean Gasiorowski, Sathya Chitturi, Willie Neiswanger, Nicholas Broadbent, Mike Dunne, Felipe H. da Jornada, Daniel Ratner, Christopher J. Tassone, Matteo Cargnello&lt;br/&gt;DOI: 10.1039/d6dd00315j</description>
-</item>
-<item>
-<title>[Graphical abstract added] Qubots: Open-Source Modular Laboratory Robots as Building Blocks for Flexible Assembly of Self-Driving Labs</title>
-<link>https://pubs.rsc.org/dd/article/doi/10.1039/d6dd00280c?rsc_ga=1</link>
-<guid>urn:rsc-graphical-abstract:d6dd00280c</guid>
-<pubDate>Thu, 10 Sep 2026 02:02:54 GMT</pubDate>
-<description>&lt;p&gt;&lt;a href="https://pubs.rsc.org/dd/article/doi/10.1039/d6dd00280c?rsc_ga=1"&gt;&lt;img src="https://rscj.silverchair-cdn.com/rscj/content_public/journal/dd/pap/10.1039_d6dd00280c/1/d6dd00280c-ga.png" alt="Graphical abstract" style="max-width:100%;height:auto;" /&gt;&lt;/a&gt;&lt;/p&gt;Authors: Pablo Quijano Velasco, Chang Jie Leong, Eleen H. H. Koay, Kedar Hippalgaonkar, Jayce Jian Wei Cheng&lt;br/&gt;DOI: 10.1039/d6dd00280c</description>
 </item>
 </channel>
 </rss>
