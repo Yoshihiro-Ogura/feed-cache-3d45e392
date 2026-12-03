@@ -5,6 +5,89 @@
 <link>https://pubs.acs.org/rss/jcisd8/asap.xml</link>
 <description>J.Chem.Inf.Model. (mirrored feed)</description>
 <item>
+<title>Reply to “Comment
+on Hybrid Graph–Machine
+Learning Framework for Accurate and Interpretable Band Gap Prediction”</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03828/5479991/Reply-to-Comment-on-Hybrid-Graph-Machine-Learning</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c03828</guid>
+<pubDate>Wed, 02 Dec 2026 13:00:43 GMT</pubDate>
+<description>&lt;span class="paragraphSection"&gt;We appreciate the methodological
+scrutiny presented in the Comment.&lt;a href="#ref1" class="reflinks"&gt;1&lt;/a&gt; Our
+original work combined physicochemical descriptors with CGCNN, SchNet,
+and pretrained MEGNet representations to examine the complementary
+value of structural information for band gap prediction.&lt;a href="#ref2" class="reflinks"&gt;2&lt;/a&gt; The concerns raised about feature provenance,
+potential target leakage, and reproducibility deserve explicit clarification.
+However, these limitations should be distinguished from the validity
+of the underlying hybrid-learning hypothesis.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Blood–Brain Barrier Exclusion (BBBX) Score:
+Designing Drugs That Do Not Enter the Brain</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c01528/5479855/Blood-Brain-Barrier-Exclusion-BBBX-Score-Designing</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c01528</guid>
+<pubDate>Wed, 02 Dec 2026 13:00:43 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c01528/1/m_ci6c01528_0006.png?Expires=2147483647&amp;amp;Signature=QH8vom9wyXaWREYQOzIidcjelYWgO-Jvwyk7M4uiE7l50308svwdFLjqyIHGLUBkRNK6olVX-RvD7ZU1YzjGlTDnF-D9Sa1Isvjc6YN2E7Li0azq89dn~mCqARghq0Wzpmv0TMKcwxasg4UWcllYJPRDgLadazwCEBy0Ur3bvsK2ikFYJNXtbe2udoRGisqTM69M-DSLIGFb2tBzWjYhkSVEd0tpVk~uUbnCMp5s5Cb5ZJndsGljV4YjdeNUkjIFYGF2zxyXPV9atjY1Lo0NbGX2ERivBCyMLGKFVI6vi8yOJ10Y3uhFMx82MJVvwY27XIAGNFhxZJU0ApLzpAkm~A__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Blood–Brain Barrier Exclusion (BBBX) Score:
+Designing Drugs That Do Not Enter the Brain" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;The
+blood–brain barrier (BBB) is an important physiological
+barrier that protects the brain by preventing entry of harmful substances
+into the central nervous system (CNS). While this barrier is effective
+at blocking most drugs from disrupting the tightly controlled environment
+of the CNS, certain classes of non-neurologic drugs can cross the
+BBB, potentially eliciting neurological side effects. Reliable prediction
+of BBB nonpenetrance can support the prioritization of peripherally
+acting compounds with suitable drug-like properties. Existing regression
+methods for BBB penetration can be limited by the scarcity of quantitative
+measurements for nonpenetrant compounds and thus tend to overestimate
+their logBB values due to imbalances in available data sets. To address
+this, we have developed a LightGBM-based model with a custom multitask
+loss function that learns from both measured logBB values and binary
+BBB penetration labels, including compounds lacking logBB values.
+Our model improves classification performance for identifying nonpenetrant
+molecules and reduces regression error for experimentally measured
+nonpenetrant compounds, with discrimination gains also observed under
+chemical-cluster-based cross-validation. It therefore provides a useful
+tool for both screening compounds and prioritizing molecules for experimental
+testing. Based on this, we introduce the BBB Exclusion (BBBX) Score,
+a scoring method that stratifies compounds by predicted BBB penetrance,
+with corresponding empirical  estimates of nonpenetrance probabilities.
+SHAP analysis identified influential feature clusters, from which
+we derived candidate rules associated with enrichment for BBB nonpenetrance
+within the studied drug-like chemical space. An additional hERG benchmark
+demonstrated improved classification when screening-derived labels
+supplemented quantitative measurements, supporting the applicability
+of the custom loss beyond BBB prediction.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Simulated Annealing
+for Reduced-Particle Representations
+of Large Multi-Domain Protein Dynamics</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02758/5479807/Simulated-Annealing-for-Reduced-Particle</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c02758</guid>
+<pubDate>Wed, 02 Dec 2026 12:00:40 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02758/1/m_ci6c02758_0005.png?Expires=2147483647&amp;amp;Signature=eRAre~oTAM8Etpy-zyy5ztWgkpSaeyokDa2X3cgXz2xXtsYECBcG0kxh-Pw-iv1xMYTiIh0veyZutfWy8owtXCpPardo85e2YdadNV65MaOZWaBXD-Qey9E8NZNb6DQsA1gjAjiIzGgLaQUY7mhpSfC5R9G3EQxdGA9OcjeM3KJ5cLIOmrW37IvyqvPwzLAW-C7pU3uoOIBoqbSapcanJLWTDtcQynxyI0Iy-JmwWU8uJP6hhXdvaMyzDtzJ~qpX0~QCpAOvAAWqrRGHwC3pVbZF1CIqTAIZg0a0bpOuc6Tz~ViWYvv79rTn2ud8sjYlRIQtAy6jqgUYaMg0Nr-HGQ__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Simulated Annealing
+for Reduced-Particle Representations
+of Large Multi-Domain Protein Dynamics" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Globular proteins often undergo large-scale domain motions
+that
+are usually essential for their functions. Even after performing long-time
+molecular dynamics (MD) simulations, extracting critical dynamic features
+remains challenging because of the coexistence of rigid domain movements
+and other disordered motions. Here, we propose a reduced-particle
+representation that contains domain centroids, hinge points, and optimized
+rotation points. The rotation points are automatically determined
+by simulated annealing, termed SARP (simulated annealing for reduced-particle
+representation), to maximize the correlation between principal component
+(PC) projections obtained with detailed and reduced-particle models.
+We applied SARP to three protein systems, including ribose-binding
+protein, adenylate kinase, and F&lt;sub&gt;1&lt;/sub&gt;-ATPase. SARP reproduces
+the dominant modes with a high correlation to the residue-level PC
+projections and successfully captures hinge bending and twisting motions
+in the three proteins by filtering out local fluctuations. SARP is
+applicable to both MD trajectories and nonsequential structural ensembles
+obtained by experiments, providing a versatile framework for analyzing
+domain motions and facilitating the coarse-grained modeling of large
+biomolecular systems.&lt;/span&gt;</description>
+</item>
+<item>
 <title>MolForge: Building
 Reproducible Molecular Data Sets
 at Speed and Scale</title>
@@ -5016,111 +5099,6 @@ familiar and extensible for custom chemoinformatics use cases. We
 put a strong focus on unified interfaces, ease of use, computational
 efficiency, customization, and extensibility. &lt;span style="font-style:italic;"&gt;scikit-fingerprints&lt;/span&gt; makes molecular machine learning faster to prototype, easier to
 reproduce, and simpler to deploy.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Bridging the Markush
-Gap in Optical Chemical Structure
-Recognition via a CLIP-Derived Visual Backbone and Synthetic Data
-Generation</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c00815/5451137/Bridging-the-Markush-Gap-in-Optical-Chemical</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c00815</guid>
-<pubDate>Wed, 14 Oct 2026 15:00:33 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c00815/1/m_ci6c00815_0013.png?Expires=2147483647&amp;amp;Signature=GC-2L0b6fqmMezJNL24K9yx-~xN8EBJS1d72GBEHwcXD1GcpLof6D4yxbl-SZgxgOH8WbaoEEKzpjxuGXQTsipVgcrYqmkvu~i6KxZr7IqsnfIaH2fFkgKtYFVhkdr4X762X0xM81THkX9G0KwTEzDTVAy91EU0AL3wcHH8cKNiY4X4hWPQBGEUzirP2RMITHgRRL3FsPqSfzba93RYm-7d9lt4Adnnb6sbY395~wBcMhYEal3Q4viCsLfXb-~s7MIvuOZ8Ae2MEgZ-IYxvkOUxA0qNf2bjkpoPK~Hq2LVsxCvBKH6DAL8VGzVUDoOqxND75ghI6dkh77a0Eu9oRkQ__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Bridging the Markush
-Gap in Optical Chemical Structure
-Recognition via a CLIP-Derived Visual Backbone and Synthetic Data
-Generation" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;The
-rapidly growing chemical literature contains invaluable information
-for pharmaceutical research and molecular biology, yet manual extraction
-on a large scale is increasingly impractical. Optical chemical structure
-recognition (OCSR), which converts molecular depictions into machine-readable
-representations, provides a key route toward automated chemical information
-extraction. However, existing OCSR methods remain limited in recognizing
-Markush structures, which are widely used in chemical documents, particularly
-pharmaceutical patents, because of their structural complexity and
-the scarcity of annotated data. Here, we introduce CLIP-OCSR, an encoder-decoder
-framework that integrates a domain-adaptively pretrained CLIP-RN50
-vision encoder with a transformer decoder for chemical structure recognition,
-with a focus on Markush representations. To address data scarcity,
-we developed a synthetic data generation strategy that produces diverse
-Markush images paired with pseudo-SMILES representations encoding
-substituent, frequency, and position variations. Benchmarking demonstrates
-that CLIP-OCSR achieves competitive performance on standard OCSR benchmarks
-and shows strong capability in recognizing Markush structures involving
-substituents and frequency variations. For structures with position
-variations, CLIP-OCSR generates pseudo-SMILES predictions that retain
-the corresponding positional information, enabling the downstream
-enumeration of possible positional isomers. Beyond image-only OCSR,
-we extend CLIP-OCSR toward multimodal Markush structure extraction
-by integrating graphical recognition with LLM-based textual variable-definition
-extraction, enabling downstream structure instantiation. Overall,
-this work advances automated recognition of complex chemical structures
-and provides a framework for the structured extraction of Markush
-information from chemical documents.&lt;/span&gt;</description>
-</item>
-<item>
-<title>PDI-Spot: A Robust Representation Learning Framework
-for Identifying Energetic Hotspots in Protein–DNA Complexes</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c01579/5451126/PDI-Spot-A-Robust-Representation-Learning</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c01579</guid>
-<pubDate>Wed, 14 Oct 2026 14:00:38 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c01579/1/m_ci6c01579_0005.png?Expires=2147483647&amp;amp;Signature=upUTaLmuovTGPN4uc-VKGdmbUr-A5EXhTMQI5eV-o~G1yHKKno9zDmFMEvWCRgnaMs50jjZrAXbfCFKumhJr4J6pwXRhTMZ46Sw4vCOFaHL~NFP0UxQtgqHl5JqrTZwLzfylIQfZaMkWP0TYgzt6G5CrRubesagF4adgSXwlImjVga83uyOm-GVlxrv9OBdrgp421OgeUs6p0Y-oRo3n4N2YBW~DQkhNodLFxR~pQUAGNwf27h4jGEn7uufBg5ujVlKG29PLg8nqSKyvaUAUbpP4L5RcbgXhrwmILJBasY0cxIQ2ZzG08IGNPpgJwnZiGIe2wBm048pxfy-RRrRlXQ__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="PDI-Spot: A Robust Representation Learning Framework
-for Identifying Energetic Hotspots in Protein–DNA Complexes" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;The binding affinity
-of protein–DNA complexes is concentrated
-within a subset of interface residues, called “hotspots”,
-which are critical for maintaining stable interactions. Therefore,
-identifying these energetic anchors is essential for elaborating on
-how mutations disrupt transcriptional regulation and for identifying
-druggable regions within disease-associated interfaces. In this study,
-we introduce our novel prediction model, PDI-Spot, that leverages
-representation learning to capture the complex features of protein–DNA
-interfaces. Unlike traditional methods that rely on limited, handcrafted
-descriptors, PDI-Spot extracts high-dimensional, structure- and sequence-driven
-representations to achieve better predictive performance. We trained
-the PDI-Spot model on a curated protein–DNA complex data set
-and rigorously validated its performance on an independent test set
-to ensure generalizability across different structural families. Following
-the extraction of residue-level embeddings, an optimal feature set
-was identified through a combined approach of minimum redundancy maximum
-relevance and multilayer perceptron architectures. By training a neural
-network on the optimal feature set, we developed a robust predictive
-framework for hotspot identification. On an independent test set,
-PDI-Spot achieved an AUROC of 0.809, an F1-score of 0.667, and a Matthews
-correlation coefficient of 0.625. We also verified via permutation
-tests that PDI-Spot captures biologically meaningful patterns beyond
-random chance. PDI-Spot consistently demonstrates competitive performance
-compared to state-of-the-art methods, providing a reliable model for
-mapping the energetic landscapes of protein–DNA interfaces.
-The source code and pretrained models are publicly available at https://github.com/ebsrn0/pdi-spot.git.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Evaluation of Physics-Based
-Pose Prediction and the
-Role of Receptor Flexibility in a Community Antiviral Blind Challenge</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02582/5450867/Evaluation-of-Physics-Based-Pose-Prediction-and</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c02582</guid>
-<pubDate>Wed, 14 Oct 2026 12:00:36 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02582/1/m_ci6c02582_0011.png?Expires=2147483647&amp;amp;Signature=pcVjUUC0grMypD2CajtvUIyslbWhhJe8zm-0aC0fVh1NKra2b~SOoTMsz2GA563T0PnjccHlFPRhwp5wWuKXdpL69O8u2dC1Mf7Cj7UGRTAGHJ~V~MsrkfDaURz0c9je2nS~cht67l1NJHkv6S7s7Gs2Nmz7yxdC6ASxSj9w9CDa997vpvYrcEfkl0~MfxGyW72NznzbOL9szP6wXbdXCj2QGXmIpDaVHG9~vaeNBc7Zrxu3lnHM5D4eDzOmA-HN5sZlCd4j2Wh2h9v5QZVAJGvXAFmoPBKFTZBjPf~kCcwNAxss23V20mkBKOgl-pkIFEp5cypGG99qaEeiDN5k-A__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Evaluation of Physics-Based
-Pose Prediction and the
-Role of Receptor Flexibility in a Community Antiviral Blind Challenge" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Prediction of protein–ligand binding modes is
-a key step
-in computer-aided drug design, since incorrect pose prediction inevitably
-limits the achievable accuracy of downstream physics-based affinity
-predictions. The ASAP-Polaris-OpenADMET antiviral competition was
-launched in 2025 as a means to prospectively test computational methods
-across a range of measurements that guide early prioritization during
-a drug discovery campaign including pose prediction. Here, we describe
-our two open-source, physics-based entries to the pose prediction
-challenge, which are based on templated molecular growth with hybrid
-machine learning/molecular mechanics interatomic potentials. We show
-that our approach was among the top-performing physics-based methods,
-and with a retrospective change to the workflow to make greater use
-of the training data as templates, we obtain a success rate of 74%
-across SARS-CoV-2 and MERS-CoV main protease target protein structures.
-Finally, we investigate the importance of receptor side-chain flexibility
-on retrospective performance. We find that building poses against
-an ensemble of feasible side-chain conformers is useful in generating
-improved binding poses but that the tested scoring functions are unable
-to successfully pick out native structures from the generated ensemble.&lt;/span&gt;</description>
 </item>
 </channel>
 </rss>
