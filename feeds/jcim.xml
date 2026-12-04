@@ -5,6 +5,75 @@
 <link>https://pubs.acs.org/rss/jcisd8/asap.xml</link>
 <description>J.Chem.Inf.Model. (mirrored feed)</description>
 <item>
+<title>Discovery of Structured
+mRNA Regions Amenable to Small-Molecule
+Targeting: A Focused Analysis of Human BNIP1</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02828/5480624/Discovery-of-Structured-mRNA-Regions-Amenable-to</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c02828</guid>
+<pubDate>Thu, 03 Dec 2026 13:00:43 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02828/1/m_ci6c02828_0003.png?Expires=2147483647&amp;amp;Signature=DktI63br93mh~NKkocAPzTwOH9rjNciuz23vuppOixsM1QQFMlqKAz3hmiULXJcUiJZrVgV2vNWFQzmveeaM088d~z~SsBZAOdd0kbHYf4UJ-poaXkCPx5UT7YSkgyTDSWdFLUTQ6DUpxXm5b3aPkvj3NwQbH71tlAwyRjJEkzv8UkbW7gbACKYyhPgpm8Y6sDbjGCQm3Fb5CwmDRJDtvcCEeW6xSt~Vu5wVKIg5bw7G90rjtnnhI0pueZNIofZH5g7etx~vnOMaWffasARaLOFnJ-lF8AVD6CozPILk-cRfqhyI5vDLPPfnmAub1ngB-2nKz9fiMJjIdvPwECr69w__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Discovery of Structured
+mRNA Regions Amenable to Small-Molecule
+Targeting: A Focused Analysis of Human BNIP1" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;RNA has emerged as a compelling target class for small-molecule
+intervention, yet identifying which regions of a long transcript adopt
+stable, ligandable structures remains a central challenge. Here, we
+present an integrated in silico framework for the discovery and prioritization
+of potentially druggable RNA motifs. Our pipeline combines sliding-window
+thermodynamic stability scanning (ScanFold), evolutionary conservation
+and covariation analysis, and RNA-binding-protein site cross-referencing
+to nominate candidate folds, followed by ensemble-based 3D modeling
+and structure-based virtual screening. We demonstrate this workflow
+on human BNIP1 pre-mRNA, an ∼20 kb transcript encoding a protein
+that is poorly tractable to conventional structure-based drug design
+due to intrinsic structural disorder. Across the full-length transcript,
+the pipeline prioritized a single conserved 102-nucleotide multibranch
+structure (S102) overlapping the stop codon and 3′UTR. S102
+features tetraloop hairpins, a U-bulge motif, and statistically significant
+covariation supporting both its structural integrity and functional
+relevance. Ensemble modeling and virtual screening identified well-defined
+binding cavities and yielded high-ranking small-molecule hits. Computational
+predictions were evaluated experimentally using dual-luciferase reporter
+assays and NMR spectroscopy. Deletion of S102 in the reporter construct
+supported a regulatory role of this RNA sequence in gene expression,
+whereas NMR experiments identified compounds exhibiting detectable
+interactions with S102. However, these compounds did not produce reproducible
+modulation in the reporter assay. This work provides a generalizable,
+reusable computational framework for converting structurally complex
+transcripts into prioritized, potentially druggable RNA targets.&lt;/span&gt;</description>
+</item>
+<item>
+<title>BCover: An Electronic Structure-Based Scoring Suite
+for Reaction-Aware Covalent Docking</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02483/5480445/BCover-An-Electronic-Structure-Based-Scoring-Suite</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c02483</guid>
+<pubDate>Thu, 03 Dec 2026 05:00:34 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02483/1/m_ci6c02483_0009.png?Expires=2147483647&amp;amp;Signature=dQG1J5AnL8UE57txZK-Rx-DPJrtb9yVG61h1BYXbN7k5EX5WWcE8IUcjEtoN7z9Ve4qx0Ml18wxn0TvdMKFB~SuEVfmm1W-mThw0ExGahoR03B0pVGsASwA4pbVH63i4BoteLnN6xAwcwcWYMcsSJxzCDMQ3skrnyk~jjtF9NsZKYTo2fNhylIvzY8AZW-Ak6U~aGjswfNrtjnZ3G591R0kp-pq3eY5kN~lRPOciXOSIFdH-kJUfLV8cgW3wOlN4x6kj8TpLO4r5TakRezJUvXiUvhHjkkOLN0lMvKM5v48jHt3aNh0LL-u~39TzlBmrhRwenjWWbecgzd8RIYGezQ__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="BCover: An Electronic Structure-Based Scoring Suite
+for Reaction-Aware Covalent Docking" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Covalent virtual screening requires
+ranking compounds according
+to both their noncovalent recognition and their ability to adopt a
+reaction-competent geometry with an appropriately reactive warhead.
+Here, we introduce BCover, a covalent scoring suite that combines
+prereactive docking with quantum-chemistry-derived ligand reactivity
+descriptors and the electrostatic properties of the protein pocket.
+Quantum-chemical descriptors are aggregated using a nonlinear tree-based
+scoring model. BCover was evaluated retrospectively on the COValid
+benchmark, comprising nine targets and ten reactive sites. Its performance
+was compared with AutoDock, DOCK6, DOCKovalent, AlphaFold3 with Rosetta
+rescoring, and AlphaFold3 confidence-based ranking. BCover achieved
+an average adjusted LogAUC of 31% (48% max), average ROC-AUC of 0.86
+(0.93 max), and average EF1 of 13 (34 max). Its average adjusted LogAUC
+exceeded that of the classical docking methods and AlphaFold3-Rosetta,
+although AlphaFold3-mPAE achieved the highest overall enrichment.
+With an average runtime of approximately 10 s per ligand, BCover demonstrated
+the best combined performance in terms of runtime and adjusted LogAUC
+among the benchmarked tools when target structures were provided.
+These results demonstrate that combining docking-derived geometry
+with ligand electronic reactivity and pocket electrostatics provides
+an efficient and interpretable approach for covalent ligand prioritization.
+BCover is designed for high-throughput screening, complementing more
+computationally demanding QM/MM and free-energy calculations during
+subsequent lead optimization.&lt;/span&gt;</description>
+</item>
+<item>
 <title>Reply to “Comment
 on Hybrid Graph–Machine
 Learning Framework for Accurate and Interpretable Band Gap Prediction”</title>
@@ -5036,69 +5105,6 @@ clinical trial records further supported candidate prioritization.
 Thus, UCEC provides a reliability-aware approach for prioritizing
 graph-supported NP-disease candidates and generating traceable mechanistic
 hypotheses for subsequent validation.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Integrating Gaussian
-Accelerated Molecular Dynamics,
-β-Variational Autoencoders, and Markov State Models Reveals
-the Activation Landscape of FGFR3 Kinase</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02262/5451586/Integrating-Gaussian-Accelerated-Molecular</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c02262</guid>
-<pubDate>Thu, 15 Oct 2026 03:00:34 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02262/1/m_ci6c02262_0011.png?Expires=2147483647&amp;amp;Signature=VdOkrrJ2jMb42w7skFQE0C1TSk1Idi5Ia-N90xcxiI3pG4ZPuq7SFxLSICBbfh8iSJrGtE5caux-zq5ut8wOfno4odCBxyu3-JDZKnhyyZ4yRQ~LGudSLv16RgZgoBWLyb8IjMeLmpKeXj4zLr7FABaePOk96OUHWKHu42qiS5I58GHOfMJFv3rv5855PESieXM5anr-4-nm7-AD~A5q8xIqhPAkaQZd39oNyDF1QhY~KQVVjsTVqRBbahnWbYYHaD-7~xLBhg31sgFd0ZTP4ZOjQtaAQV80h9-CiUXCFz~6LRVs~Ecr3zPVRxeVg9PY1cJ6qd0aK4a~iUXQsKJjnw__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Integrating Gaussian
-Accelerated Molecular Dynamics,
-β-Variational Autoencoders, and Markov State Models Reveals
-the Activation Landscape of FGFR3 Kinase" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Fibroblast growth factor receptor 3 (FGFR3) kinase plays
-a crucial
-role in cellular differentiation, proliferation, and skeletal development.
-Activation of the kinase domain through phosphorylation regulates
-the downstream signaling cascades, and its dysregulation leads to
-human dwarfism, skeletal dysplasia, and multiple cancers. However,
-the mechanistic basis of FGFR3 regulation by phosphorylation and ligand
-binding remains unclear. Here, we introduce an integrated GaMD-βVAE-MSM
-pipeline, a hybrid physics-ML framework for studying kinase activation.
-Gaussian-accelerated molecular dynamics (GaMD) enhances simulations
-by reducing the energy barrier. The variational autoencoder with tunable
-regularization was used for nonlinear dimension reduction and identifying
-slow collective variables. The Markov state model (MSM) was used for
-identifying metastable states spanning active-inactive conformations.
-Our results show that phosphorylation drives pronounced domain rearrangement
-and activation-loop dynamics. The coordinated movement of the molecular
-brake and regulatory spine governs the kinase activation. Ligand interaction
-stabilizes the active phosphorylated state with a free energy of −19
-kcal/mol. Protein structure network analysis uncovers the long-range
-allosteric pathways. The potential regulatory sites involving αCβ4,
-β34, and β45 loops can be further exploited for allosteric
-intervention. Overall, this study highlights that phosphorylation
-and ligand binding dual regulate FGFR3 kinase through allosteric communication
-networks. The integrated GaMD−βVAE–MSM pipeline
-provides mechanistic insights into FGFR3 activation and may help the
-rational design of next-generation FGFR3-targeted therapeutics resistant
-to gatekeeper mutants.&lt;/span&gt;</description>
-</item>
-<item>
-<title>scikit-fingerprints : A Python Library
-for Scikit-Learn-Compatible Molecular Fingerprints and Chemoinformatics</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02602/5451451/scikit-fingerprints-A-Python-Library-for-Scikit</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c02602</guid>
-<pubDate>Wed, 14 Oct 2026 19:00:34 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02602/1/m_ci6c02602_0015.png?Expires=2147483647&amp;amp;Signature=YEBjaF6jrCNp2acElXvZFyInnErlJB5mmoaF9-N3A1UmP0gWBW~FhwXX75h3shM~pnpwLMwP3UXYnqu7x-k7wWUWXytYkZVxndaBhp9L4zlzbKqbawSBukHOS3ofWlYCXvtQrw5yE6YC-6THOJ6TdvaLj70QvMoM61XdM1cK0o9htR-oiKJzooXT-mpm2KEABM2oDBJpP8tKWFFvPEag1aWDQHneOKO3DWm0gBqiyFCV~k7dHjANK1hshNiZMmD1S-BvWfN6VLmmfZQdYwSMwC2q7UnDYGC8F~Ver6bdRuwiA6z5BzB21jQl-8GEDeQ0dnEsQe2aEBbU7eqLZTynFw__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt=" scikit-fingerprints : A Python Library
-for Scikit-Learn-Compatible Molecular Fingerprints and Chemoinformatics" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;We present &lt;span style="font-style:italic;"&gt;scikit-fingerprints&lt;/span&gt;, a comprehensive,
-fully scikit-learn-compatible library for molecular machine learning
-in Python, based on RDKit. Molecular fingerprints and related functionalities
-are workhorses of chemoinformatics, yet the widely used open-source
-frameworks are not compatible with the wider Python machine-learning
-ecosystem based on scikit-learn conventions. &lt;span style="font-style:italic;"&gt;scikit-fingerprints&lt;/span&gt; closes this gap, bringing molecular fingerprints, molecular filters,
-similarity and distance measures, applicability domain estimation,
-data-splitting strategies, and more under a single familiar interface.
-Scikit-learn compatibility means that an entire chemoinformatics workflow,
-from a raw SMILES string to a deployable model, can be assembled from
-composable building blocks and can reuse the mature tooling of the
-surrounding ecosystem. The underlying RDKit code makes the library
-familiar and extensible for custom chemoinformatics use cases. We
-put a strong focus on unified interfaces, ease of use, computational
-efficiency, customization, and extensibility. &lt;span style="font-style:italic;"&gt;scikit-fingerprints&lt;/span&gt; makes molecular machine learning faster to prototype, easier to
-reproduce, and simpler to deploy.&lt;/span&gt;</description>
 </item>
 </channel>
 </rss>

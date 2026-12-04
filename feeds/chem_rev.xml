@@ -5,6 +5,72 @@
 <link>https://pubs.acs.org/rss/chreay/asap.xml</link>
 <description>Chem.Rev. (mirrored feed)</description>
 <item>
+<title>Robotic E-Skin:
+Sensing, Computation, Display,
+and Power</title>
+<link>https://pubs.acs.org/chreay/article/doi/10.1021/acs.chemrev.6c00537/5480940/Robotic-E-Skin-Sensing-Computation-Display-and</link>
+<guid>http://dx.doi.org/10.1021/acs.chemrev.6c00537</guid>
+<pubDate>Thu, 03 Dec 2026 21:00:37 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/chreay/pap/10.1021_acs.chemrev.6c00537/1/m_cr6c00537_0036.png?Expires=2147483647&amp;amp;Signature=kskSCS7e1Il4~PObvlLs3jcwsbZqOnd0BbP0nU~tFF4IIw51BSP17IYUxc~WOfsp-RU9YVjBJoL-Lub~MHZuI3MPj79ARN9otP1Xn2KmQcq0icuL3crT61gWy0SjPDkFKjTXCP6ZzDylzsDdmiPt5rsJiCHyKjPFg8EC~YukrPn2D9BF9Z6Plvh~N77ZlRA74OPNOA-NgoKmF0Fw98Owllepo1DS8lNwtQ3q~IGd2KkfarIFBl5RwJzytyxqpAe5ljFRyKf~CZ06J4IIGwhLfgOmsftb5qeP1H7XwtyB6YGv~HU37HZKekeIg6XqzTNHouQARQPcmdG6GuBFzVJrkg__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Robotic E-Skin:
+Sensing, Computation, Display,
+and Power" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Robotic electronic skin (e-skin) is evolving from a soft
+sensor
+layer into an integrated interface that enables machines to perceive
+contact, process distributed information, communicate internal states,
+and operate under practical energy constraints. This transition requires
+multimodal sensing, embedded computation, feedback/display functions,
+and distributed power to be combined within thin, compliant platforms
+that remain reliable on deformable robot bodies. In this Review, we
+examine how materials chemistry, structural mechanics, device transduction,
+circuit architecture, data processing, display integration, and energy
+systems jointly determine robotic e-skin performance. We discuss sensing
+modalities and metrics in terms of signal separability, calibration
+stability, readout scalability, and task-level relevance rather than
+isolated sensitivity alone. We then review distributed and neuromorphic
+computing strategies, deformable displays for feedback and communication,
+and distributed energy architectures that constrain autonomy, compliance,
+thermal load, and system lifetime. Across these topics, we emphasize
+cross-layer trade-offs, including mechanical mismatch, signal coupling,
+wiring burden, latency, heat generation, and data–energy management.
+Finally, we outline design principles for moving robotic e-skins from
+component demonstrations toward deployable systems for humanoids,
+soft robots, prosthetics, and wearable robots.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Thermodynamics
+of Polymer Mixtures: From Classical
+Theories to Data-Driven Modeling</title>
+<link>https://pubs.acs.org/chreay/article/doi/10.1021/acs.chemrev.6c00430/5480939/Thermodynamics-of-Polymer-Mixtures-From-Classical</link>
+<guid>http://dx.doi.org/10.1021/acs.chemrev.6c00430</guid>
+<pubDate>Thu, 03 Dec 2026 20:00:38 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/chreay/pap/10.1021_acs.chemrev.6c00430/1/m_cr6c00430_0016.png?Expires=2147483647&amp;amp;Signature=UATL78wk8egC8kdJjUh~DPIn~TZqsJzt-fzjCQIAhb7Sim4qjBMOurEQ5pLPluy~7-Ho3xUrUGtCUunAnluaXjvQpVBeUVnV1Oye2ZCaJMsXixJXkf6DDZIfEJdQ8Fbd95uy8l4o2g-XLvFM-WTvgRHIrFKSZ6sNW27kaeyUbUaapiu9s7DQPTCnQdLOGTSeSuhEaIUugx7BAyuTfgJNAGsIPJNsEEid31fcJktXogBvUh4fJzNfoFcsSkfGH7stwPSunlFp~ej82sfK8nKC0HvKShs4Sjbbllx7giqKDw5op7HuL2SZPivQXMJ2opYt9Y7-oNCYpP44ONQd0lb8PA__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Thermodynamics
+of Polymer Mixtures: From Classical
+Theories to Data-Driven Modeling" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Thermodynamics underpins our ability to predict and control
+the
+behavior of matter, from molecular liquids to engineered polymers.
+Predicting polymer-mixture behavior remains limited: connectivity,
+architectural diversity, polydispersity, and complex intermolecular
+interactions drive intricate phase behavior. As polymer blends and
+soft materials advance energy storage, sustainable manufacturing,
+biomedical delivery, and composites, robust, physically grounded mixture
+models are increasingly needed. Recent data-driven modeling developments
+provide an avenue for polymer phase behavior predictions, while machine
+learning (ML) adoption creates an urgent need to review the existing
+models and the future direction of the field. This review surveys
+theoretical foundations and modern modeling strategies for phase equilibria
+and thermodynamic properties in polymer mixtures, emphasizing how
+they differ from and extend classical, simple-fluid theories. The
+necessity of enforcing thermodynamic consistency and data-driven constraints
+to ensure transferability and avoid spurious predictions when extrapolating
+beyond limited data sets is discussed and identified as an important
+consideration for future ML models. The role of ML and hybrid physics–ML
+models in accelerating materials discovery while preserving interpretability
+is examined. By consolidating methodologies, assessing predictive
+capabilities, and identifying open challenges, this review outlines
+a path toward next-generation thermodynamic models for polymer-mixture
+design across the largely unexplored landscape of soft-matter chemistry.&lt;/span&gt;</description>
+</item>
+<item>
 <title>Reticular Framework-Based
 Catalysts with Single-Metal
 Sites</title>
