@@ -5,6 +5,78 @@
 <link>https://pubs.acs.org/rss/jcisd8/asap.xml</link>
 <description>J.Chem.Inf.Model. (mirrored feed)</description>
 <item>
+<title>Artificial Intelligence
+in Drug Repurposing for Cancer
+across Knowledge Contexts</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03043/5481890/Artificial-Intelligence-in-Drug-Repurposing-for</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c03043</guid>
+<pubDate>Sat, 05 Dec 2026 15:00:41 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c03043/1/m_ci6c03043_0005.png?Expires=2147483647&amp;amp;Signature=GOHx6ALGyQSceMYGOg8WBBqem9URNp5sg0ROTdLojEjrFF7uOfUqqZ2GR2TglARly2AOXCnPNHByonWTDrIQi7-GegmdOBelQ5YOlXSQaHp8g5s4Ib98KxpYLX8zBe3wCKPQdBZDZLLYxt-lzsexl-Lr~F4yf5bpIn8WcUv1xxup3xeVGrMmM16R2flJJKTSJQ6giHWZ02~wprZvOn1WwHMxm09ddP5Jcxs4Ti87nR8IqsseHA9cLGWYpj6njJjUlo54KVG1L9gqBvi0Kh032nSKCEVQcZ05tG6W8shDcMt~PaCn9lh6p-qaQDaCuJaheHT9NOg5VF0hExe-zUCNuw__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Artificial Intelligence
+in Drug Repurposing for Cancer
+across Knowledge Contexts" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Drug repurposing offers a cost-effective and accelerated
+strategy
+for oncology drug discovery, yet the complexity and heterogeneity
+of cancer exceed the capabilities of conventional computational and
+experimental approaches. Artificial intelligence (AI) has emerged
+as a powerful tool for extracting therapeutic insights from diverse
+biomedical data sources, enabling repurposing strategies that can
+adapt to different levels of prior knowledge. We organize AI-driven
+cancer drug repurposing approaches into four complementary knowledge
+contexts. In the known target context, AI prioritizes candidate therapeutics
+for established molecular targets by using drug-target interaction
+modeling. In the known cancer biology context, machine learning and
+deep learning leverage multiomics, interactome, and single-cell data
+to decode disease mechanisms and identify therapeutically feasible
+targets. In the known drug effect context, drug perturbation signatures,
+pharmacogenomic profiles, and network relationships functionally match
+drugs to cancer states and uncover previously unrecognized therapeutic
+opportunities. In the known biomedical evidence context, knowledge
+graphs, biomedical language models, and graph learning methods integrate
+biomedical and clinical knowledge to identify latent drug-disease
+associations and generate repurposing hypotheses on a large scale.
+Across these contexts, AI shifts repurposing from isolated association
+testing toward integrated inference across molecular, cellular, pharmacological,
+and clinical evidence layers. Finally, we discuss the current limitations
+and future directions to facilitate translational success.&lt;/span&gt;</description>
+</item>
+<item>
+<title>AlloyAgent: An
+Auditable Agent for Composition Design
+and Atomistic Simulations of Alloys</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02959/5481779/AlloyAgent-An-Auditable-Agent-for-Composition</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c02959</guid>
+<pubDate>Sat, 05 Dec 2026 14:00:35 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02959/1/m_ci6c02959_0016.png?Expires=2147483647&amp;amp;Signature=JgaD~quGLU6RuZoABCvQvYxCsX3K9m8~z8KhJZiUwCVzPpX3a2fcKA~8fbZnyXcOhVGFiM-HeJptH7SD2SGnWwcUvi87h1s3ZGRNajerOjxHsL2Fc1xratWQFbqs3V6wK5ahUomUg9lZzGXUh24OfyQ-Hpr1-KrhL1~O5FX6-e9hJpJDMPkIL0futHnYaX1s7kgijGDl-L-QMBGP0htihNreeoPevsQtVKz5Ny0CT5JpVZMcG0Jc3-FIMegOHjWeDfRpyxZgD3AHShavSHpZlPsvj-~4g61CBtHzGL-62M2HeMPCtE-qlo-YxMkCfdkiZkvt77nCu8MScRVDwdSE9w__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="AlloyAgent: An
+Auditable Agent for Composition Design
+and Atomistic Simulations of Alloys" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Alloy research increasingly relies on data-driven modeling,
+composition
+optimization, and atomistic simulation. However, these workflows are
+distributed across separate scripts, models, and result files, which
+complicates provenance tracking and reproducibility. Herein, we present
+AlloyAgent, an auditable agent that integrates alloy property prediction,
+composition design, and atomistic simulation within a traceable workflow.
+A large language model (LLM) interprets natural-language requests
+and organizes them into structured tasks, while AlloyAgent modules
+validate the inputs and perform scientific calculations, keeping language
+interpretation separate from scientific execution. AlloyAgent combines
+composition parsing, semiempirical descriptor construction, interpretable
+machine learning, multiobjective optimization on the composition,
+and atomistic simulations. In representative cases, the phase-structure
+classifier achieved a macro-F1 score of 0.782 on the independent test
+set, while liquidus temperature and ultimate tensile strength (UTS)
+regressors achieved the coefficient of determination (&lt;span style="font-style:italic;"&gt;R&lt;/span&gt;&lt;sup&gt;2&lt;/sup&gt;) values of 0.927 and 0.725, respectively. In a ten-element
+alloy system, AlloyAgent explored trade-offs between maximizing predicted
+liquidus temperature and UTS, then selected 20 compositionally diverse
+candidates from the predicted Pareto front. For FeNiCoCrCu, AlloyAgent
+used the classical potentials (EAM and MEAM) for tensile, shear, and
+nanoindentation simulations and mean squared displacement (MSD) analysis,
+and the machine learning potentials (MACE and MatterSim) for tensile
+and shear simulations. Overall, AlloyAgent links task parameters,
+models, candidate compositions, simulation inputs, and outputs into
+an auditable evidence chain, providing reusable and traceable support
+for subsequent experimental or high-accuracy computational validation.&lt;/span&gt;</description>
+</item>
+<item>
 <title>The Heisenberg
 Fingerprint: Quantum-Informed Molecular
 Similarity from Neural Network Potential Hidden States</title>
@@ -5050,75 +5122,6 @@ These results provide an atomistic description of gallium mediated
 metal substitution in KatG and offer mechanistic insight into gallium-based
 antimicrobial strategies, supporting the rational design of new iron-mimetic
 antibacterial agents.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Interpretive Limits of Cross-Split AUPRC Differences
-in Deep Learning-Based Antibiotic Screening</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03208/5452357/Interpretive-Limits-of-Cross-Split-AUPRC</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c03208</guid>
-<pubDate>Fri, 16 Oct 2026 04:00:42 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c03208/1/m_ci6c03208_0002.png?Expires=2147483647&amp;amp;Signature=NdPvaSXJ3VAaU0KFRO4ttyLqKEG5b-hb7-g51B5h9SetSHWxoI9AM~Dm0EVUZaSVDWxCtdChhpl0APVgccCWMKLTh~4BaGhYUpTz4C0suDRXv9kqLB5XYDOU1y6KvKwI-NWJwrB7nf9N7CX45ksP3XUYhpN~MtFpuh82lD5~jfU-WU3ls2mSjdYXAxEuxOHPL5g5nDsGDStJB-ctNr5vkJ7p4sxvYo4WT1SWLZy881rYDcarJh7CaY2-HV5RwWwmJhxfvBHN2GRudRHYS2gi~KT4DZ7aBOmNPZCZf4FiUr0PApCT84IA6biBEVBHedt4nwFrYZ~T093Bwx4kr9cIyw__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Interpretive Limits of Cross-Split AUPRC Differences
-in Deep Learning-Based Antibiotic Screening" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Deep
-learning expands the chemical space accessible to antibiotic
-discovery, making interpretation of evaluation results increasingly
-important when only a few compounds can be prioritized from vast candidate
-libraries. AUPRC depends on test-set prevalence, while molecular splitting
-can alter training-to-test structural relatedness and test-set class
-composition, so when prevalence differs across splits, a cross-split
-AUPRC difference alone cannot quantify how much of the performance
-change is attributable to structural differences. Cross-split comparisons
-should therefore report test-set size, positive count, prevalence,
-splitting method, and the precision-recall summary metric, while direct
-model comparisons should use the same fixed independent test set whenever
-possible. Claims about practical screening utility should also consider
-top-k performance, early enrichment metrics, or prospective experimental
-hit rates under a prespecified budget, so that evidence remains aligned
-with the scientific claims it is intended to support.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Building a Physically
-Interpretable Compressed Chemical
-Space via Grid-Based Optimization</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c01542/5452349/Building-a-Physically-Interpretable-Compressed</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c01542</guid>
-<pubDate>Fri, 16 Oct 2026 03:00:50 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c01542/1/m_ci6c01542_0015.png?Expires=2147483647&amp;amp;Signature=ivwHgkHx1yU~CrwdOGBBEWhiGWEBtiPu1ayUWsSmKATpyH8v~L~1WGWCRVdOsUR65L--gkfIu9p2JZi5u9u3~03C9jVm61w329y4CbKDlEIQxz1iNlrVeBJy2~bNe2~OhV3J22ClVq6nEKfl18axsAVTXQpFqsMVrL3SVWp~jy~wxWQ18eYa2CU~n4PGuz6lIzoRqNVeM6qhJN~43YKF47-cG8GxcWDap~YbCZ700spkxILCJIP989cjZ0oygH1ROmqDOPZ1fdHetPBg4dYs86Wt8gYZxKcQaq3YNVMyOaMCjJvRfWnsWHWjzk9PNEblZWTcBmjDAQeLXEKNOBX3lA__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Building a Physically
-Interpretable Compressed Chemical
-Space via Grid-Based Optimization" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;In recent years,
-deep generative models have been increasingly
-adopted for molecular optimization and design. In many such models,
-molecules are encoded into latent spaces that provide compact representations
-of their features. However, these latent spaces remain difficult to
-interpret in physical terms, and it is unclear how much structural
-and molecular information is retained under compression. This limitation
-becomes especially important when molecular behavior depends on specific
-three-dimensional arrangements embedded in an environmental context.
-Here, we introduce COMPRESS (Compression Of Molecular Physical fields
-into Reduced Spatial Sites), an optimization framework that represents
-a small molecule using a fixed number of physically parametrized spatial
-sites. Each site is defined by three spatial coordinates and three
-interaction parameters, yielding a fixed-size representation that
-remains directly interpretable in physical terms. To preserve molecular
-information, COMPRESS representations are optimized to reproduce the
-density, electrostatic, and van der Waals fields of the corresponding
-all-atom molecule on discretized three-dimensional grids. We systematically
-evaluate how molecular information is retained as the number of sites, &lt;span style="font-style:italic;"&gt;K&lt;/span&gt;, is reduced. Our analysis covers benzene, 20 chemically
-diverse chemical scaffolds, benzene dimers, protein–ligand
-complexes, and 10,000 molecules chosen from the GEOM-Drugs data set.
-Across systems, field agreement deteriorates slowly at high resolution
-and then undergoes a rapid, pronounced transition at lower resolution.
-We further find that &lt;span style="font-style:italic;"&gt;K&lt;/span&gt; = 25 conformers capture about
-97% of the molecules from GEOM-Drugs under a loss threshold of 0.05,
-which we use as an indicator of fidelity. These results show that
-COMPRESS can provide a fixed-size, physically interpretable molecular
-representation, enabling compression to be evaluated directly using
-molecular interaction fields and resulting physical quantities. We
-also introduce a decoder that reconstructs all-atom structures directly
-from a COMPRESS representation, showing that the representation can
-support molecular generation in addition to field-preservation analysis.
-Finally, rationally modified COMPRESS representations through changes
-to site charge and size or the addition or removal of sites are shown
-to generate realistic chemical compounds upon decoding.&lt;/span&gt;</description>
 </item>
 </channel>
 </rss>
