@@ -5,6 +5,79 @@
 <link>https://pubs.acs.org/rss/jcisd8/asap.xml</link>
 <description>J.Chem.Inf.Model. (mirrored feed)</description>
 <item>
+<title>Mtb-MTAP: A Multitask
+Learning Framework for Predicting
+Minimum Inhibitory Concentration and Target-Specific Activity of Compounds
+against  Mycobacterium tuberculosis</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02906/5482190/Mtb-MTAP-A-Multitask-Learning-Framework-for</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c02906</guid>
+<pubDate>Mon, 07 Dec 2026 12:00:41 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02906/1/m_ci6c02906_0011.png?Expires=2147483647&amp;amp;Signature=OkGPo8mZwbqQjLAI7MvKNvDXiqbftOCVwRkYo5UWXU3Q-rFZdEGaJV3ooKsoUW4EbVNENmOQpNgOWgWG1GQr-piLW3wH6u5RFUpLwp8SopkqA2lb82ufeguqB4UuHCmX7uadyoayYe~pu0IVCcQ7v~HkMF26d3iLZyuQeZdggN48fSL35M~SKk4u6XuK2lJZ3Iq4M~tim9hkybc190NvQ1PXk5bze5Zjlva~P1y~dYJbEC57JDRLkKIZGPA-xx8hCfzNMl~JVgoUYwJBlpZOMwUaiLJuF4t~eL4d4K0u5uClPXwS975ErvyQt3TUWgdwGllBN-uASZMVW7pagcMsuA__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Mtb-MTAP: A Multitask
+Learning Framework for Predicting
+Minimum Inhibitory Concentration and Target-Specific Activity of Compounds
+against  Mycobacterium tuberculosis " /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Tuberculosis (TB) remains a leading cause of death from
+a single
+infectious pathogen with multidrug-resistant strains posing an urgent
+global threat. Conventional anti-TB screening is time- and labor-intensive
+because culturing &lt;span style="font-style:italic;"&gt;Mycobacterium tuberculosis&lt;/span&gt; (Mtb) requires biosafety level 3 (BSL-3) facilities, and the bacterium
+grows slowly. Although computational approaches have accelerated drug
+discovery, some existing models are limited by post hoc interpretability
+without confidence quantification, mixed activity data across targets
+that may obscure differences among targets, and independent task modeling
+that limits knowledge sharing. Here, we present Mtb-MTAP, a new application
+and integration framework that simultaneously predicts minimum inhibitory
+concentration (MIC) and target-specific activity across eight anti-TB
+targets, including DNA gyrase, DprE1, DXR, InhA, MptpA, MptpB, PknB,
+and TMPK, spanning cell wall biosynthesis, nucleic acid metabolism,
+and host–pathogen interaction pathways. Mtb-MTAP integrates
+multimodal molecular representations through a Progressive Layered
+Extraction architecture for task-aware feature sharing, combines deep
+learning and machine learning via a task-specific ensemble strategy,
+and incorporates an uncertainty estimation module for confidence-aware
+predictions. Extensive evaluations show that Mtb-MTAP achieves an &lt;span style="font-style:italic;"&gt;R&lt;/span&gt;&lt;sup&gt;2&lt;/sup&gt; of 0.721 for MIC regression, representing
+a 3.7% relative improvement over the best baseline, with an average
+AUPRC of 0.906 and an MCC of 0.649 across classification tasks. Interpretability
+analyses via SHAP and fragment decomposition identify structural features
+associated with activity consistent with known structure–activity
+relationships. An online platform is freely available at https://lmmd.ecust.edu.cn/mtb-mtap. Overall, Mtb-MTAP provides an accurate, interpretable, and reliability-aware
+computational framework for the joint prediction of MIC-based and
+target-specific antitubercular activities to support compound prioritization.&lt;/span&gt;</description>
+</item>
+<item>
+<title>CpuPDB: A Conformational
+Pocket-Universe Database
+Integrating Experimental, Dynamic, and Predicted Binding-Site Evidence</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03127/5482176/CpuPDB-A-Conformational-Pocket-Universe-Database</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c03127</guid>
+<pubDate>Mon, 07 Dec 2026 12:00:41 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c03127/1/m_ci6c03127_0005.png?Expires=2147483647&amp;amp;Signature=gQK3fRaHqz~1zIjuVRrPlznlE8o8uN02bVfSe5qMiLVvTWaftBSV-m2Eg2~B-8VCJ5-2aDq0N0cxz2HTSQGTfdrm5lIq~ye8XU8aCbsRnerapuEctYyDAVo--1zMRrEaS3Di8TpsQrgbSTIGBmtQx6Ky3wK0p3CQKR-PhdJGTwZ-NWcIOIP91wdiIB17WYsxAL0Qr9fcCNOj-vx166A0A9aXBHiJiuOFJScqPaUgotVOg5~gJlaznIXuZBYU2BDcIdqbgTUqOKxdzFwVn2B9nAv1ZAhmCnS60p3Oya646mZHikGcPT9LXLuCIF2mtPnVSpnlqk18USqsTpl~09d2ug__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="CpuPDB: A Conformational
+Pocket-Universe Database
+Integrating Experimental, Dynamic, and Predicted Binding-Site Evidence" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Protein binding pockets are central
+to molecular recognition,
+protein
+function, and druggability. A protein binding pocket is a localized
+three-dimensional region of a protein that can accommodate a ligand
+through complementary structural and chemical features. Evidence for
+these pockets spans experimental structures, molecular dynamics (MD)
+simulations, and computational predictions, and short MD trajectories
+provide temporally ordered conformational information that can complement
+static structural representations. Here, we developed CpuPDB (Conformational
+Pocket-Universe database), a pocket-centered resource that integrates
+these evidence types within a common structural framework. To construct
+its dynamic layer, we developed PreDyPocket (Predicting Pockets from
+Dynamics), a trajectory-informed model for residue-level cryptic-site
+prediction. CpuPDB contains 67,978 experimental pockets curated from
+38,781 high-quality protein–ligand complexes, 20,781 dynamic
+pockets from 6,508 MD trajectories, and 167,434 predicted pockets
+across 129,927 PDB entries. Its shared pocket representation enables
+pocket-similarity retrieval and cross-layer comparison. Cross-layer
+analysis prioritized 124 candidate pockets, 12 of which were subsequently
+supported by ligand-bound structures released after the December 2024
+data cutoff. CpuPDB provides an interactive and downloadable resource
+for candidate cryptic-site prioritization, structure-based drug design,
+and broader structural biology, and is freely available at https://www.cpupdb.com.&lt;/span&gt;</description>
+</item>
+<item>
 <title>Artificial Intelligence
 in Drug Repurposing for Cancer
 across Knowledge Contexts</title>
@@ -5048,80 +5121,6 @@ embedding-based models, can support prioritization and activity prediction
 within poorly characterized enzyme families while highlighting the
 continued challenge of generalizing to broader chemical substrate
 space.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Kinase Inhibitors
-can Change Protonation or Tautomeric
-State upon Binding</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02792/5453133/Kinase-Inhibitors-can-Change-Protonation-or</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c02792</guid>
-<pubDate>Fri, 16 Oct 2026 19:00:52 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02792/1/m_ci6c02792_0006.svg?Expires=2147483647&amp;amp;Signature=pzjk8crOdS-OlxjyyuBNZ6BkpURdESKVzVfmCfFMh1GaZ-2WwTkjITvUfRCG2vExeys~Up6mYdIDJFEvjxpOpO~qHYTZyxopQL6ezTZZN0WCajgRXrodoIzVyZ-r72DuBDOI0TSD-FMNGa5jze2PkgLbXvKyzO0sUVtkqna2w~bjMq7Elzahp1Dlg~7tUA-sl0XG22NEVqtvZ-4VyPVhuEelthKP~pAVjXomemMDMfjkRB6joDjX-e967pnY0gY8aNtX5q6hxSsUPIuLvuBGC5r0Wj1OaIBKs57J6rMucEBkzLX4adDS5hGVSunDujNldPQ9gt57vaRNMuf-PJjFlg__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Kinase Inhibitors
-can Change Protonation or Tautomeric
-State upon Binding" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;The binding affinity of a ligand to a protein is influenced
-by
-the protonation and tautomeric states of both partners. However, this
-relationship remains under-investigated due to the limited availability
-of computational tools capable of treating charge and tautomer states
-together in a scalable manner to study clinically relevant systems.
-Here, we use multi-conformation continuum electrostatics (MCCE) to
-calculate the protonation and tautomer distributions of nine kinase
-domains bound to 18 FDA-approved inhibitors across 37 cocrystal structures,
-while considering their Boltzmann-ensemble. The full pipeline was
-repeated in triplicate, so that every reported value carries a measured
-run-to-run uncertainty. Our simulations show that protein net charge
-and proton distribution remain largely stable even upon binding charged
-inhibitors. Our results find that individual inhibitor charges are
-dynamic, frequently increasing or decreasing upon binding a specific
-protein target. We observe that kinase-inhibitor binding shifts the
-relative probabilities of low-energy states (Δ&lt;span style="font-style:italic;"&gt;G&lt;/span&gt; &amp;lt; 2.8 kcal/mol), but does not increase the probability of higher-energy
-states in the bound form. By considering all low-energy charge states
-and tautomers, we identify when two solution-state tautomers of nearly
-equal population resolve upon binding into a single state, creating
-free energy differences of up to 3.5 kcal/mol between tautomers, and
-in some complexes differences beyond the resolution of the sampling.
-In turn, we find that minority species can become the dominant component
-in the bound state, emphasizing the necessity of considering ensemble-wide
-protonation and tautomer states to accurately predict protein–ligand
-binding energetics.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Ga 3+  Replacing of Fe 3+  as a
-“Trojan Horse” Antimicrobial Strategy: Modeling the
-Process within Bacterial Catalase–Peroxidase KatG</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02504/5452485/Ga3-Replacing-of-Fe3-as-a-Trojan-Horse</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c02504</guid>
-<pubDate>Fri, 16 Oct 2026 09:00:54 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02504/1/m_ci6c02504_0008.png?Expires=2147483647&amp;amp;Signature=MtUU4YgKQS4Or~Rx3aIloDyOUk7nelqQ9b9nBhWgphv8KdaUQk2EnN3aNZKRhuPPI~43TgovF4ALps-4M2BNLS2~y-gVfwgl9oF7fPENyZMWRt4ihx0Jns665mhLPRuuq2LDO4mUDQ5Pql8JoRW~WcJhja6NFjR4DUQBOYVkOsbGxa3LTpnxK6SjABx2AWtgOCsxbPpaxTrdIWW~McqMQ4oF0J72JY4udlcX4bAJ53lNd4vAOKo6KGtYlRvikrVsNpoebmJYmRRIlQjpljpPX2vtNcr4uOIu6Qx0b-xMqDpMniYon-qn7IQlAFHSBLXHCzDYVrXfRkhfKCchev1ePw__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Ga 3+  Replacing of Fe 3+  as a
-“Trojan Horse” Antimicrobial Strategy: Modeling the
-Process within Bacterial Catalase–Peroxidase KatG" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Replacement of Fe&lt;sup&gt;3+&lt;/sup&gt; by Ga&lt;sup&gt;3+&lt;/sup&gt; has
-emerged as
-a promising “Trojan horse” antimicrobial strategy in
-response to the growing threat of antibiotic-resistant bacteria. Because
-many bacterial proteins hijack host iron to sustain essential redox
-processes, substitution with redox inactive Ga&lt;sup&gt;3+&lt;/sup&gt;, which
-closely resembles Fe&lt;sup&gt;3+&lt;/sup&gt; in ionic radius but possesses only
-one oxidation state, can disrupt their activity. Among potential targets,
-bacterial catalase-peroxidase shows particular sensitivity to Fe&lt;sup&gt;3+&lt;/sup&gt;/Ga&lt;sup&gt;3+&lt;/sup&gt; exchange. However, the structural determinants
-and thermodynamic driving forces governing this substitution remain
-poorly understood. Here we combine &lt;span style="font-style:italic;"&gt;ad hoc&lt;/span&gt; force field
-development, molecular dynamics simulations, alchemical free energy
-calculations, and QM/MM methods to elucidate the molecular basis of
-Fe&lt;sup&gt;3+&lt;/sup&gt;/Ga&lt;sup&gt;3+&lt;/sup&gt; exchange in the bacterial catalase-peroxidase
-KatG. Our simulations show that the axial coordination environment
-of the heme B cofactor is largely preserved upon metal substitution,
-while the distal ligand dynamically alternates between histidine and
-a coordinated water molecule. Energy decomposition analysis reveals
-residue specific differences in electrostatic and van der Waals interactions
-following metal exchange. Free energy calculations indicate that substitution
-of iron by gallium in the KatG active site is thermodynamically favorable.
-The presence of a coordinated water molecule emerges as a key structural
-feature in both metalated states, while distinct binding patterns
-contribute differently to the overall thermodynamic driving force.
-These results provide an atomistic description of gallium mediated
-metal substitution in KatG and offer mechanistic insight into gallium-based
-antimicrobial strategies, supporting the rational design of new iron-mimetic
-antibacterial agents.&lt;/span&gt;</description>
 </item>
 </channel>
 </rss>
