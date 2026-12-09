@@ -5,6 +5,62 @@
 <link>https://pubs.acs.org/rss/jcisd8/asap.xml</link>
 <description>J.Chem.Inf.Model. (mirrored feed)</description>
 <item>
+<title>Dynamic Mechanism
+of SARS-CoV-2 Membrane Protein
+Conformational Locking and Inhibitor Efficacy Regulated by Mutation
+and Allosteric Modulation</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02140/5482693/Dynamic-Mechanism-of-SARS-CoV-2-Membrane-Protein</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c02140</guid>
+<pubDate>Tue, 08 Dec 2026 12:00:42 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02140/1/m_ci6c02140_0007.png?Expires=2147483647&amp;amp;Signature=Vk6UyOvRRYfVzAMF8j1xR-TLpft5yFi~ZVb~SOXVS8SVBZZOsOEM1e9v4gVHMxPYQK4G3zY89T8sIMz61yj9BV0JMI5otLxwcl5msr-9f-yXyUKNG5gyM07N6KQAd8vkTgenR8UXUHkpFQyrlpHMuWxUCvcAtgpxzLCm4C3XYHedWYuS0gbU1VseEWzGE137ToR5N95y~OtDns75rZpOrAb6ptG9IA2EKuiwazxmSA~pkxCJtfgaX0E9lOY2nCNCK8QXfvEurPg1Vil6NR-pekCCR7k-VteJ1qwa02hBxTbYl324kJot2VS1blC4RQWfYkEzg7qhOmHVLO5dL-HdFQ__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Dynamic Mechanism
+of SARS-CoV-2 Membrane Protein
+Conformational Locking and Inhibitor Efficacy Regulated by Mutation
+and Allosteric Modulation" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;The membrane (M) protein of SARS-CoV-2 is central to
+viral assembly,
+and its conformation regulates virion formation and infection. Although
+the recently reported inhibitors CIM-834 and JNJ-9676 suppress the
+virus by locking the M protein in distinct conformations, their binding
+mechanisms and differences in conformational regulation remain unclear.
+We performed molecular dynamics simulations and MM/PBSA calculations
+to characterize these mechanisms. CIM-834 stabilized the short form
+by contacting residues such as TYR39 and PHE96, with its binding site
+biased to the C-terminal region, preventing parallelization of the
+TM1 helices. JNJ-9676 localized to the central pocket, inhibiting
+the movement of VAL66-ILE76. The N117 K and S99A mutations may affect
+the local interaction network, whereas the distal P132S mutation could
+reshape the binding pocket through an allosteric pathway. This study
+provides atomic-level insights into the conformational locking mechanisms
+and a theoretical framework for the structural design of broad-spectrum
+M protein inhibitors.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Helical Geometry
+of crRNA in Class 1 CRISPR-Cas Systems</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02617/5482634/Helical-Geometry-of-crRNA-in-Class-1-CRISPR-Cas</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c02617</guid>
+<pubDate>Tue, 08 Dec 2026 08:00:43 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02617/1/m_ci6c02617_0003.png?Expires=2147483647&amp;amp;Signature=0kItfHIzUo2S-XipLg5YaispzRNZCG9u4FQTn~U~vUpZgBx0lkMNHgfDKCraofi4wUcKNCrIUONOKaqtfzv0pQ4t~esZqaUZLfVgbnbR86xj92qQJZmOiDiOfar37ObapC6icfwDi1KDC83zuCTnykzpIJGnl-FT0Av-WHuVRyNxirMl47QPscBRlXcwTUbyJlgsYUggI5hX8D54C0N7GyBvaEyPT-pgch68iQudDAxjX~uWOkkP5y83QrrUfGs~uHmy8nDO-bFYV28XkzezqODTwMMh7bntNNOD8IapUrulsMOePqr4RgfsMQI5ZL6~t95JY6~oKRymzb9BOjyYnw__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Helical Geometry
+of crRNA in Class 1 CRISPR-Cas Systems" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;While Watson and Crick’s discovery of the DNA
+double helix
+established the foundational geometry of genetic material, how single-stranded
+functional RNAs encode high-order architectural constraints has not
+been quantitatively analyzed. Here, we uncover a universal geometric
+principle─which we term “Genome Geometry”─that
+governs the spatial organization of diverse class 1 CRISPR–Cas
+surveillance complexes (types I, III, IV, and VII). Through 3D helical
+fitting and principal component analysis, we reveal that despite vast
+evolutionary distances, class 1 crRNAs occupy a tightly constrained
+elliptical manifold in pitch-radius space, providing a unified geometric
+description of crRNA architecture across effector types. These results
+demonstrate that crRNA helices are not arbitrary but follow conserved
+geometric constraints imposed by Cas7 architecture. Furthermore, this
+study uncovered a protein-templated, fractal-like architecture within
+the helical arrangement. This work establishes a quantitative mathematical
+framework linking basic nucleic acid physics with the structural evolution
+of macromolecular machineries, offering a foundational concept for
+the rational design of synthetic RNA-guided complexes.&lt;/span&gt;</description>
+</item>
+<item>
 <title>Mtb-MTAP: A Multitask
 Learning Framework for Predicting
 Minimum Inhibitory Concentration and Target-Specific Activity of Compounds
@@ -5043,84 +5099,6 @@ and spatial regions, providing interpretable evidence consistent with
 known characteristics of toxic peptides. These results suggest that
 MBFGNK is an effective and interpretable framework for peptide toxicity
 prediction and may assist in downstream safety-oriented peptide screening.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Synergy-Guided
-Molecular Redesign of Predicted P-Glycoprotein
-Substrates toward Synthetically Feasible Non-Substrates</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c01938/5453777/Synergy-Guided-Molecular-Redesign-of-Predicted-P</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c01938</guid>
-<pubDate>Mon, 19 Oct 2026 13:00:40 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c01938/1/m_ci6c01938_0011.png?Expires=2147483647&amp;amp;Signature=XuCcOovhZEWGi8U~G0vL4797o8hj-3oQYrmjQeYJpKgsFZgBWtTns4rZc9pCZj1Wl4Ig2E1OreX59rLPQQoLa2dxfd9~jOgiGKMC9BkMZIGlAQeBfm5y~82eMsCIaozLcUgLaSwUX5xz3hivo6ohHDEIkKp~7bIUxjlLbkONNK~tKgyLSKuNyC3xlkuU1wdh5EWss6V5s6ljtw7JRkPnX95uotLo93L1KjNgP7yZoY0WOdJevYDohW56M9D~csgru2o0~QwtWaHLf8ggSb1~hA0Qrm~~o8uRa~6pzMwII2jKSi7yTzUX8eVqlH9DUBugUnOEWc3YhOBRxfUoOxAXOw__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Synergy-Guided
-Molecular Redesign of Predicted P-Glycoprotein
-Substrates toward Synthetically Feasible Non-Substrates" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Drug efflux mediated by P-glycoprotein (P-gp) remains
-a major barrier
-to effective small-molecule therapeutics, limiting both bioavailability
-and central nervous system exposure. While machine learning models
-can predict P-gp substrates, translating these predictions into actionable
-molecular design remains largely unexplored, particularly in enabling
-the rational conversion of substrates into nonsubstrates to mitigate
-efflux liability. Here, we introduce the synergy-guided fragment genetic
-algorithm (SF-GA), a computational framework that transforms predictive
-insight into an interpretable molecular design strategy. By integrating
-fragment synergy analysis into the mutation stage of a genetic algorithm,
-SF-GA biases fragment replacement toward co-occurring substructures
-associated with nonsubstrate classification, enabling interpretability
-at the chemical structure level and property-directed molecular optimization.
-Compared with genetic-algorithm and reinforcement-learning baselines
-under a fixed function-evaluation budget, SF-GA achieves competitive
-optimization performance while producing molecules with the highest
-retrosynthetic accessibility among all methods tested. Unlike the
-baselines, every accepted mutation is reported together with the discarded
-and inserted fragments and their synergy scores, providing a fragment-level
-rationale for each structural change; ablation against an unguided
-and an importance-only control isolates the contribution of bit co-occurrence.
-The method enables scaffold-preserving and similarity-constrained
-editing that converts P-gp substrates into predicted nonsubstrates.
-Docking against two human P-gp structures reveals weaker predicted
-binding for molecules with higher predicted nonsubstrate probability,
-motivating future experimental evaluation of P-gp transport.&lt;/span&gt;</description>
-</item>
-<item>
-<title>An Integrated Computational-Experimental
-Workflow
-for Fungal Peroxygenase Discovery and Enzyme–Substrate Prediction</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c01050/5453138/An-Integrated-Computational-Experimental-Workflow</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c01050</guid>
-<pubDate>Fri, 16 Oct 2026 19:00:52 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c01050/1/m_ci6c01050_0006.png?Expires=2147483647&amp;amp;Signature=rUQ7i9ZZTG-H8aKl5Uoc1qlYNfR8eRcWPgCP8ne7pFEl7NRAvkyDuZmX9MZM2OegEmZzURT6yNRvwPg~yl5d9Ygb3AEFp2zsKrcU5ax7mXZwhZ2sKr3R6g5NH1tYPjt0yt6q93ahpi-PF3eZEJ-1~UacrEglzHOmfUM0wkmSYuSLgtJD1NRobm1E4pKPBOrwNEJ9zqI9~NmMFL3XcZSdTPHAoDA5k1SJgUJnajCO6w5b341UyHUYQVQc4ihv7Bm4b7GlYITIOodX~6c6ub9WTU98Baz~eBMZhn46UxqRF4VaimxeSQ-QHPfmbYvHQMwwBK-j6dtgUWQ~3cvq32LDDQ__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="An Integrated Computational-Experimental
-Workflow
-for Fungal Peroxygenase Discovery and Enzyme–Substrate Prediction" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Recent advances in enzyme informatics have produced increasingly
-powerful general models for the prediction of protein function prediction.
-However, their performance remains limited for underexplored enzyme
-families where experimental data are scarce and heterologous expression
-remains challenging. Here, we present a computational-experimental
-workflow for prioritizing, characterizing, and modeling fungal unspecific
-peroxygenases (UPOs) as a case study in enzyme discovery under data-limited
-conditions. The workflow integrates large-scale sequence mining, expression-aware
-candidate prioritization, systematic experimental screening, and machine-learning-based
-prediction of enzyme–substrate activity. From more than 3000
-mined candidate sequences, 59 putative UPOs were shortlisted, expressed
-in &lt;span style="font-style:italic;"&gt;Escherichia coli&lt;/span&gt; across two batches, and tested
-against colorimetric substrates, yielding 27 UPOs with consistent
-expression and activity. A subset of 15 novel UPOs and 4 well-characterized
-reference enzyme sequences was then screened against a chemically
-diverse panel of 27 substrates to generate an enzyme–substrate
-activity data set. Using this data set, we developed two complementary
-machine learning protocols based on gradient boosting: (i) a structure-informed
-model incorporating homology modeling, docking, and interaction-derived
-features (modeling-docking-ML) and (ii) a latent-representation model
-utilizing joint protein/chemical language model embeddings (protein/chemical-language-model-ML).
-In retrospective validation, the models achieved performance with
-a Matthews correlation coefficient (MCC) of up to 55% and accuracy
-up to 78%. In selected prospective testing on previously unseen batch
-2 enzymes, the models achieved an MCC of up to 48% and accuracy up
-to 70%. Taken together, these results demonstrate that targeted experimental
-data generation, combined with complementary structure-informed and
-embedding-based models, can support prioritization and activity prediction
-within poorly characterized enzyme families while highlighting the
-continued challenge of generalizing to broader chemical substrate
-space.&lt;/span&gt;</description>
 </item>
 </channel>
 </rss>

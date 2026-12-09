@@ -37,6 +37,383 @@ ability of a fluxional site to participate in metal sequestration
 at the host–pathogen interface.&lt;/span&gt;</description>
 </item>
 <item>
+<title>Decoupled Kinetics
+Enables Ion Differential Transport
+for Conductivity-Compensated Quasi Single-Ion Conduction in Solid-State
+Lithium Metal Batteries</title>
+<link>https://pubs.acs.org/jacsat/article/doi/10.1021/jacs.6c18808/5483648/Decoupled-Kinetics-Enables-Ion-Differential</link>
+<guid>http://dx.doi.org/10.1021/jacs.6c18808</guid>
+<pubDate>Wed, 09 Dec 2026 02:00:49 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jacsat/pap/10.1021_jacs.6c18808/1/m_ja6c18808_0007.png?Expires=2147483647&amp;amp;Signature=YTrH6Rvm3-kmNaLLf5BbzW6qdXNB6PUF4YWqLr-trXn5Sa-lAzLOTIr6TKcjd3PyKrHSiCyJiJCJBNZaYHlC-mXVBTWi2q5syjiwGWLBCg4b7Z4ocGAL6JQKKKv614eRuoGosn1gKV7jvMKlPKoBmC8TVo6xi6imgpezACovPW1k7s9MPzX2HFozNCfjWHc3rix35oK17EdjldVRBtQ7enjlISJCe8gBJrwlke2lR4FNzV8vuvcTBd7iKIk7VrtsSkVWQggwXNOmQvQloQijWvuW6ozAPYK-uT1KovQezMEtJGvalupwKFV7K36D09cT9no2SXpeHAzfpEynfcVdhg__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Decoupled Kinetics
+Enables Ion Differential Transport
+for Conductivity-Compensated Quasi Single-Ion Conduction in Solid-State
+Lithium Metal Batteries" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Single-ion conducting polymer electrolytes are promising
+for solid-state
+batteries because of their facile processability and low cost, but
+remain limited by the trade-off between transference number and ionic
+conductivity. Herein, we propose an ion differential transport paradigm
+that integrates supramolecular organic cages (SOCs) into polymer electrolytes
+to enable fast and reliable ion-transfer kinetics in solid-state lithium
+metal batteries. Cage assembly induces conformational reorganization
+of the cyclic supramolecular framework, creating coordination sites
+for Li&lt;sup&gt;+&lt;/sup&gt; hopping. Meanwhile, the newly formed cavity restricts
+TFSI&lt;sup&gt;–&lt;/sup&gt; migration through host–guest interactions.
+Accelerating Li&lt;sup&gt;+&lt;/sup&gt; via decoupled kinetics effectively compensates
+for the conductivity loss typically caused by anion confinement. The
+resulting electrolyte achieves a high Li&lt;sup&gt;+&lt;/sup&gt; transference
+number (0.892), superior ionic conductivity (1.135 mS cm&lt;sup&gt;–1&lt;/sup&gt;) and expanded voltage window up to 5.03 V. When paired with a LiNi&lt;sub&gt;0.8&lt;/sub&gt;Mn&lt;sub&gt;0.1&lt;/sub&gt;Co&lt;sub&gt;0.1&lt;/sub&gt;O&lt;sub&gt;2&lt;/sub&gt; cathode and
+cycled at a cutoff voltage of 4.5 V, the cells exhibit an outstanding
+cycle life of over 600 cycles. Even at an N/P ratio of 0.9, the 431.04
+Wh kg&lt;sup&gt;–1&lt;/sup&gt; pouch cell cycles stably for over 5 months,
+offering a promising route toward high energy density solid state
+batteries.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Agentic AI for Structural
+Elucidation and Discovery
+of Drug Metabolites from Mass Spectrometry Data</title>
+<link>https://pubs.acs.org/jacsat/article/doi/10.1021/jacs.6c12950/5483646/Agentic-AI-for-Structural-Elucidation-and</link>
+<guid>http://dx.doi.org/10.1021/jacs.6c12950</guid>
+<pubDate>Wed, 09 Dec 2026 02:00:49 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jacsat/pap/10.1021_jacs.6c12950/1/m_ja6c12950_0003.svg?Expires=2147483647&amp;amp;Signature=OTcdTm9oWZ4X3BW56kbhvYKciOVz16lSIrMgYXM3AoewDkRd4oxmfzsSoiagvPyorMw1N56tfJ8Z8UDxE2XCVm6gcZUMDA~Ss5oIlTBjf2LIaupjLTi2yksbTIdw~rkrcX0sfxD-bbkcK8hbSd4qMrHmgfeG7XHd-ugZKW-~a8QFldWn~4jbgnyIxIemlRYuo1u0SMDhlMTUBqaIRHIOtpoSWLp98vSqRzLAPyfXjxEinZmGv61SvTiiu7AUDuL8drdG2Z~XG103q3aFevoQzXszvG6wVIOWmceB-iADscyRnZA3xImEYbSxhMuq32MV0AQ~kZzfWq8pOMjMXHOI7w__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Agentic AI for Structural
+Elucidation and Discovery
+of Drug Metabolites from Mass Spectrometry Data" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;The majority of chemical signals detected in public metabolomics
+repositories remain structurally undefined. Large language models
+(LLMs) can reason over data and coordinate computational tools. Combined
+with domain-specific tools and constraints, this capacity could be
+harnessed to hypothesize structures for previously undescribed molecules.
+To explore this possibility, we developed and tested a GNPS2 agentic
+AI system that interprets LC-MS/MS data by integrating spectral alignment,
+molecular formula inference, rule-based structural enumeration, machine
+learning-based spectrum prediction, and dynamically generated analytical
+workflows based on natural-language hypotheses from domain experts.
+The agent substantially lowers the barrier to utilizing the many metabolomics
+tools that exist together with public data. We demonstrate the feasibility
+of using agentic AI to generate structural hypotheses for unknown
+drug metabolites in public data, rather than systematically evaluating
+annotation sensitivity, specificity, or accuracy. The agent predicted
+structures that we experimentally confirmed for hydroxyzine O-phosphate
+and an acetaminophen O-&lt;span style="font-style:italic;"&gt;p&lt;/span&gt;-coumarate ester, and identified
+two previously uncharacterized oxidative ibuprofen–carnitine
+conjugates in public repositories. These results demonstrate that
+LLM-driven agentic reasoning, combined with domain-specific tools
+and experimental validation, can generate testable structural hypotheses
+for previously uncharacterized metabolites by leveraging data across
+public repositories.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Proton-Coupled
+Electron Transfer to an Iron Porphyrin
+{FeNO} 7  Species Allows Selective Reduction of NO to NH 3</title>
+<link>https://pubs.acs.org/jacsat/article/doi/10.1021/jacs.6c16150/5483639/Proton-Coupled-Electron-Transfer-to-an-Iron</link>
+<guid>http://dx.doi.org/10.1021/jacs.6c16150</guid>
+<pubDate>Wed, 09 Dec 2026 01:00:42 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jacsat/pap/10.1021_jacs.6c16150/1/m_ja6c16150_0014.png?Expires=2147483647&amp;amp;Signature=fS19eAD8hN-4qTld5iGpH35aD8kYAU6t~TTgqb3NtyRMu4QhHVOECVDUMwkCMh9xQAonsVZlHaZbb151H7YmaMnlSk1TgREWROxr0zmy6UAvxRy~8YZ7135Dyb5ZeIkFrgoJEYUlWYNvlIjXEJhNimOuNz2PSdA~-RtrujUkZeIV~f8QLzyTrMRU5pysq9IeCMlGHPbmDonan93KBjCtmn7kzfV5H0pG~uQT3SkRZi7EBFzXRk12XpmKz6eq3rKFJtXtHwVkp1P3-LRQh6wgn-raZYTuOwxF20jFEkkhmmNv7iEb4slVwbOFxv~pixlW6SIfXZUROfuzqVfYR06LZw__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Proton-Coupled
+Electron Transfer to an Iron Porphyrin
+{FeNO} 7  Species Allows Selective Reduction of NO to NH 3 " /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Ferrous
+nitrosyl species ({FeNO}&lt;sup&gt;7&lt;/sup&gt;) are key intermediates
+in the nitrogen cycle as well as in biological sensing and signaling.
+In both assimilatory and dissimilatory nitrate reduction, these species
+are reduced to produce NH&lt;sub&gt;3&lt;/sub&gt; by heme-based nitrite reductases
+(NiR) without releasing partially reduced species like N&lt;sub&gt;2&lt;/sub&gt;O or N&lt;sub&gt;2&lt;/sub&gt; conserving nitrogen atom economy and energy in
+the overall 6e&lt;sup&gt;–&lt;/sup&gt;/8H&lt;sup&gt;+&lt;/sup&gt; reduction of nitrite
+to NH&lt;sub&gt;4&lt;/sub&gt;&lt;sup&gt;+&lt;/sup&gt;. In NiRs, {FeNO}&lt;sup&gt;7&lt;/sup&gt;, the first
+intermediate formed during nitrite reduction, presents a thermodynamic
+sink as its further reduction requires a stronger reducing agent,
+i.e., a higher driving force. A proton-coupled electron transfer (PCET)
+from {FeNO}&lt;sup&gt;7&lt;/sup&gt; to {FeHNO}&lt;sup&gt;8&lt;/sup&gt; has been computationally
+forwarded as a way out, but it lacks direct experimental validation.
+Efforts to electrochemically reduce {FeNO}&lt;sup&gt;7&lt;/sup&gt; species using
+artificial iron porphyrins generally result in the release of a mixture
+of products, and only at high overpotentials (∼700 mV), under
+acidic conditions, and in the presence of second-sphere hydrogen bonding
+could NH&lt;sub&gt;4&lt;/sub&gt;&lt;sup&gt;+&lt;/sup&gt; be produced selectively. Here, an
+iron porphyrin with second-sphere thiol groups is found to catalyze
+the 5e&lt;sup&gt;–&lt;/sup&gt;/6H&lt;sup&gt;+&lt;/sup&gt; reduction of NO to NH&lt;sub&gt;4&lt;/sub&gt;&lt;sup&gt;+&lt;/sup&gt; reasonably selectively using benign H&lt;sub&gt;2&lt;/sub&gt;O as a proton source at substantially lower overpotentials. The key
+reaction responsible for this selectivity and thermodynamic efficiency
+is a PCET reduction of the {FeNO}&lt;sup&gt;7&lt;/sup&gt; species involved producing
+a {FeHNO}&lt;sup&gt;8&lt;/sup&gt; species where the electron is derived from a
+reductant (or electrode) and the proton is derived from the pendant
+thiol group. The resultant {FeHNO}&lt;sup&gt;8&lt;/sup&gt; species is stable enough
+to be characterized in detail by electronic, vibrational, and Mössbauer
+spectroscopy allowing detailed insight into its electronic structure.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Hybrid
+Hydrogenated Amorphous Silicon-Molecular Catalyst
+Photoelectrodes for Bias Free CO 2  Catalytic Reduction</title>
+<link>https://pubs.acs.org/jacsat/article/doi/10.1021/jacs.6c14542/5483543/Hybrid-Hydrogenated-Amorphous-Silicon-Molecular</link>
+<guid>http://dx.doi.org/10.1021/jacs.6c14542</guid>
+<pubDate>Tue, 08 Dec 2026 19:00:38 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jacsat/pap/10.1021_jacs.6c14542/1/m_ja6c14542_0010.png?Expires=2147483647&amp;amp;Signature=h3D93j~Z3mIdBZ38h3LT5ImNtg2xU0Y15zuWtcf8Im5FJIiPFaUHleKoKmxd0y-LUsgk7ZRDcb-VzMZ05YQKPyMUw0gHhvNQRbP1rHLf0YbYldQ~llZFM0DxrBeXb09RxAZq5XZ8EKBZiv-4F23SFNCnXTsdwLHFDESv7AtgOwUwIqFdTeJfu9Aqw3vyu19ITkp9sf6UyQOgW6y3ToyvH0ZzX8HBjfPNzqBgrpoPriHf0cxl4OEW5Gv4X0M8huq0iVgPLkZBS1woligO5PY5Lgmm7N3Wa0UsZIVLokmRXrinR8ms~YLYFQMXkVHUZvyPvyqW2TnPipY3A5~DNZ-Y~g__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Hybrid
+Hydrogenated Amorphous Silicon-Molecular Catalyst
+Photoelectrodes for Bias Free CO 2  Catalytic Reduction" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Photoelectrochemical
+(PEC) systems for solar-driven fuel and chemical
+production have attracted considerable interest. An ideal PEC photoelectrode
+combines a semiconductor (SC) that efficiently converts incident photons
+into electron–hole pairs with a catalyst capable of using these
+photogenerated charges to activate reagents in the surrounding liquid
+or gas phase. However, efficient charge extraction and selective utilization
+of photogenerated carriers to drive targeted redox reactions, while
+suppressing recombination, remain significant challenges. In this
+work, we designed hybrid photoelectrodes that integrate a hydrogenated
+amorphous silicon (a-Si:H) based double junction PIN/PIN photoabsorber
+with molecular cobalt catalysts for CO&lt;sub&gt;2&lt;/sub&gt; reduction at the
+photocathode. We demonstrate that a layer of carboxylic acid-functionalized
+multiwalled carbon nanotubes (CNTs) decorated with TiO&lt;sub&gt;2&lt;/sub&gt; nanoparticles serves as an effective platform for immobilizing a
+range of CO&lt;sub&gt;2&lt;/sub&gt; reduction catalysts via oxophilic anchoring
+groups bound to the TiO&lt;sub&gt;2&lt;/sub&gt; surface. This CNT-TiO&lt;sub&gt;2&lt;/sub&gt; interlayer provides efficient charge transport between the a-Si:H
+and the grafted cobalt catalysts, enabling a partial photocurrent
+density of 5.74 mA cm&lt;sup&gt;–2&lt;/sup&gt; for CO&lt;sub&gt;2&lt;/sub&gt; reduction
+at +0.68 V vs RHE under simulated one-sun illumination in carbonate
+buffer, with CO selectivity exceeding 90%. Using the same a-Si:H based
+double junction in an inverted NIP/NIP configuration, we developed
+a photoanode incorporating a platinum catalyst for the selective oxidation
+of benzyl alcohol to the corresponding aldehyde. Coupling the a-Si:H
+photocathode and photoanode yields a tandem PEC device that operates
+under bias-free conditions, delivering a stable photocurrent density
+of 3 mA cm&lt;sup&gt;–2&lt;/sup&gt; with concurrent selective production
+of CO and methoxybenzaldehyde.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Selective Fluorine
+Decoration Programs Multiguest
+Encapsulation in Supramolecular Nanocages</title>
+<link>https://pubs.acs.org/jacsat/article/doi/10.1021/jacs.6c21739/5483454/Selective-Fluorine-Decoration-Programs-Multiguest</link>
+<guid>http://dx.doi.org/10.1021/jacs.6c21739</guid>
+<pubDate>Tue, 08 Dec 2026 18:00:39 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jacsat/pap/10.1021_jacs.6c21739/1/m_ja6c21739_0007.png?Expires=2147483647&amp;amp;Signature=B0oVwkK~0fxVKBWAWj9QrCxBKCrTN2FqCF-8eMiVIAQMpyTbOO29o~~H40gkf9RLcHnrgcldbpw2uhNNn-Pflt6FvN~AoonP8G~JyJXd3IneXyRnAlbVJDXqLfs1qg4Iw~YWoE-4HeiOF-n~ssL0yImumh74UFEFaM9BcOyhUXkaPMH2Er4apYRlPj-VnBk5GNEWa18Yh6-8gnFAi27LWH~OAwzoL0xJJyXoSxj6xvo5fhSQ8-ONhgvy5Q1Zwzsc~mtZ6MI9bKrTe5vbXXS087qEiJ0L0xwlnDjQGhBTK-T~JoYQ7Zf09Zh3A4hIAJ46MTYfOp07Xudr~aYUWbZqhQ__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Selective Fluorine
+Decoration Programs Multiguest
+Encapsulation in Supramolecular Nanocages" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Fluorine decoration is a useful strategy to tune the
+structural
+and functional properties of supramolecular cavities. In this work,
+we explore the impact of incorporating fluorine into one or both structural
+synthons of Pd-based tetragonal prismatic nanocages, yielding three
+fluorinated cages: &lt;strong&gt;1F&lt;/strong&gt;, &lt;strong&gt;2F&lt;/strong&gt;, and &lt;strong&gt;4F&lt;/strong&gt;·(BF&lt;sub&gt;4&lt;/sub&gt;)&lt;sub&gt;8&lt;/sub&gt;. These systems enable fine control
+over cavity size, as confirmed by NMR spectroscopy, HRMS, and molecular
+dynamics simulations. Host–guest studies reveal that fluorination
+modulates binding affinity through a combination of steric and electronic
+effects. Incorporation of fluorine atoms on the Pd-clip (&lt;strong&gt;1F&lt;/strong&gt;·(BF&lt;sub&gt;4&lt;/sub&gt;)&lt;sub&gt;8&lt;/sub&gt;) leads to cage expansion, suppressing
+C&lt;sub&gt;60&lt;/sub&gt; encapsulation while enabling the binding of larger
+guests such as C&lt;sub&gt;60&lt;/sub&gt;⊂[10]CPP. Conversely, fluorination
+of the porphyrin panels preserves fullerene binding but hinders [8]CPP
+encapsulation (&lt;strong&gt;2F&lt;/strong&gt;·(BF&lt;sub&gt;4&lt;/sub&gt;)&lt;sub&gt;8&lt;/sub&gt;)
+due to unfavorable interactions within the cavity. Moreover, Zn···N
+coordination promotes cooperative binding, leading to the formation
+of ternary &lt;span style="font-style:italic;"&gt;matryoshka&lt;/span&gt;-like assemblies involving [8]CPP
+and adamantane derivatives. The fully fluorinated &lt;strong&gt;4F&lt;/strong&gt;·(BF&lt;sub&gt;4&lt;/sub&gt;)&lt;sub&gt;8&lt;/sub&gt; cage exhibits intermediate behavior compared
+to &lt;strong&gt;1F&lt;/strong&gt; and &lt;strong&gt;2F&lt;/strong&gt;. The formation of these matryoshka-like
+assemblies reveals the remarkable capacity of fluorinated nanocages
+to organize into complex hierarchical architectures. By demonstrating
+that fluorination can precisely modulate cavity size, rigidity, and
+guest selectivity, this work opens new avenues for the rational design
+of advanced multicomponent supramolecular systems with enhanced functionality.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Interfacial Hydroxyl
+Homeostasis via α-MoC-Directed
+Hydroxyl Trafficking for Ammonia Electrooxidation</title>
+<link>https://pubs.acs.org/jacsat/article/doi/10.1021/jacs.6c21118/5483370/Interfacial-Hydroxyl-Homeostasis-via-MoC-Directed</link>
+<guid>http://dx.doi.org/10.1021/jacs.6c21118</guid>
+<pubDate>Tue, 08 Dec 2026 16:00:41 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jacsat/pap/10.1021_jacs.6c21118/1/m_ja6c21118_0009.png?Expires=2147483647&amp;amp;Signature=McBU82q87Ga33f7mS6JMfDxowcSE1D765fNuKAh3s3Z~vTIUPbS80hbfQh55ERRsko~kubArwjiq0HN0Be8I2Rslhd1PuJ2BWYCOwX5c1VQoIxHw3zJefjbCWmEpj61aA9~WzDnjHyqNjVHmzMC37YilxWHUZ0vMcwxVWadSiEZHQwubdaFOdqOTUwHdp29FDl7NJTm-MOGKKqYbWvS2inU6VjBzJDVlD4eZtBptxBcsTJJSpd8A2~jo7Bf0WJUJM1xWuBOFtfBTutrb2R5NfwtPIzYMGUwXw-~GlNbYF26k03O7DCjm4vRftFuJBJJIgWRSdUvmZiar96LRzNvZsA__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Interfacial Hydroxyl
+Homeostasis via α-MoC-Directed
+Hydroxyl Trafficking for Ammonia Electrooxidation" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Ammonia oxidation reaction (AOR) represents an essential
+electrochemical
+route for harnessing ammonia as a carbon-free hydrogen carrier, yet
+the practical application is constrained by sluggish NH&lt;sub&gt;&lt;span style="font-style:italic;"&gt;x&lt;/span&gt;&lt;/sub&gt; dehydrogenation arising from an imbalanced interfacial
+hydroxyl environment, where hydroxyl deficiency limits dehydrogenation
+while excessive accumulation compromises NH&lt;sub&gt;3&lt;/sub&gt; adsorption.
+Herein, a dynamic hydroxyl regulation strategy was proposed, in which
+α-MoC functions as a hydroxyl traffic controller to regulate
+the adsorption, migration, and utilization of reactive hydroxyl species
+at the Pt-MoC interface. Benefiting from the intrinsic oxophilicity
+of α-MoC and interfacial electronic coupling with Pt, the Pt/MoC
+interface establishes a balanced hydroxyl supply–consumption
+environment. Operando spectroscopy combined with electrochemical analyses
+and density functional theory calculations reveals that facilitated
+OH-assisted NH&lt;sub&gt;&lt;span style="font-style:italic;"&gt;x&lt;/span&gt;&lt;/sub&gt; dehydrogenation promotes
+intermediate conversion while suppressing the accumulation of poisoning
+nitrogenous species. As a result, Pt/MoC delivers a peak mass activity
+of 172.5 A g&lt;sup&gt;–1&lt;/sup&gt; toward AOR, approximately three times
+higher than that of commercial Pt/C. Furthermore, a rechargeable Zn-NH&lt;sub&gt;3&lt;/sub&gt; battery assembled with Pt/MoC achieves a hydrogen Faradaic
+efficiency of 95% and stable operation for 50 h. This work establishes
+dynamic hydroxyl regulation as a new interfacial catalytic concept
+for the rational design of high-performance AOR electrocatalysts by
+modulating reactive hydroxyl species.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Bipyridine-Crown Ethers:
+A Dual Platform for Active
+Template CuAAC and Crown Ether-Mediated Synthesis of Rotaxanes and
+Catenanes</title>
+<link>https://pubs.acs.org/jacsat/article/doi/10.1021/jacs.6c17580/5483350/Bipyridine-Crown-Ethers-A-Dual-Platform-for-Active</link>
+<guid>http://dx.doi.org/10.1021/jacs.6c17580</guid>
+<pubDate>Tue, 08 Dec 2026 15:00:43 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jacsat/pap/10.1021_jacs.6c17580/1/m_ja6c17580_0009.png?Expires=2147483647&amp;amp;Signature=lVIh5rt~0hD2eCQcBR45GoJO~xSgdQxrSNm~4S1l8LtRWdYFqid-19bUQ1C4Vx6w6LxKpq-m62mbhXr33Ei4iFN41btzdVudBNlzsUPfU536fTz6aMAaY8i1D~Bpfb~b4pZqdA~57GQrPqVpTwGY83m8V0BkTC3pYNHKBzXtY7svUH1ZF3Zp4hS4tHC1Nf6IdK0nGfENNktskbcOG5OhxGWZqWF38nTadCXvOJQaaFIAgHw23c1A6-fekRzI2t~6ID70ndXQcKXUaivUa-Cx1vobvKI2T9RuZECWduJp21RlBXwS7dmwtL211~OudNi23DkpofBPxjqkH3fpj6Id4g__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Bipyridine-Crown Ethers:
+A Dual Platform for Active
+Template CuAAC and Crown Ether-Mediated Synthesis of Rotaxanes and
+Catenanes" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Active template Cu-mediated alkyne–azide cycloaddition
+(AT-CuAAC)
+and crown ether-mediated amine functionalization (AT-CEAF) reactions
+stand out for their efficiency, simplicity and substrate scope but
+rely on different macrocycle structures. We show that readily available
+bipyridine-crown ether macrocycles mediate both reaction manifolds,
+enabling the efficient synthesis of rotaxanes and catenanes using
+a single macrocycle platform. We further demonstrate that the bipyridine-crown
+motif can be readily modified to impart additional function while
+retaining AT-CuAAC and AT-CEAF activity, as exemplified by a macrocycle
+that enables the synthesis of mechanically caged rotaxanes and stereoselective
+mechanical bond formation.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Second-Generation Reagents
+for Amidyl Radical-Mediated
+Functionalization of Polyolefins and Small Molecules</title>
+<link>https://pubs.acs.org/jacsat/article/doi/10.1021/jacs.6c20553/5483180/Second-Generation-Reagents-for-Amidyl-Radical</link>
+<guid>http://dx.doi.org/10.1021/jacs.6c20553</guid>
+<pubDate>Tue, 08 Dec 2026 14:00:49 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jacsat/pap/10.1021_jacs.6c20553/1/m_ja6c20553_0007.svg?Expires=2147483647&amp;amp;Signature=m2IB1iR4RNOFCYXMV34ZOcTdMhTdyxE-SPALBNSqk0PnNGYdmCx2Ut1gqP21vhvoQ3vkRzAlVh~wTjbaFhBIM1Ss-s9x6Q7vPYHhRVKiOZtSbt~WNnJAc3ThxxSwN9VfLuPozuQLCwTIBjteTwSXW2xpT3mGNM1vGvejD~huJeKWF7wajGWQi-WJryS2lfqZ~wu7PAlrskLFJTWxTwqdw8EMRg0Iq6cxYjd7WGZvcNYLzrWHcLPooQh8luCDQIlP~ge9MsnVFB0D8N4ZlIQXdj8ynEfCKip5zjbb~gGich50y7joiReDRgxA2qrxdi8yg9tIn5EAZfWt5MyqlaNvEA__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Second-Generation Reagents
+for Amidyl Radical-Mediated
+Functionalization of Polyolefins and Small Molecules" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;The development of a second-generation series of thermally
+robust,
+lower molecular weight &lt;span style="font-style:italic;"&gt;O&lt;/span&gt;-alkenylhydroxamates for
+polyolefin and small-molecule functionalization is reported. These
+reagents efficiently promote polyolefin C(sp&lt;sup&gt;3&lt;/sup&gt;)–H
+and small-molecule decarboxylative functionalizations, while addressing
+the low onset temperature of the first-generation reagents, which
+hindered broad application. The second-generation reagents also display
+improved reactivity in several instances, including the ability to
+functionalize isotactic polypropylene to an appreciable level. Detailed
+experimental and computational investigations of structure–reactivity
+trends were performed to inform rational design of the reagent.&lt;/span&gt;</description>
+</item>
+<item>
+<title>A Silylene-Stabilized
+Silylyne</title>
+<link>https://pubs.acs.org/jacsat/article/doi/10.1021/jacs.6c05120/5482788/A-Silylene-Stabilized-Silylyne</link>
+<guid>http://dx.doi.org/10.1021/jacs.6c05120</guid>
+<pubDate>Tue, 08 Dec 2026 13:00:57 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jacsat/pap/10.1021_jacs.6c05120/2/m_ja6c05120_0006.svg?Expires=2147483647&amp;amp;Signature=jzCPNvkyPWYoS5fsGH1ZQxCTryAJ07jBCxq8cEIxN316HR1LlBw7daxQe-QweoKCVsFIuHkXRBU8~yQC0R~sZ40xjlHThNp3VAXHK~lNLd4d4gY2WjzCdqC9G41VWsy2N7gnfCbg1akS7phfKwqfzgJFVw~vch4sYh8MMXFLyaRtT6YUOf0ys~jJdaLpt7Heah9zP5pYgXM4Aohf70DLO-QHDfCTxOpthKFHEoTbY-nF10Bw~-XL8Mu0teqlIG9MSHKM1UUxK~ly3SrMW88URwsCke8W8Od1v4~P4MV1SGscwLiLD6CBnEutkeD31OkDycx5VsMB1Wm~9t8-9aMvGg__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="A Silylene-Stabilized
+Silylyne" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;As heavier analogues of carbynes, silylynes have long
+attracted
+scientific interest because of their unique electronic structures.
+They serve as important intermediates in silicon-based chemical vapor
+deposition processes and have potential for applications in organic
+synthetic chemistry. However, their typically short-lived nature and
+pronounced instability have hindered the detailed characterization
+in the condensed phase. Here, we report the isolation, characterization,
+and reactivity study of a silylene-stabilized silylyne. Electron paramagnetic
+resonance and computational analyses reveal that the silylyne possesses
+a doublet ground state with an unpaired electron predominantly localized
+at the silicon center (92%). The chemical behavior of the silylyne
+demonstrates facile one- and three-electron oxidation processes at
+the silicon center. Furthermore, the silylyne can undergo further
+reduction to form intriguing silacyclic compounds. This research offers
+fundamental insights into the electronic structure and reactivity
+of silylynes.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Correction
+to “Lighting Up Arginine Metabolism
+Dynamics in Neural Differentiation through Ratiometric Fluorescence
+Imaging”</title>
+<link>https://pubs.acs.org/jacsat/article/doi/10.1021/jacs.6c22515/5482735/Correction-to-Lighting-Up-Arginine-Metabolism</link>
+<guid>http://dx.doi.org/10.1021/jacs.6c22515</guid>
+<pubDate>Tue, 08 Dec 2026 12:00:42 GMT</pubDate>
+<description>&lt;span class="paragraphSection"&gt;National Natural Science Foundation of China10.13039/50110000180922393930&lt;/span&gt;</description>
+</item>
+<item>
+<title>Chiral
+Conjugated Polymers Consisting of Laterally
+π-Extended Helicenes</title>
+<link>https://pubs.acs.org/jacsat/article/doi/10.1021/jacs.6c10353/5482616/Chiral-Conjugated-Polymers-Consisting-of-Laterally</link>
+<guid>http://dx.doi.org/10.1021/jacs.6c10353</guid>
+<pubDate>Tue, 08 Dec 2026 07:00:55 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jacsat/pap/10.1021_jacs.6c10353/1/m_ja6c10353_0008.png?Expires=2147483647&amp;amp;Signature=I8XTykFqPwY2kS-fcIoQAufrpvFO2XbTx3C5qDeub7qewg5RGe30xgXeq0axwmIgQI5UHJt6w8OVLj5~uSXtLxLVx3wcGVUdZ-TZAQLfeDb-qNtse1JtvGAInIg4~2Qc2okQzaF8f3YFDSOzvYdZM57dW6uYAy5QHHISPIRr~tomBbFNrJG~r2SozM6RqOxq6N4LVGCcV3AjsRkqvQH2wvAJegYw~q0Ir-BMaIBYVduOKAmYJeujzP6Wlhwq49sFbdWJfNbogx94Cy2kZfjCuabooIiPvW-2FuABgjAmAFveJBs4BgobYIcbi-xAjD9fR1JkQFSg0Umnonu9a3qu3A__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Chiral
+Conjugated Polymers Consisting of Laterally
+π-Extended Helicenes" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Chiral conjugated
+polymers (CCPs) have attracted significant attention
+in view of their unique chiroptical and magneto-optical properties.
+However, the integration of chiral units into the backbones of CCPs
+has remained underexplored, leaving it a challenge to develop conductive
+CCPs. In this study, we report the synthesis of two conjugated polymers
+with π-extended helicenes as repeating units, &lt;strong&gt;P7H-E&lt;/strong&gt; and &lt;strong&gt;P7H-BT&lt;/strong&gt;, consisting of thiophene-incorporated [7]helicene
+(&lt;strong&gt;T7H&lt;/strong&gt;) units with ethynylene (E) or 1,2,3-benzothiadiazole
+(BT) as the linker, respectively. &lt;strong&gt;P7H-E&lt;/strong&gt; and &lt;strong&gt;P7H-BT&lt;/strong&gt; were characterized by matrix-assisted laser desorption/ionization
+time-of-flight mass spectrometry (MALDI-TOF MS) and solid-state NMR
+spectroscopy, and also visualized by high-resolution transmission
+electron microscopy (HR-TEM) and noncontact atomic force microscopy
+(nc-AFM), respectively. Through polymerization of an enantiomer of &lt;strong&gt;T7H&lt;/strong&gt; dibromide, single-handed &lt;strong&gt;P7H-E&lt;/strong&gt; and &lt;strong&gt;P7H-BT&lt;/strong&gt; were also obtained, demonstrating distinct chiroptical
+properties. &lt;strong&gt;P7H-BT&lt;/strong&gt; exhibited significantly red-shifted
+absorption and emission with a smaller band gap, consistent with theoretical
+calculations. In contrast, &lt;strong&gt;P7H-E&lt;/strong&gt; showed a substantially
+higher photoconductivity than that of &lt;strong&gt;P7H-BT&lt;/strong&gt;, as revealed
+by contact-free ultrafast terahertz (THz) spectroscopy, along with
+a remarkable short-range (THz-frequency) carrier mobility of 18 ±
+1 cm&lt;sup&gt;2&lt;/sup&gt; V&lt;sup&gt;–1&lt;/sup&gt; s&lt;sup&gt;–1&lt;/sup&gt; and an
+estimated dc mobility of 4 ± 1 cm&lt;sup&gt;2&lt;/sup&gt; V&lt;sup&gt;–1&lt;/sup&gt; s&lt;sup&gt;–1&lt;/sup&gt;. Theoretical analysis suggests a through-space
+charge transport pathway between π-extended helicene units and
+that its efficiency is governed by their electronic coupling and spatial
+separation. These results provide new insights into the structure–property
+relationships in CCPs, thereby advancing the development of chiral
+conductive polymers for chiral (opto)electronics and spintronics.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Reversible Dissolution
+of Covalent III–V Nanocrystals
+Enables Monodisperse InSb Quantum Dots</title>
+<link>https://pubs.acs.org/jacsat/article/doi/10.1021/jacs.6c18284/5482583/Reversible-Dissolution-of-Covalent-III-V</link>
+<guid>http://dx.doi.org/10.1021/jacs.6c18284</guid>
+<pubDate>Tue, 08 Dec 2026 04:00:39 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jacsat/pap/10.1021_jacs.6c18284/1/m_ja6c18284_0005.png?Expires=2147483647&amp;amp;Signature=h96gch3AWyUUI0w7xAqHdqv1RY5ErbglszJL5SFJ4omwxdXiukyra6VDRFp4Rd6Zr2yF7PNEejNcIdb~AdfaDqcLOPvcHOhu3iFGKRpNSoY-r7MDvVK06RwCyV-Wh2fNrk4aH13Jl55Zk~nq2XjQ0z8Om8RUXuu~sKnv9mdQY9mm1kiPLdG8LQm2hUdSFFIwR2BKQN6faVeM3r8o1meyoY77Wo71rW50Hu3R5baTIDaSjZI~0Sm4Z2wqfl2sV00aVQdjB9URFJFf77jC7yuhOFQheuQhld2i73jMvbDIVsigPsUTO4Tz~ja4gKS7GFKVVrf5JsJ5CEj2~LWC8cAzSA__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Reversible Dissolution
+of Covalent III–V Nanocrystals
+Enables Monodisperse InSb Quantum Dots" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;III–V
+colloidal quantum dots (CQDs) offer a solution-processable
+and size-tunable route to short-wave infrared (SWIR) photodetection,
+but the synthesis of large, monodisperse nanocrystals remains an active
+challenge. For these materials, dissolution-based nucleation and growth
+models are typically dismissed in favor of irreversible growth models
+due to the perceived robustness of covalent bonds. Here, we find that
+the introduction of excess indium-based Z-type ligands acts as a chemical
+etchant, increasing the critical nucleus size and suppressing the
+number of nuclei. The resulting funneling of the monomer pool into
+fewer growth sites allows achieving larger CQDs without the need to
+increase the temperature. Using absorbance as a proxy for particle
+concentrations, we obtain evidence of monomer depletion, which in
+the presence of dissolution promotes Ostwald ripening, offering an
+alternative mechanism for polydispersity beyond continuous nucleation
+or coalescence. By increasing the concentration of InCl&lt;sub&gt;3&lt;/sub&gt; in our precursor solution, we are able to grow large CQDs without
+entering the Ostwald ripening regime, preventing an increase in polydispersity.
+This approach enables the synthesis of highly monodisperse InSb CQDs
+reaching bandgaps of 1400 nm at a growth temperature of 245 °C,
+providing a robust framework to synthesize high-performance III–V
+CQDs.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Enantioselective Total
+Synthesis of Azadiraindin A</title>
+<link>https://pubs.acs.org/jacsat/article/doi/10.1021/jacs.6c20557/5482566/Enantioselective-Total-Synthesis-of-Azadiraindin-A</link>
+<guid>http://dx.doi.org/10.1021/jacs.6c20557</guid>
+<pubDate>Tue, 08 Dec 2026 04:00:39 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jacsat/pap/10.1021_jacs.6c20557/1/m_ja6c20557_0004.svg?Expires=2147483647&amp;amp;Signature=2Ymk6rsFAPxT0PpJax4noAD0oiiWA~HTQZMSiL-WxEJ-XpZfPsxQoRqniuLlLcxMnS5ExyiL0B~MEbZ2o2UrkgA8TNc7T5IePBB2FOHNZnVUnEthwQvMMnAofu9D0ANB0yABtLzBdPolWSmlBOLml7TvXnFVi00QYkdlmTpAEcJE22Wc0wnuXXodGC60aOwU8UtTu72elxcdPcdTSYPTMc~kPsJYkGlSXTtya9c1YA7Aj9ijbOzixDimhjRwJhRybBvENnWjbFzXmvNNiRGF-zBNk-~e6QCP5jwePR2g687vifnvPWjUS6bsHsTZtnHdbEEYnTgNTqrHct3P0qP9uw__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Enantioselective Total
+Synthesis of Azadiraindin A" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;In this report, we describe the enantioselective total
+synthesis
+of azadiraindin A, a highly oxidized pentacyclic triterpenoid natural
+product. A radical polyolefin cyclization was applied to rapidly construct
+the all-&lt;span style="font-style:italic;"&gt;trans&lt;/span&gt;-fused tetracyclic core of the molecule,
+while a quaternary center epimerization established the requisite
+C13 stereochemical configuration. Late-stage regio- and stereoselective
+singlet-oxygen-mediated [4 + 2]-cycloaddition followed by rearrangement
+forged the characteristic D-ring oxidation pattern. Divergent elaboration
+of a common tetracyclic intermediate further enabled the total syntheses
+of azadiraindins C and D and led to the structural revision of azadiraindin
+D. Overall, our biomimetic approach separates the efficient construction
+of the carbocyclic framework from subsequent stereochemical and oxidative
+remodeling, enabling access to structurally complex, highly oxygenated
+terpenoid natural products.&lt;/span&gt;</description>
+</item>
+<item>
 <title>A Slowly
 Relaxing  1 H Photo-CIDNP Polarizing
 Agent for Dye-Sensitized Solid-State NMR Spectroscopy</title>
@@ -4405,404 +4782,6 @@ Our work not only highlights the unique capability of local dynamic
 probing for the design of pressure-responsive materials, but also
 broadens the horizons of single-material multifunctional information-processing
 systems.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Bioinspired Ångström-Scale
-Coupling of
-Reductive Centers in Covalent Organic Frameworks Drives Efficient
-Photocatalytic Oxygen Reduction</title>
-<link>https://pubs.acs.org/jacsat/article/doi/10.1021/jacs.6c17965/5476950/Bioinspired-Angstro-m-Scale-Coupling-of-Reductive</link>
-<guid>http://dx.doi.org/10.1021/jacs.6c17965</guid>
-<pubDate>Wed, 25 Nov 2026 22:00:35 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jacsat/pap/10.1021_jacs.6c17965/1/m_ja6c17965_0007.png?Expires=2147483647&amp;amp;Signature=gUeXf8NI6QxNtKDlLz3wFJ9YxkbUV~YST9UZb-5uW8ym5cd1kRadT4G6TRFSEyEYMvM31X1ozYnMy6HvrPtAti5hVJYPE2scj4E~-2zQdw8ic1zCznwFTHhswy8XDrfysRGf~gV6NSMwgXXLI4SyL3IP-AqJSbNrIXWAlvofc5lg~GLdQywFA6pI~ej7suzSqkxkCLVMaQkm07rpVT2bTmjUa008YyJOBs-Ux9gpqTvcSki0yqLp4IabN0mD8QqSpEpx2J~ZAh6ymXe-3~2R55UQqobM~UefWzVOnVDRYuml56Lq8uewGMdJyovQe1mivftGaVhMzVKZECQRTqXMJA__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Bioinspired &amp;#197;ngström-Scale
-Coupling of
-Reductive Centers in Covalent Organic Frameworks Drives Efficient
-Photocatalytic Oxygen Reduction" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;The photocatalytic oxygen reduction reaction (ORR) is
-crucial for
-solar-to-chemical energy conversion but faces challenges from weak
-oxygen adsorption and slow kinetics. Inspired by the spatially cooperative
-multimetal centers in natural enzymes, we develop a strategy of Å-scale
-spatial coupling of reductive centers in covalent organic frameworks
-(COFs). Ortho-amino-functionalized COFs were constructed with catalytic
-pockets that position multiple acceptors within subnanometer proximity,
-creating coupled reductive centers for cooperative O&lt;sub&gt;2&lt;/sub&gt; adsorption
-and multielectron relay. The optimal framework, with a model-derived
-separation of approximately 3.3 Å between reductive centers,
-achieves a hydrogen peroxide production rate of 4.10 mmol g&lt;sup&gt;–1&lt;/sup&gt; h&lt;sup&gt;–1&lt;/sup&gt; in pure water under visible light without
-sacrificial agents, along with a high apparent quantum yield of 19.2%
-at 450 nm. Practical viability is confirmed through operation in diverse
-water sources and continuous-flow systems. Moreover, the enhanced
-ORR activity accelerates oxidative coupling of benzylamine derivatives,
-showing over 80% conversion for 12 analogues. Experimental and theoretical
-analyses indicate that the confined neighboring sites enhance O&lt;sub&gt;2&lt;/sub&gt; adsorption and activation, stabilize &lt;sup&gt;•&lt;/sup&gt;OOH
-intermediates, and promote the two-electron reduction pathway. This
-work establishes convergent multicenter coupling as a foundational
-design principle, unlocking new avenues for the rational creation
-of high-performance photocatalysts in sustainable chemistry.&lt;/span&gt;</description>
-</item>
-<item>
-<title>A Cu-Modified Layered
-Thiostannate for Selective Pb
-Capture from Strongly Acidic Media</title>
-<link>https://pubs.acs.org/jacsat/article/doi/10.1021/jacs.6c14545/5476943/A-Cu-Modified-Layered-Thiostannate-for-Selective</link>
-<guid>http://dx.doi.org/10.1021/jacs.6c14545</guid>
-<pubDate>Wed, 25 Nov 2026 22:00:35 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jacsat/pap/10.1021_jacs.6c14545/1/m_ja6c14545_0010.png?Expires=2147483647&amp;amp;Signature=1NrB8ryktRI4x9IwpqZb-dPXiYyS79gGFcltE1owYytYaFt9pjLshRjgZo9AcTpSNBQBtveoAgN46AdCUYWF8En9gb8133Noze3~t6TlzylWDLnV9oOXeaAQxHuQQPiTyDGFK9dn30szDEREG9yhiae1hDUw~mAUrbjpsvW5UPi~3xv3TEAIch1gdnjd75FuU61LtPj7gCPpVyChplYg~9J5J9lK426EjwrZ7wZ6zhUk4XLAIp~TuiC8Ni-ZM~LDZLIXYmXl~5wtOSGzzGAZu8syp1neB-9~bm8j4xfJjT0z1oP1dBjVvurY9ixlX~CcuKwV1yrK2flSUYVlzh-XcA__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="A Cu-Modified Layered
-Thiostannate for Selective Pb
-Capture from Strongly Acidic Media" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Layered metal sulfide ion exchangers are powerful platforms
-for
-soft-metal capture, but their application in strongly acidic environments
-requires framework stability while preserving accessible ion-exchange
-pathways. Here, we introduce a new series of Cu-modified SnS&lt;sub&gt;2&lt;/sub&gt;-derived layered chalcogenides, &lt;strong&gt;AMS-8&lt;/strong&gt; (A = Na, K, Rb,
-Cs), featuring labile interlayer alkali metal ions. &lt;strong&gt;NMS-8&lt;/strong&gt; (Na&lt;sub&gt;1.13&lt;/sub&gt;Cu&lt;sub&gt;1.32&lt;/sub&gt;Sn&lt;sub&gt;3.34&lt;/sub&gt;S&lt;sub&gt;8&lt;/sub&gt;·xH&lt;sub&gt;2&lt;/sub&gt;O) demonstrates that Cu&lt;sup&gt;+&lt;/sup&gt; can be incorporated
-into the SnS&lt;sub&gt;2&lt;/sub&gt;-derived &lt;strong&gt;AMS&lt;/strong&gt; layered motif without
-disrupting the fundamental architecture. Upon acid exposure, &lt;strong&gt;NMS-8&lt;/strong&gt; undergoes Na&lt;sup&gt;+&lt;/sup&gt;/H&lt;sup&gt;+&lt;/sup&gt; exchange and
-interlayer contraction, showing low Sn leaching in 6 M H&lt;sub&gt;2&lt;/sub&gt;SO&lt;sub&gt;4&lt;/sub&gt; but substantial Sn dissolution in 6 M HCl after prolonged
-exposure, despite persistent powder X-ray diffraction reflections
-of the layered phase. &lt;strong&gt;NMS-8&lt;/strong&gt; can rapidly capture Pb&lt;sup&gt;2+&lt;/sup&gt; from water, achieving near-complete removal within 20 s
-under dilute conditions, a Sips-fitted capacity of 178.2 ± 12.4
-mg g&lt;sup&gt;–1&lt;/sup&gt; (regression standard error), and high selectivity
-against common competing cations. Structural characterization supports
-preservation of the lamellar network and a proposed structural model
-featuring Cu&lt;sup&gt;+&lt;/sup&gt; displaced off-center within a distorted octahedral
-framework environment. In an acid mine drainage simulant, &lt;strong&gt;NMS-8&lt;/strong&gt; selectively removes Pb, Cd, and Cu under acidic multicomponent conditions
-while retaining its layered structure. Local structural characterization
-of &lt;strong&gt;NMS-8@Pb&lt;/strong&gt; reveals a spatially heterogeneous Pb distribution
-within individual crystallites that is not appropriately described
-by a simple homogeneous interlayer exchange model and is consistent
-with local structural reorganization during Pb&lt;sup&gt;2+&lt;/sup&gt; uptake.
-These results highlight Cu-modified layered thiostannates as promising
-platforms for rapid, selective soft-metal capture, with substantial
-resistance to concentrated sulfuric acid and Pb retention dependent
-on the leaching medium.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Negative-Charge-Transfer
-Ligand Holes Enhance Ferromagnetism
-and Topological Transport in van der Waals Magnets</title>
-<link>https://pubs.acs.org/jacsat/article/doi/10.1021/jacs.6c14903/5476890/Negative-Charge-Transfer-Ligand-Holes-Enhance</link>
-<guid>http://dx.doi.org/10.1021/jacs.6c14903</guid>
-<pubDate>Wed, 25 Nov 2026 18:00:38 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jacsat/pap/10.1021_jacs.6c14903/1/m_ja6c14903_0007.png?Expires=2147483647&amp;amp;Signature=CQPONmQdLSX3LQkh3734xQJbTTw22dPkg0FZgfRJ~1WJIlTBFunWX-4dY36pq9E2e~s2XKUA4nylwEycuApItLFv2untOVojktrKz0LptXVBZup~BOziJmEvkZkbxP0yr-7IHqTbK1kHjDgboOZh3U-b63vGA1EtQ9G1uQgDncdlIYaWgA11WGjtPpjMTUbd3dDYnsaQ4U8ccKhfEZbenhVLsgoGuSK2BtGvi1uwLgBqmVVyTIRTEK3tfODg~RD1dHNwauHYWVk2P0LvCP8-f4uP-sTw18g3YvXWG543ySFLe3w9P1VGWwq6LI5Yw9V0hMtX3WCKsF-h~ePMWUkRVg__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Negative-Charge-Transfer
-Ligand Holes Enhance Ferromagnetism
-and Topological Transport in van der Waals Magnets" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Many prototypical 3d van der Waals
-(vdW) magnets contain heavy
-ligands with closed p shells, whose strong spin–orbit coupling
-(SOC) influences the magnetism only indirectly through p–d
-hybridization. Here we show that negative charge transfer (NCT) creates
-spin-polarized, SOC-active holes in the ligand p states bordering
-the vdW gap, coupling magnetic exchange and topological transport
-within the same states. First-principles calculations identify the
-synthesized MnSiTe&lt;sub&gt;3&lt;/sub&gt; as an NCT d&lt;sup&gt;5&lt;/sup&gt;&lt;span style="font-style:italic;"&gt;L&lt;/span&gt; ferromagnet comprising high-spin Mn&lt;sup&gt;2+&lt;/sup&gt; and one formal Te 5p ligand hole per f.u. The Te-derived holes strengthen
-both intralayer and, in particular, interlayer ferromagnetic exchange,
-favoring ferromagnetic over antiferromagnetic interlayer order by
-a surprisingly large 84.1 meV/f.u. SOC within the partially occupied
-Te 5p manifold produces an easy-plane magnetocrystalline anisotropy
-of 3.6 meV/f.u. The resulting simulated Curie temperature reaches
-464 K. The SOC-active Te 5p holes further generate multiple Weyl points,
-yielding a calculated intrinsic anomalous Hall conductivity of 760
-Ω&lt;sup&gt;–1&lt;/sup&gt; cm&lt;sup&gt;–1&lt;/sup&gt; that remains large
-over a broad energy window around the Fermi level. All those results
-stand in sharp contrast to ligand-shell-closed vdW magnets. This NCT
-ligand-hole picture and the resulting magnetic and transport responses
-also extend to the synthesized MnGeTe&lt;sub&gt;3&lt;/sub&gt; and the predicted
-iodides Cr&lt;sub&gt;0.5&lt;/sub&gt;Mn&lt;sub&gt;0.5&lt;/sub&gt;I&lt;sub&gt;3&lt;/sub&gt; and MnI&lt;sub&gt;3&lt;/sub&gt;. These results establish NCT as a chemical strategy that
-makes the vdW interface magnetically and topologically active. Substituting
-later 3d metals or heavier p ligands into existing vdW magnets drives
-them toward the NCT regime, providing a design principle for the discovery
-of new NCT candidates.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Asymmetric
-Partial Hydrogenation of Quinazolines:
-Overcoming Catalyst Poisoning by a Robust yet Active Solo-Coordination-Vacant
-Ir(III) Pincer Catalyst</title>
-<link>https://pubs.acs.org/jacsat/article/doi/10.1021/jacs.6c23125/5476865/Asymmetric-Partial-Hydrogenation-of-Quinazolines</link>
-<guid>http://dx.doi.org/10.1021/jacs.6c23125</guid>
-<pubDate>Wed, 25 Nov 2026 17:00:36 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jacsat/pap/10.1021_jacs.6c23125/1/m_ja6c23125_0011.svg?Expires=2147483647&amp;amp;Signature=OkX5ZtefZuV7xbog80YwBvATPUSmq1VThXMfQVfpWMeKOZHn70cXpiGCLzGaOTM5xW69N7Mq-Itj7vMG7~23FZkc9HjbcodcUEzcZB29VznIFdcE7z9bZ1093-m9hj1PHWmx9m-Clku6bzRFJs5NRVtXbBkgyT~nTkl7u3JU713g3S59lizNlU502PjSV~DUD7PhxgWJmgQ96SPuyg-~My8MuTwgOhuo6r88MUOoWBxwson~EYF8lzhQ75j5yqDOasjkSCX08aZ9LQxsMhqh0jqMB8UARo4wNH5Re4DWNt7d~8ykJY4yj13J5kZ1-EAX7390Q35O0WPzCE96kEwhqg__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Asymmetric
-Partial Hydrogenation of Quinazolines:
-Overcoming Catalyst Poisoning by a Robust yet Active Solo-Coordination-Vacant
-Ir(III) Pincer Catalyst" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Catalytic asymmetric partial hydrogenation
-of quinazolines to afford
-enantioenriched 3,4-dihydroquinazolines, a privileged scaffold in
-medicinal chemistry, is a long-standing challenge likely due to product-induced
-catalyst deactivation. Here, we report a robust yet highly reactive
-solo-coordination-vacant Ir(III) pincer catalyst being capable of
-overcoming this poisoning challenge. This catalyst enables the asymmetric
-partial hydrogenation of a broad range of quinazolines, affording
-3,4-dihydroquinazolines in high yields (up to 98%) and excellent enantioselectivities
-(up to 99% ee). In a dedicated catalyst-loading study, the loading
-could be reduced to 0.001 mol % (10 ppm, TON = 38,000). Mechanistic
-investigations, including NMR spectroscopic detection of a key Ir–H
-intermediate and base-dependence studies, support a catalytic cycle
-proceeding through a well-defined Ir(III)-hydride species and suggest
-that an alkali-metal-assisted pathway is unlikely to be dominant.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Local
-Molecular Motions Encode Time-Resolved Infrared
-Spectra of Proteins</title>
-<link>https://pubs.acs.org/jacsat/article/doi/10.1021/jacs.6c17527/5476852/Local-Molecular-Motions-Encode-Time-Resolved</link>
-<guid>http://dx.doi.org/10.1021/jacs.6c17527</guid>
-<pubDate>Wed, 25 Nov 2026 16:00:40 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jacsat/pap/10.1021_jacs.6c17527/1/m_ja6c17527_0006.png?Expires=2147483647&amp;amp;Signature=yqcar4pudCh5n7MHlyN6m96prCVtai9afikgCjf6YOOVuXz6ZBu-H8Fj9JnBVWnwMoLgEGlX8AV0rg9GCeMkRM2htK9wVFuuaLteYmKB4uiSE-e5UYeI5y5RjqTly4VGVIv-KRoCoQSV2c8p7ikrCqG6aNtfNJuxPQYEnFhSLuN9mZUSyicWrV-s2ApZvHOnRIym25Nc18AK39KEQriMiEQqsHyu1EQnydpBYXrPKrC9S~xvSsj3pMZR427iZ8D~m~4FAA-9kpux7kR10o1tBYhargAlWutDYtWmXxugAtIPZ927ur~c-oS7ur~IT8QabW1-9Fv65CviNRxpHc32HQ__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Local
-Molecular Motions Encode Time-Resolved Infrared
-Spectra of Proteins" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Time-resolved infrared
-spectroscopy probes protein dynamics over
-time scales spanning more than 10 orders of magnitude, yet the molecular
-motions underlying the observed kinetic signatures have remained elusive.
-Here we combine transient infrared spectroscopy with nonequilibrium
-molecular dynamics simulations to establish a direct connection between
-experimental relaxation times and local structural motions. Studying
-single-domain allosteric proteins, we find that inter-residue contact
-distances provide the structural representation that most faithfully
-reproduces the experimental dynamics. Correlation analysis identifies
-localized networks of coordinated contacts that mediate long-range
-coupling between secondary-structure elements. The characteristic
-time scales of these contact networks quantitatively match the experimentally
-observed relaxation processes, enabling each kinetic step to be assigned
-to a specific molecular motion. Applied to allosteric signal propagation
-in PDZ3 and photoinduced perturbation of the binding pocket of PDZ2
-or a ligand binding to PDZ2, this framework provides an atomistic
-picture of hierarchical protein relaxation and establishes a general
-framework for connecting transient infrared spectroscopy with the
-molecular mechanisms of protein dynamics.&lt;/span&gt;</description>
-</item>
-<item>
-<title>A Bowl-Shaped B,N-Tetraquinane
-Organic Super-Reductant</title>
-<link>https://pubs.acs.org/jacsat/article/doi/10.1021/jacs.6c18155/5476840/A-Bowl-Shaped-B-N-Tetraquinane-Organic-Super</link>
-<guid>http://dx.doi.org/10.1021/jacs.6c18155</guid>
-<pubDate>Wed, 25 Nov 2026 14:55:12 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jacsat/pap/10.1021_jacs.6c18155/1/m_ja6c18155_0007.png?Expires=2147483647&amp;amp;Signature=S3NZPHpwxAxETmg3kGQYLFBtDadd8Xg5b6kgx4iCoJOnPOLXWz~J1bnuLt~ViN2OnszCe4aVLCRzW3tHTds06G-BjDtC0gsK0NPAMtd-mqQEuVCHgibVQji7O4Dbbp~joaQl5JHYucPCOPORHrfrt9oq~s2x6mqxyeHoYv-tCTyodJdod-8VTGDjZDlzCxMGgQzgxhpV0mZsxVgYyXtCJT3x4ESgp4iSibD2Ln3YJcKOLbRkxp8HIS89AS9-WMG~p0sRhmP2aFRDyveJipBMemRue3txD0aZvSMuUH9PlhvD~zfuYJkw3wHYuatzwborvwROqA4UoKRHy7Z0IU1llw__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="A Bowl-Shaped B,N-Tetraquinane
-Organic Super-Reductant" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Developing a stable molecular reductant with exceptionally
-strong
-reducing power remains highly challenging. In this work, we synthesized
-and characterized a bowl-shaped B–N tetraquinane in a single
-high-yield step. Cyclic voltammetry reveals a reduction potential
-of −3.2 V vs Fc/Fc&lt;sup&gt;+&lt;/sup&gt;, a new record among organic
-reductants. This super-reductant enables [3 + 2] cycloadditions with
-ketones and imines, dearomatization of phthalazine, cleavage of strong
-C–Si bonds, direct reduction–borylation of fluorobenzene,
-deoxygenative coupling of nitrosobenzene, and ring-opening C–C
-coupling of aromatics into polyenes. Computational studies support
-its synthetic pathway, ring strain, high reactivity, and remarkably
-negative reduction potential. These findings demonstrate how three-dimensional
-topological strain can transform a boron-based dianion into a powerful
-reagent for reductive reactions and demanding bond activations.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Dynamic Li + /Na + -Exchanging
-Interphase Stabilizes High-Voltage Ni-Rich Cathodes for 557 Wh kg –1  Lithium Batteries</title>
-<link>https://pubs.acs.org/jacsat/article/doi/10.1021/jacs.6c17386/5476635/Dynamic-Li-Na-Exchanging-Interphase-Stabilizes</link>
-<guid>http://dx.doi.org/10.1021/jacs.6c17386</guid>
-<pubDate>Wed, 25 Nov 2026 14:00:41 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jacsat/pap/10.1021_jacs.6c17386/1/m_ja6c17386_0005.png?Expires=2147483647&amp;amp;Signature=PKlqe-uHQf4caCeS--aAQsPxKhMMNxIe4sIonGdz5e81r2GqJJpFpN5i53ZQOvSNX9yfV2cqYL92IVInxDBqnHSE8ZPHaCr3NkWPbQ8QyC3aow7Kh2gTlHiHffrMEXNM-JcH6yj51Lc4EfYhjUHM0Zvbj-Xpy-I5mzl537sTNMWiX8oTSZzVjltdd1Pf5W3OqDAHUfBQ1wfKq9Ot2D-b7tYRKrcLI677LcIxMJkaea57LlwiWLCaTN18XN03xW9MW2GDHcWrh2c-ROwhpNDr4mDMCqSB30FloHNBC59Oz~dlXQ0~Rq3WZK84MK59olbgIWKbie61ajEjFEOqxjck3w__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Dynamic Li + /Na + -Exchanging
-Interphase Stabilizes High-Voltage Ni-Rich Cathodes for 557 Wh kg –1  Lithium Batteries" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;High-voltage operation of Ni-rich layered cathodes LiNi&lt;sub&gt;0.8&lt;/sub&gt;Co&lt;sub&gt;0.1&lt;/sub&gt;Mn&lt;sub&gt;0.1&lt;/sub&gt;O&lt;sub&gt;2&lt;/sub&gt; (NCM811) accelerates
-electrolyte decomposition at the surface and destabilizes the bulk
-lattice with oxygen loss. Conventional strategies for regulating the
-cathode–electrolyte interphase (CEI) commonly suppress persistent
-parasitic reactions at Ni-rich cathode surfaces, but increase interfacial
-polarization and offer limited protection against structural degradation
-in the bulk. Here, a dynamic interphase is constructed by coating
-NCM811 with a Na&lt;sup&gt;+&lt;/sup&gt;-based solid-electrolyte Na&lt;sub&gt;3&lt;/sub&gt;Zr&lt;sub&gt;2&lt;/sub&gt;Si&lt;sub&gt;2&lt;/sub&gt;PO&lt;sub&gt;12&lt;/sub&gt; (NZSP). During cycling,
-Li&lt;sup&gt;+&lt;/sup&gt;/Na&lt;sup&gt;+&lt;/sup&gt; exchange transforms the NZSP layer into
-a fast Li&lt;sup&gt;+&lt;/sup&gt; conducting interphase Li&lt;sub&gt;&lt;span style="font-style:italic;"&gt;x&lt;/span&gt;&lt;/sub&gt;Na&lt;sub&gt;3–&lt;span style="font-style:italic;"&gt;x&lt;/span&gt;&lt;/sub&gt;Zr&lt;sub&gt;2&lt;/sub&gt;Si&lt;sub&gt;2&lt;/sub&gt;PO&lt;sub&gt;12&lt;/sub&gt; (L-NZSP), while the Na&lt;sup&gt;+&lt;/sup&gt; ions are
-incorporated into the NCM811 lattice. The L-NZSP suppresses parasitic
-reactions at high charging voltages. Meanwhile, the incorporated Na&lt;sup&gt;+&lt;/sup&gt; ions provide pillar-like support for the layered framework,
-stabilizing the oxygen lattice and mitigating chemo-mechanical degradation.
-Consequently, the modified cathode retains 80% capacity after 511
-cycles at 4.7 V and enables a 4 Ah pouch cell to deliver 557 Wh kg&lt;sup&gt;–1&lt;/sup&gt; with 80.5% retention over 118 cycles. This work demonstrates
-Li&lt;sup&gt;+&lt;/sup&gt;/Na&lt;sup&gt;+&lt;/sup&gt;-exchanging interphase as an effective
-strategy to couple interfacial protection with bulk lattice reinforcement
-for high-voltage Ni-rich cathodes in high-energy lithium batteries.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Subambient Synthesis
-of Freestanding Monolayer Cubic
-ZrO 2  Crystals with High Dielectric Permittivity</title>
-<link>https://pubs.acs.org/jacsat/article/doi/10.1021/jacs.6c18119/5476495/Subambient-Synthesis-of-Freestanding-Monolayer</link>
-<guid>http://dx.doi.org/10.1021/jacs.6c18119</guid>
-<pubDate>Wed, 25 Nov 2026 13:00:53 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jacsat/pap/10.1021_jacs.6c18119/1/m_ja6c18119_0006.png?Expires=2147483647&amp;amp;Signature=EuH~F3BGHkIgRug-5mKyI8lF5wNuAorpc8cXbciFT7aDLChk7tsW1oSdInUTCKJphPnLDO~WKTRhihD8zs8MUYPnMxjl3ItyKSmmHs1z0ZzYdl6vFsUghU-kzNEQVCZojoZg52o37SRWfJBMLoghq6lRM0GQ~qZQ1m6mQgNKpVrO-bGNlxaaRbPHv9bJ01l~mqSzRgHldyAuLi8iyg9LeIkXR~L5h2XBwqKJ~mhdSkRjfZrrwcjvmHlB~fdC~Z12jVInKAPF1GKWwymt2SvAP75W2QrX4P8Jjch-NqPN1eAfR~fD3XUE5QqQBxmJKHbAqyAro~ZMkAtAGTjuu5E8hQ__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Subambient Synthesis
-of Freestanding Monolayer Cubic
-ZrO 2  Crystals with High Dielectric Permittivity" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Two-dimensional (2D) polymorphic
-materials offer access
-to unconventional
-crystal structures that trigger exotic properties and functionalities
-beyond equilibrium phases. However, extending this opportunity to
-metal oxides remains highly challenging because both thickness reduction
-and phase transformation involve large energy barriers in such strongly
-bonded ionic structures. Here we report an atomic-freezing conversion
-strategy that kinetically stabilizes freestanding 2D metastable oxide
-crystals under subambient conditions. Single-crystalline cubic ZrO&lt;sub&gt;2&lt;/sub&gt; of monolayer thickness is produced and stabilized below room
-temperature, although this phase is typically stable only at temperatures
-above 2000 °C in bulk. Structural analysis reveals that the layered
-ZrNCl precursor contains a Zr atomic framework that matches the (111)
-planes of cubic ZrO&lt;sub&gt;2&lt;/sub&gt;. During conversion, suppressed atomic
-motion under low temperatures and 2D confinement preserves the nonequilibrium
-cubic structure. The resulting 2D cubic ZrO&lt;sub&gt;2&lt;/sub&gt; exhibits a
-high dielectric permittivity of ∼23.5 and enables MoS&lt;sub&gt;2&lt;/sub&gt; field-effect transistors with an on/off ratio of ∼10&lt;sup&gt;8&lt;/sup&gt; and a subthreshold slope as low as 63.5 mV dec&lt;sup&gt;–1&lt;/sup&gt;. This approach also applies to cubic HfO&lt;sub&gt;2&lt;/sub&gt; and tetragonal
-Bi&lt;sub&gt;2&lt;/sub&gt;O&lt;sub&gt;3&lt;/sub&gt;, providing a general kinetic route to
-bypass thermodynamic phase constraints and expanding access to metastable
-oxides in the 2D limit.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Micelle-Driven MOF
-Degradation for Enhanced Cargo
-Release in Micromotors</title>
-<link>https://pubs.acs.org/jacsat/article/doi/10.1021/jacs.6c13797/5476388/Micelle-Driven-MOF-Degradation-for-Enhanced-Cargo</link>
-<guid>http://dx.doi.org/10.1021/jacs.6c13797</guid>
-<pubDate>Wed, 25 Nov 2026 09:00:41 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jacsat/pap/10.1021_jacs.6c13797/1/m_ja6c13797_0009.png?Expires=2147483647&amp;amp;Signature=OE02BOp2X~Yxkl5ZJf~RSDVRC8blt4hrG8IUdBQJ5N28-pcRAFiuACTitEC2HovsSmpT8TY9LysPGhE6wlTXL6NZhytya-hoH27zoC3P0xontxL21-3QTdXtVwwk1CoHvZPzTZZXWPqVNM7Aj6zJcTLLwfJdLS55whSlzxCk~aLhlnKlRPKsREZ-IAuZn5DiqOyE71BY3E2-w-mh54LYqD6t9e7yYFfJmKSTfDylVkVJUjyHsoUxmoql163Hh9hoa0dyphPjVd5PXwhkRAc48mkPcEL~fQjcpY9Fm7OflHRBR0Ury8QlGA51i8aKd-O1dA~-ALcv4FRS4EbrBvQ~5Q__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Micelle-Driven MOF
-Degradation for Enhanced Cargo
-Release in Micromotors" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Metal–organic
-frameworks (MOFs) are widely explored
-as cargo-delivery
-platforms, yet efficient release of the encapsulated cargo remains
-challenging. Here, we demonstrate that anionic surfactant micelles
-actively destabilize the HKUST-1 MOF framework through Cu&lt;sup&gt;2+&lt;/sup&gt; extraction, converting a typically undesired degradation process
-into a mechanism for enhanced cargo release. Complementary mechanistic
-studies reveal that this process depends on surfactant self-assembly
-and on the accessibility and coordination environment of the metal
-nodes. The resulting framework destabilization greatly enhances the
-release of different cargos from HKUST-1. This mechanistic concept
-is subsequently translated into tubular MOF-based micromotors by confining
-SDS within an agarose matrix inside the micromotor cavity. Local surfactant
-release generates a micelle-rich microenvironment that promotes MOF
-degradation and cargo release while limiting bulk surfactant exposure
-and reducing the cytotoxic effects associated with free surfactant
-under the tested conditions. The resulting platform integrates micelle-mediated
-MOF disassembly with spatially confined micromotor delivery, providing
-a strategy for localized and enhanced cargo release from MOF-based
-dynamic systems.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Photoinduced
-Eosin Y Self-Disproportionation Enables
-Reactivity beyond Direct Excited-State Electron Transfer</title>
-<link>https://pubs.acs.org/jacsat/article/doi/10.1021/jacs.6c20847/5476335/Photoinduced-Eosin-Y-Self-Disproportionation</link>
-<guid>http://dx.doi.org/10.1021/jacs.6c20847</guid>
-<pubDate>Wed, 25 Nov 2026 06:00:56 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jacsat/pap/10.1021_jacs.6c20847/1/m_ja6c20847_0010.png?Expires=2147483647&amp;amp;Signature=P1pV5Mc-~Z6SJEL9Y70zD6GTw~8ZMSLaRwbI~HXJUm7NHSNys2N349pD9srFmXUDtY0Dkxer8Z98G-UHKWCWpeBH95C-tkDt10TlR2PS04RLNkO6~Zf7TR~veEW-kcvpHjlakPsZGMJGyf5Pmysje4jdYrfMPLhpVFXXHptjbfT5JtzrCSMFXvSc2-GnVyR7Bn4MNY0biDQeKBYCur4KXMaasEeWPns6~QkidalbtAItVPO0CBRzF3lE76MKoxkc-N-Yg3ADrt5OegyucrXYheq10E4qaREkkN~QxrnxJJA8PsSXtAfwckaiP7htVJR8rYr9D6Oxd9luRGC00N-fYw__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Photoinduced
-Eosin Y Self-Disproportionation Enables
-Reactivity beyond Direct Excited-State Electron Transfer" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Photoredox catalysis
-is commonly governed by the redox properties
-of the initially excited photocatalyst, which can limit the activation
-of difficult-to-oxidize alkenes. Here, we identify photoinduced self-disproportionation
-of neutral eosin Y (EH&lt;sub&gt;2&lt;/sub&gt;) as an alternative activation pathway.
-In fluorinated-alcohol media, specific hydrogen-bonding interactions
-stabilize a minor population of the visible-light-absorbing EH&lt;sub&gt;2&lt;/sub&gt;_acid tautomer. Following excitation and intersystem crossing,
-triplet EH&lt;sub&gt;2&lt;/sub&gt; undergoes intermolecular hydrogen-atom transfer
-with ground-state EH&lt;sub&gt;2&lt;/sub&gt; to generate the complementary radicals
-EH&lt;sup&gt;•&lt;/sup&gt; and EH&lt;sub&gt;3&lt;/sub&gt;&lt;sup&gt;•&lt;/sup&gt;. Time-resolved
-spectroscopy shows that the alkene substrate does not measurably intercept
-excited EH&lt;sub&gt;2&lt;/sub&gt; but instead reacts with the secondary radical
-EH&lt;sup&gt;•&lt;/sup&gt;, thereby separating photon absorption from substrate
-activation. Fluorinated alcohols further couple this radical-pair
-chemistry to productive C–C bond formation, as illustrated
-by highly selective polyene cyclizations. These findings establish
-photocatalyst self-disproportionation as a distinct mechanistic pathway
-that generates secondary reactive species whose reactivity is not
-accessible via direct excited-state electron transfer.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Large  77 Se NMR Signal Enhancements in Solutions
-by Overhauser Dynamic Nuclear Polarization at 9.4 T for Real-Time
-Reaction Monitoring</title>
-<link>https://pubs.acs.org/jacsat/article/doi/10.1021/jacs.6c15441/5476334/Large-77Se-NMR-Signal-Enhancements-in-Solutions-by</link>
-<guid>http://dx.doi.org/10.1021/jacs.6c15441</guid>
-<pubDate>Wed, 25 Nov 2026 06:00:56 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jacsat/pap/10.1021_jacs.6c15441/1/m_ja6c15441_0007.png?Expires=2147483647&amp;amp;Signature=zqt44Gtak8Rh9fbJpiKCUYYabETqqoAKbuJKOOkZrY3m0CkdBdbA-zl5A2wLvJI51TJvOGUOtxYtF6fQL-5qIGoooGXXFP-zNUI4IcXrNJlryGlTBa7CJk6Ui9XfH0pgtlCG3wBeOjYj-4rAY2jPhlqs-Iqu0B4PyNKzhInYrYPbxi1ytE-HQAOKgNhTmsFqwkkneYQ6-z~3IuXST2cxGdD6THMTFkRI3WPfqfA8vZxS2QC-QbVTuoz8952wUH2v~dZCMuCghZSxOO56rAr6WKcJj-heF-1dOuSvYSEpkxlN7Raz6WPjOZwAOk5G8nuZDS-1LMlMSRm0ryMz9SWeMA__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Large  77 Se NMR Signal Enhancements in Solutions
-by Overhauser Dynamic Nuclear Polarization at 9.4 T for Real-Time
-Reaction Monitoring" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;&lt;sup&gt;77&lt;/sup&gt;Se nuclear
-magnetic resonance (NMR) is a
-key method
-to probe selenium functional centers in biology and materials science,
-yet its practical application is severely hindered by its intrinsically
-low sensitivity due to the low gyromagnetic ratio (19% of &lt;sup&gt;1&lt;/sup&gt;H) and natural abundance (7.6%). Overhauser effect dynamic nuclear
-polarization (OE-DNP) has recently emerged as a promising method for
-generating steady-state signal enhancement in high-field liquid NMR
-at room temperature. However, its application to &lt;sup&gt;77&lt;/sup&gt;Se has
-remained unexplored to date. Here, we present liquid-state OE-DNP
-as a route for &lt;sup&gt;77&lt;/sup&gt;Se NMR. At 9.4 T, we report 10&lt;sup&gt;2&lt;/sup&gt; to 10&lt;sup&gt;3&lt;/sup&gt; fold signal enhancements for organoselenium compounds,
-including the drug candidate ebselen, with polarization buildup within
-seconds. The large enhancements are the result of efficient electron-to-nuclear
-polarization transfer with OE-DNP coupling factors of ≳|0.4|,
-the highest reported so far at high magnetic fields (≥3 T)
-for NMR-active nuclei. The replenishable signal enhancements allow
-reaction monitoring by NMR on timescales longer than nuclear &lt;span style="font-style:italic;"&gt;T&lt;/span&gt;&lt;sub&gt;1&lt;/sub&gt;. As a proof of concept, we monitor a diselenide
-metathesis reaction over 48 h, capturing species evolution for kinetic
-studies. This effect can be further expanded to the heavier chalcogen,
-tellurium, as demonstrated by &lt;sup&gt;123&lt;/sup&gt;Te OE-DNP with similar
-efficiency.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Cross-Linked
-Halide Networks for Lithium Superionic
-Conduction</title>
-<link>https://pubs.acs.org/jacsat/article/doi/10.1021/jacs.6c10351/5476333/Cross-Linked-Halide-Networks-for-Lithium</link>
-<guid>http://dx.doi.org/10.1021/jacs.6c10351</guid>
-<pubDate>Wed, 25 Nov 2026 06:00:56 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jacsat/pap/10.1021_jacs.6c10351/1/m_ja6c10351_0007.png?Expires=2147483647&amp;amp;Signature=fo6MK2pJyGL0PvRbRVYbArFvKU~i~nIr54Z6qm6NhChBZE5fqLo9oHs3yHPdU8J0Gv2RncOmlF2TRBfygsOx5-lQexQ7XPF7xfJnH5yW1UXKXozOQ9SJ52oO5FMcMLwJkBN-n4qBYMA3AMW5UrYtFjWdGFmkNuBCZChDIYMOHhZko88C0SUEO6G4UgSZtyA8W1CcvLHM3SM7BCN427sK~KNUMHFUgHMcsf-6VG-jJby4rHuCUklfGFoc-9mSFGzqcVNZMxsuFvmswqtDejjkkSkDsBZ6bK224Hbvz4WawfxconvQiXwB5BSet6uGpMt6hWiAiZxak1ujwkV2AujYfA__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Cross-Linked
-Halide Networks for Lithium Superionic
-Conduction" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;All-solid-state
-batteries (ASSBs) hold great promise for next-generation
-energy storage owing to their high safety and energy density, yet
-their performance critically depends on solid electrolytes (SEs) with
-high ionic conductivity and structural robustness. Mixed-anion chemistry,
-exemplified by the Cl/O system, has emerged as an effective approach
-for designing halide-based superionic conductors, where partial oxygen
-incorporation distorts the regular halide framework and enhances Li&lt;sup&gt;+&lt;/sup&gt; mobility. However, we herein show that uncontrolled oxygen
-incorporation is prone to generate nonbridging oxygens (NBOs), which
-can hinder Li&lt;sup&gt;+&lt;/sup&gt; migration via Coulombic interactions. To
-address this, we develop a polyanion-assisted cross-linking strategy
-that promotes more bridging-oxygen (BOs) coordination and less formation
-of NBOs. This yields a highly disordered, frustrated energy landscape
-conducive to efficient Li&lt;sup&gt;+&lt;/sup&gt; percolation and rapid ion migration.
-As an example, PO&lt;sub&gt;4&lt;/sub&gt;&lt;sup&gt;3–&lt;/sup&gt; polyanion cross-linked
-ZrCl&lt;sub&gt;&lt;span style="font-style:italic;"&gt;x&lt;/span&gt;&lt;/sub&gt; halide networks (ZrCl&lt;sub&gt;4&lt;/sub&gt;-&lt;span style="font-style:italic;"&gt;x&lt;/span&gt;Li&lt;sub&gt;3&lt;/sub&gt;PO&lt;sub&gt;4&lt;/sub&gt;) are developed and
-exhibit ionic conductivities up to 2.8 × 10&lt;sup&gt;–3&lt;/sup&gt; S cm&lt;sup&gt;–1&lt;/sup&gt; at 30 °C, competitive with state-of-the-art
-rare-metal halides, while maintaining &amp;gt;10&lt;sup&gt;–3&lt;/sup&gt; S
-cm&lt;sup&gt;–1&lt;/sup&gt; after humid exposure (5% RH, 12 h). ASSBs incorporating
-these electrolytes demonstrate stable cycling not only under elevated
-temperatures (55 °C) but also under high voltages (4.6 V). These
-findings identify NBO environments as potential transport inhibitors
-and establish inorganic cross-linking topochemistry as a structural
-design principle for robust, high-performance, halide solid electrolytes.&lt;/span&gt;</description>
-</item>
-<item>
-<title>An Allosteric
-CLR N-Terminal Swing-Out Mechanism
-for RAMP-Mediated Adrenomedullin Receptor Selectivity</title>
-<link>https://pubs.acs.org/jacsat/article/doi/10.1021/jacs.6c13111/5476157/An-Allosteric-CLR-N-Terminal-Swing-Out-Mechanism</link>
-<guid>http://dx.doi.org/10.1021/jacs.6c13111</guid>
-<pubDate>Tue, 24 Nov 2026 21:00:33 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jacsat/pap/10.1021_jacs.6c13111/1/m_ja6c13111_0009.png?Expires=2147483647&amp;amp;Signature=KWmXwyYRWX7R8wgcISavt9Y9NjfErWYxRs5TL8QUH1Ymcf6~LIWOWmBKLqRWZLQ38eQGi5KuHI4HaUgdqyIjjPZ~6164s3fNmhd9YPWDBeT9~tfic2pYySZ-1zi3qfsK2GhSTMZdQYnX5K1Ym3YLdLnXzIOWBnRaoxRjbucKQwYKat2cB3IEoo7QAuzC56luvdA0GJXiWiybK6H5pneZOqSTD~lc3JMPiArNuYUud58m7HBQggtYPgGdHFv~XXokKvcjwGJAmnQY9frnJJxytboEKC06JKY7LC7gOkE6PzpIXQszUuZG9E0zXiCFXEOPT1nCBq1wdHGl6PbqAEnlRg__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="An Allosteric
-CLR N-Terminal Swing-Out Mechanism
-for RAMP-Mediated Adrenomedullin Receptor Selectivity" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Three receptor activity-modifying
-proteins (RAMP1–3) form
-heterodimers with the calcitonin (CTR) and calcitonin-like (CLR) G
-protein-coupled receptors and determine their selectivity for six
-CGRP family peptide agonists. These ligand–receptor systems
-are drug targets for migraine headache, diabetes and obesity, and
-circulatory system disorders. Here, we used molecular dynamics simulations
-and pharmacological assays of receptor chimeras and point mutants
-to identify a crucial allosteric component of the mechanism by which
-RAMP2 and RAMP3 modulate CLR to confer selectivity for two adrenomedullin
-(AM) peptides. We found that the extracellular domain (ECD) of RAMP2
-and RAMP3, but not RAMP1, stabilized a partially unwound “swing-out”
-conformation of the CLR ECD N-terminal α-helix to accommodate
-the unique binding mode of the midregion of the AM peptides. The inability
-of the CTR N-terminus to adopt the swing-out conformation contributed
-to the distinct peptide selectivity profile of the three CTR-RAMP
-amylin receptors. By exploiting the CLR swing-out conformation, we
-engineered AM antagonist peptide variants with enhanced affinity and
-selectivity for CLR-RAMP2 and -RAMP3. Our results reveal the long-sought
-mechanism of RAMP-altered CLR ligand selectivity and have significant
-implications for drug development targeting the CLR- and CTR-RAMP
-complexes.&lt;/span&gt;</description>
 </item>
 </channel>
 </rss>
