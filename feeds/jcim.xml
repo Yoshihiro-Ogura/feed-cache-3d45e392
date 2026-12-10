@@ -5,6 +5,311 @@
 <link>https://pubs.acs.org/rss/jcisd8/asap.xml</link>
 <description>J.Chem.Inf.Model. (mirrored feed)</description>
 <item>
+<title>Computational Prediction
+of Aptamer–Protein
+Interactions by Integrated K-Mer and Physicochemical Descriptors
+with Multi-Architecture Ensemble Learning</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c01971/5487915/Computational-Prediction-of-Aptamer-Protein</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c01971</guid>
+<pubDate>Thu, 10 Dec 2026 00:00:48 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c01971/1/m_ci6c01971_0013.png?Expires=2147483647&amp;amp;Signature=p72BDSVjoFa0y5A~Jg3NQWImyPiC0jOmIVUjbUcqh46QXzytCyE55nDiQJCRgofATcSG98SLmS~WYs2vpU1rLUQqNK5P1-r3AotlWXYm4TuMVgOslooAd~OGopDRitRvT78mqy0yGmp7afLZEsh989hhl1DUJrewkfOTachp876ZsR3Vw0P6SO21TBLtCCpzW2~FzUqggKLYYjuc83DL-M~Vi7U1~ftqdpqcCPyVhqCuYNO766j4ng65VqR~yXKWq5TCqmxuFIQpe7JaAkasiYJ9BcEcDvv91aiJ4iTWMwDw-gMkknsNtHVDJFM1TYdDJ4UNYHJMWeDQRJCEigkbYg__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Computational Prediction
+of Aptamer–Protein
+Interactions by Integrated K-Mer and Physicochemical Descriptors
+with Multi-Architecture Ensemble Learning" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Aptamers are single-stranded nucleic acid ligands with
+high target-binding
+specificity, offering potential applications in diagnostics, therapeutics,
+and biosensing. This study evaluates engineered k-mer and physicochemical
+descriptors across machine-learning, deep-learning, ensemble, and
+hybrid architectures, with frozen DNABERT6–ProtBERT embeddings
+examined separately on a nonidentical sequence-level cohort. The cleaned
+benchmark comprised 3,003 labeled aptamer–protein pairs, including
+809 recorded interactions and 2,194 presumed negatives. The 500-tree
+ExtraTrees classifier achieved 95.01% accuracy, 97.14% precision,
+83.95% recall, an F1-score of 0.9007, an MCC of 0.8717, and a ROC-AUC
+of 0.9495 on the 601-pair pair-level held-out cohort. Under strictly
+doubly disjoint evaluation, the model achieved 64.64% accuracy, 33.94%
+recall, an MCC of 0.1366, and a ROC-AUC of 0.6020 on 345 held-out
+pairs, indicating limited generalization to previously unseen aptamer
+and protein descriptor profiles. These findings emphasize the importance
+of molecular-profile-aware validation when assessing aptamer–protein
+interaction predictors, particularly because evaluation cohorts and
+descriptor subsets differ across validation designs. Exploratory application
+to CTGF, DKK1, and BCMA sequence-score libraries illustrates a potential
+strategy for computational candidate prioritization, subject to feature-encoding
+compatibility verification and independent experimental binding validation.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Modeling Structural
+Diversity in Biological Networks
+for Host–Virus Protein–Protein Interaction Prediction</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02821/5484723/Modeling-Structural-Diversity-in-Biological</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c02821</guid>
+<pubDate>Wed, 09 Dec 2026 20:00:44 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02821/1/m_ci6c02821_0012.png?Expires=2147483647&amp;amp;Signature=SoNY6c8sIE4oIUfRUVWYMYgdFMptSq8jWeLjwmd~3SoOUQ9OSAHirTcNcHwH5hRsinTR3mNYkcYB7N0V-FPnKdz~XDGRURNF9aDgDUT3FFJ5p0UEwzfwPZpm4nm1yGnM3gBZBa2FhjGZkcHM-CyRlKBxtfnYPRxKfNKiHS0joFhGDx5M-GgS0oXlSszOYRwemGvO~jE5nPMoZri~t03~NmO37SMqiKTfXBLK7YcPqwkt6OcekvKjjFUzjYoa1Imkp3MVdyHlaSqsp11L1ANdix5YMB8pHnoPA8mDfAt-IiHQbVbm8wngrQH1itEZzdP9TAQHOy5xmg8l1mTJL16Z4w__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Modeling Structural
+Diversity in Biological Networks
+for Host–Virus Protein–Protein Interaction Prediction" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Accurate prediction of host–virus protein–protein
+interactions (hvPPIs) is critical for understanding viral infection
+mechanisms and identifying potential antiviral targets. However, existing
+graph neural network (GNN)-based methods often struggle with the sparsity,
+noise, and diverse structural patterns inherent in real-world hvPPIs
+networks, limiting their ability to capture biologically meaningful
+interactions. To address these challenges, we propose the Adaptive
+Multiscale Graph Diffusion Network (AMGCD), a novel graph learning
+framework tailored to the structural characteristics of hvPPIs networks.
+AMGCD first employs an adaptive decision module to automatically determine
+the most informative neighborhood scale and community dependency for
+each protein, enabling context-specific representation learning across
+diverse interaction patterns. Guided by these adaptive decisions,
+a dual-path aggregation mechanism is then employed to jointly model
+long-range functional dependencies and community-level biological
+organization through multiscale graph diffusion and community aware
+message passing. Furthermore, AMGCD introduces an implicit relationship
+propagation module to model latent associations between nonadjacent
+proteins, facilitating the discovery of potential hvPPIs beyond direct
+network connectivity. By integrating local interaction contexts, global
+topological dependencies, and community-level biological organization,
+AMGCD learns biologically informative protein representations that
+better characterize the diverse structural characteristics underlying
+hvPPIs networks. We have evaluated AMGCD on multiple host–virus
+PPI data sets under homogeneous, heterogeneous, and mixed structural
+settings. Experimental results demonstrate that AMGCD consistently
+outperforms state-of-the-art methods across multiple evaluation metrics.
+Overall, AMGCD provides an effective and interpretable framework for
+hvPPIs prediction and offers a promising computational approach for
+uncovering biologically relevant hvPPIs in complex biological networks.&lt;/span&gt;</description>
+</item>
+<item>
+<title>MathAgent: Multi-Agent
+Optimization of Mathematical
+Invariants for Molecular Property Prediction</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03523/5484064/MathAgent-Multi-Agent-Optimization-of-Mathematical</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c03523</guid>
+<pubDate>Wed, 09 Dec 2026 14:00:46 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c03523/1/m_ci6c03523_0006.png?Expires=2147483647&amp;amp;Signature=KfZoLlXMIjbBU8Zy9RNCS3z8WelIzOc~SF0T5~1nDOUheRSeST3Xjm8zt4KHUsInxquQ-hwrnvJ7x9~wY2mcDQINttNMvfH4or6OBWC8TMdpR-Le2o6rIlbu3k2y900f0tyIJMKD~hiY9ObBlDu8fqr91wNksdoHiZZ1kgFvSsDtiCRopIqqzGvBAjL6a970E9yuqwz89TlgCgZWhkB51HUiPdG2lKAb90SvJBP9MN~AwgHAEZaECKFHhDpYnPnTiYl0hjYgruhalhb-lzovmmhKeSX4COfrtL4-tLRhPrPDRLBuTiFq34O9rdqHeGnyT5McmnC-ymulnCg-peneLw__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="MathAgent: Multi-Agent
+Optimization of Mathematical
+Invariants for Molecular Property Prediction" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Mathematical invariants provide complementary representations
+of
+molecular structure, but their predictive utility can vary across
+data sets and prediction tasks. For a new data set, appropriate construction
+of invariant representations from algebraic topology, differential
+geometry, topological spectral theory, and commutative algebra is
+a challenging task, particularly when evaluating multiple representations
+is computationally expensive. We develop a Mathematical Agentic Model
+(MathAgent) to automatically optimize invariant representations in
+molecular property prediction. The framework combines data set-aware
+representation design, subsample-based candidate screening, and progressive
+evaluation. Language-model reasoning supports task interpretation,
+strategy proposal, and workflow coordination, while scientific computations
+and numerical decisions are carried out by deterministic tools. We
+evaluate MathAgent on protein–ligand binding affinity and quantitative
+toxicity prediction tasks. Different data sets favor different combinations
+of mathematical invariants, demonstrating the need for data set-adaptive
+representation selection rather than a fixed universal representation.
+Objective-conditioned executions further show that the framework can
+adjust its evaluation strategy according to user-specified goals.
+All selections use a fixed gradient-boosted tree learner, and the
+workflow configures, screens, and selects invariant representations
+without the user specifying any representation parameters. MathAgent,
+therefore, provides a systematic, evidence-driven, and traceable approach
+for optimizing mathematical invariant representations and reducing
+reliance on manual configuration and experimentation in molecular
+property prediction.&lt;/span&gt;</description>
+</item>
+<item>
+<title>SolvationFepDriver:
+A Streamlined Pipeline for Explicit-Solvent
+Free Energy Evaluations</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02992/5483931/SolvationFepDriver-A-Streamlined-Pipeline-for</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c02992</guid>
+<pubDate>Wed, 09 Dec 2026 13:00:57 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02992/1/m_ci6c02992_0007.png?Expires=2147483647&amp;amp;Signature=RmGkRRpPqXX5orGAX5G4hY-8ADknUv4LZxAcDHnvBuJkI6yGLx1NbTKnbp48pnADQ77glo1y1FY0e4miylWKYOqZylZeVyMj2~bzOFx2wwiywtL2htdUymeDdapx64ocgetJ6dBMl1Qs27ZkqsOHX~rG0On4bfT6GAHRHMZjr0vPMhSCyVqt1daJFuXca1IG4rfC~NWuhK200stx98J3HlN7lWmcAPJfYJD73ZdQbU~kWsJHy6NWA9b5zgTsE~nv5OnEbXIDRMABK1xtSHPNg~gntyeKqHReafJuS8tNaWrJSNW-d~CqPRnCbGEamammkpWEjJvHNBzstn9WVBbF6Q__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="SolvationFepDriver:
+A Streamlined Pipeline for Explicit-Solvent
+Free Energy Evaluations" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Accurately predicting solution-phase reactivity and thermodynamics
+remains a central challenge for computational chemistry. Reaching
+sufficient accuracy requires an explicit description of the solvent
+as well as extensive sampling, which alchemical free energy calculations
+can provide. In practice, however, intricate system preparation, force-field
+parametrization, and tedious data analysis have largely restricted
+these calculations to domain experts. To make them accessible to the
+wider computational chemistry community, we introduce SolvationFepDriver,
+which is a fully automated explicit-solvent pipeline. By integrating
+a Gaussian soft-core potential and automated data processing into
+a minimal Python interface, it eliminates standard technical complexities.
+We demonstrate its accuracy and efficiency through extensive benchmarking
+on neutral and ionic data sets. Furthermore, we showcase its broad
+applicability by evaluating transition-metal redox potentials and
+protein–ligand binding affinities. This streamlined framework
+renders rigorous explicit-solvent thermodynamics accessible as an
+out-of-the-box tool for the broader computational chemistry community.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Sequence-Clustered
+Active Learning Accelerates AlphaFold-Based
+Mapping of Peptide-Binding Epitopes</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03275/5483925/Sequence-Clustered-Active-Learning-Accelerates</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c03275</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:42 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c03275/1/m_ci6c03275_0008.png?Expires=2147483647&amp;amp;Signature=LEXSh0MDRFf22qpwsmQFBvG-0VKNsJuWtX918fNeWxGBbnnvOsvLMyd0ZGYn1yYK5bxElLMQsvx9NNJHUICFYqdc-dLVqkrRvr44FTzXdC92AXCbpJvjqSD9WAdMfCswBK5x79J9iO4WGFMiftE4Ht2Is39mxOjKBTHNmetmVIYO2THxqHxKstbj0DmMQmYR5HG2wj56ns0ESCoMEr3Ii1kR-19rUsb3wNQwSpdDGGzMrGPWT7hMF4zAllYQLdqPoLt-KLLRTQnMWh9rOjc~w67RKodUBkcSd80nKCxd6ToX6-cWHAqSmFP6HHK2gNS5uZutjmAlVusRp2f9QUcXTQ__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Sequence-Clustered
+Active Learning Accelerates AlphaFold-Based
+Mapping of Peptide-Binding Epitopes" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Identifying the short
+peptide segments responsible for
+protein–protein
+interactions remains challenging. Pull-down experiments can nominate
+hundreds of candidate protein partners, but they neither establish
+that an interaction is direct nor locate the binding epitope. Mapping
+these epitopes by exhaustively evaluating overlapping peptide fragments
+with structure-prediction methods becomes computationally prohibitive
+for large interactomes and proteomes. Here, we formulate peptide-epitope
+mapping as a sequence-clustered multiarmed bandit problem. Peptide
+clusters define the bandit arms, and binary classifications from AlphaFold
+provide the rewards used by Thompson sampling, UCB, or ϵ-greedy
+policies to allocate subsequent queries. In a retrospective evaluation
+of 142,338 unique 25-residue fragments derived from 318 BRD3-associated
+proteins, all three policies recovered half of the 3393 predicted
+binders with about four times fewer queries than uniform random sampling
+and found previously characterized ET-binding epitopes earlier. The
+approach carried over to another property of the same library (predicted
+solubility) and to two public epitope data sets. By reducing the number
+of structure predictions required to explore peptide libraries, sequence-clustered
+active learning provides a route toward adaptive peptide screening
+at a proteome scale.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Pretraining-Free
+Molecular Generation with AdaptValSMILES
+Enables the Discovery of High-Conductivity Ionic Liquids</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02627/5483924/Pretraining-Free-Molecular-Generation-with</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c02627</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:42 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02627/1/m_ci6c02627_0009.png?Expires=2147483647&amp;amp;Signature=t8aPwCaUEM2S4jESbMli9d34RQAbbE2UE1e15T3DCA2Cz52nE6tUY3-kXgQhYq61Avd2tn6rVopNGwu6Aj-N3-HURfdxjR7wET64aNfGuuMuQv3f3MoV~YcdBSBZuqrRIkbpt2PBr5a3qCJ5QpyJ6nd62lqml7OAwdbxFCfVkiCLj6W8uCBmZTTGM0OlNZ1uGB-LCh86dT1uPbFsaUXWEeE4DvS3yJWDkCVXm50LVerhY0Ck7lJt5AMNz62rLsAY9MyVhijJxQzLQT2sjUOOHS3dUrzUQUkniDs2~HXeoSdyZHyj5PAxnz0Qit4sCb6nCiP5xulBMXFOmSm4xsSueA__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Pretraining-Free
+Molecular Generation with AdaptValSMILES
+Enables the Discovery of High-Conductivity Ionic Liquids" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;The accelerated discovery of high-conductivity ionic
+liquids (ILs)
+is pivotal for the development of advanced energy storage systems,
+yet exploring the vast chemical space remains a great challenge. In
+this work, we propose a novel data-driven molecular design framework
+that integrates a pretraining-free molecular generation strategy,
+named adaptive valence-guided SMILES (AdaptValSMILES), with predictive
+quantitative structure–property relationship (QSPR) models.
+In the de novo molecular design test, AdaptValSMILES efficiently explores
+chemical spaces, achieving 100% structural validity and 89.98% novelty.
+To rapidly evaluate the generated candidates, highly accurate predictive
+models for electrical conductivity (ln σ; &lt;span style="font-style:italic;"&gt;R&lt;/span&gt;&lt;sup&gt;2&lt;/sup&gt;&lt;sub&gt;test&lt;/sub&gt; = 0.949) and melting point (&lt;span style="font-style:italic;"&gt;T&lt;/span&gt;&lt;sub&gt;m&lt;/sub&gt;; &lt;span style="font-style:italic;"&gt;R&lt;/span&gt;&lt;sup&gt;2&lt;/sup&gt;&lt;sub&gt;test&lt;/sub&gt; = 0.783)
+were developed using norm indices via multiple linear regression and
+support vector regression. Then, a virtual library of nearly 6.9 million
+computer-generated ILs was subjected to high-throughput screening,
+reducing the candidate space to 459 ILs. To validate the reliability
+of this framework, three targeted ILs ([emim][BF&lt;sub&gt;3&lt;/sub&gt;(CF&lt;sub&gt;3&lt;/sub&gt;)], [mepyrro][N(CN)&lt;sub&gt;2&lt;/sub&gt;], and [eeim][N(CN)&lt;sub&gt;2&lt;/sub&gt;]) absent from the σ data set were selected for independent
+verification. All three ILs met the high-conductivity requirements,
+with an acceptable prediction mean absolute error of 0.560. Overall,
+this computational framework serves as a robust engine that accelerates
+the rational design of electrochemical materials.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Conformational
+Selection Governs HCRT-1 Specific
+Recognition by HLA-DQB1*06:02 in Narcolepsy Type 1</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03480/5483897/Conformational-Selection-Governs-HCRT-1-Specific</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c03480</guid>
+<pubDate>Wed, 09 Dec 2026 11:00:43 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c03480/1/m_ci6c03480_0009.png?Expires=2147483647&amp;amp;Signature=QBUkp12MmKkSMbN9UQ5J4~b9OnVSTwrAmaaZmFHO6i2uQclpE4NPJx-jJc~ilqfwcoPTHlkL4HdzTQ5YlwbJiEjJa4XRh4iTaycN3lAhdtbKCVGPMdr7-8RdrBB~YCypJnEeDizoQvb9XogEURo17OhEd-3DIiT4A8IAG6jF4zpjIueQHIuwzTz-IFOLqPLven5n9kIwxwDeuygrpyp9Ue8qSfxtA-I2YB3-5XI5CbKAtTZcOexnzMygoM4lL1DPreR7IHVUZwtQ3clOkz9W4exEK~mjZpbE-epHvgnXT5vo6Uyat9mktYbxsw-LSMEKaWTVTy2TqyrfkcAs4m2-tQ__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Conformational
+Selection Governs HCRT-1 Specific
+Recognition by HLA-DQB1*06:02 in Narcolepsy Type 1" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Narcolepsy type 1 (NT1) is a rare sleep disorder strongly
+associated
+with the HLA-DQB1*06:02 risk allele, yet the atomistic basis for recognition
+of the intrinsically disordered self-peptide HCRT-1 by the DQ0602
+heterodimer remains unclear. Parallel tempering well-tempered ensemble
+metadynamics (PTMetaD-WTE) and bias-exchange metadynamics (BE-MetaD)
+were used to characterize the conformational ensemble of free HCRT-1
+and to reconstruct the free-energy landscape of its binding to DQ0602.
+Free HCRT-1 is intrinsically disordered and binds DQ0602 mainly through
+selection of pre-existing disordered conformers. In the transition-state
+ensemble, 70.20% of the conformers are disordered and 21.30% remain
+helical. Transient electrostatic and hydrophobic contacts formed in
+the encounter complex evolve into extensive hydrophobic and hydrogen-bond
+networks in the bound state. DQB1*06:02 provides most of the peptide
+anchoring and conformational restraint whereas DQA1*01:02 acts largely
+as a structural scaffold. Among the HLA-DQ variants examined, DQ0602
+gives the most favorable HCRT-1 binding energy, while the influenza
+HA peptide binds the same groove more tightly (Δ&lt;span style="font-style:italic;"&gt;G&lt;/span&gt;&lt;sub&gt;binding&lt;/sub&gt; = −109.23 vs −93.09 kcal·mol&lt;sup&gt;–1&lt;/sup&gt;). This offers a thermodynamic rationale for HA-driven
+molecular mimicry in NT1.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Guest-Agnostic
+Descriptors Enable Machine-Learning
+Virtual Screening of Metal–Organic Frameworks for Xenon/Krypton
+Separation</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03706/5483805/Guest-Agnostic-Descriptors-Enable-Machine-Learning</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c03706</guid>
+<pubDate>Wed, 09 Dec 2026 07:00:54 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c03706/1/m_ci6c03706_0008.png?Expires=2147483647&amp;amp;Signature=p68e~s8qmOK5x4l5W9jV9vjVISpeibOahHrmAkExqb0klGIimJynKvbFD-A0iWgdRSQEEWVla~nWULcUPz~6jNDCNBwqNiW34VaIdQnRARSRoqtHc4eNxA~ztItwLCSEBg6IfTuQs8PiRkxKw6oMZfDbxrcuQgfuoXhT7QNj4Ixlgi21ydRJy0VGPpf7O0rdzBSfzNGig9HAGBW5A0Yg2HKCBfIJuuS9U3qXVZ4XHbGTrqtB2sa9Fys6nM4~OFp-heSQYJ4mcfYfdUHJ1CQBnVZoriVIXQ8DqxqYPYKXicQnb165uAmlUfLR7QR1VdWIxDY1k0jbWm~hdwEV-5ynsQ__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Guest-Agnostic
+Descriptors Enable Machine-Learning
+Virtual Screening of Metal–Organic Frameworks for Xenon/Krypton
+Separation" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Capturing radioactive xenon and krypton from nuclear-reprocessing
+off-gas requires porous adsorbents with high Xe/Kr selectivity, but
+exhaustively simulating all candidate materials is computationally
+expensive. We computed equilibrium Xe/Kr selectivity by grand-canonical
+Monte Carlo for 12,010 metal–organic frameworks from the CoRE
+MOF 2019 database and trained predictive models on the results. Using
+only guest-agnostic descriptors, namely pore geometry, revised-autocorrelation
+chemistry, and generic-probe energy-grid histograms, a gradient-boosted
+tree predicts Xe/Kr selectivity with a 5-fold cross-validated &lt;span style="font-style:italic;"&gt;R&lt;/span&gt;&lt;sup&gt;2&lt;/sup&gt; of 0.93 and a median error of 1.03×,
+and model-based ranking recovers most of this protocol’s top-scoring
+frameworks at a small fraction of its simulation cost. Relabeled and
+retrained for methane/nitrogen separation, the same descriptors reach &lt;span style="font-style:italic;"&gt;R&lt;/span&gt;&lt;sup&gt;2&lt;/sup&gt; = 0.96, showing that the representation is
+reusable across separations. Applied unchanged to three experimentally
+characterized adsorbents absent from the training set, the frozen
+model tracks its own simulation protocol to within a factor of 2 but
+places all three in the middle of the distribution because that protocol
+underestimates their measured selectivity by an order of magnitude.
+We trace this discrepancy to the negligible Lennard-Jones well depths
+that a generic force field assigns to open metal centers. Binary-mixture
+simulations at the benchmark composition lower every selectivity and
+identify QUQZOS as the leader at that composition because it retains
+63% of its infinite-dilution value, whereas the Henry-optimal framework
+retains only 24%. Thus, the accuracy of the surrogate is limited by
+descriptor expressiveness, whereas the accuracy of the screen is limited
+by the physical fidelity of the labels.&lt;/span&gt;</description>
+</item>
+<item>
+<title>TargetTrace: An
+Interpretable Deep Learning Framework
+for Residue-Level Drug–Target Interaction and Potency Profiling</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03271/5483754/TargetTrace-An-Interpretable-Deep-Learning</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c03271</guid>
+<pubDate>Wed, 09 Dec 2026 07:00:54 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c03271/1/m_ci6c03271_0004.png?Expires=2147483647&amp;amp;Signature=cLQzXA08Mk0yptzcqKnKukbSWICQFwTTnUg588NwUHPtzsEoskaDIfpjD~nxX5BziC9uGzB1WCx3LBlnQ0wnCUnhW0NOrxk9DHVlTJh9Blssb~TJNEg~nFyGz5jdpZ-Hhmr-kfynKySDowPTtEKdGfhRZKW~~mUF~laoXFyUAic4gfKNNhkFLwaJztfTfAfbw~W4bpHmtbj1G9d8h4NQ~q4j8cWgYgsrSRoPHHmpGh0dlt2Ltn7G1-MHXq0XqZ88pmAPMNAcbSkQxdRchqBeelFsOym5czjprjp6uxG85-xlINDhZ2bW3BXRtERL2p8kLncjkG9eJwn0vDbbO~YzJA__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="TargetTrace: An
+Interpretable Deep Learning Framework
+for Residue-Level Drug–Target Interaction and Potency Profiling" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;The accurate prediction
+of drug-target interactions (DTIs)
+is a
+key challenge in computational drug discovery which plays a central
+role in the identification of mutation-specific inhibitors and the
+systematic repurposing of existing therapeutic agents. For example,
+despite the importance of protein kinases as therapeutic targets,
+their complex polypharmacology and the emergence of resistance mutations
+resulted in the need for improved computational methods to assist
+with drug development. Herein, we present TargetTrace, a deep learning-based
+application capable of predicting potential target binding interactions
+and binding potency (pIC&lt;sub&gt;50&lt;/sub&gt;). TargetTrace incorporates protein
+sequence information with a multiradius fingerprint encoding and a
+two-layer stacked cross-attention mechanism that allows molecular
+embeddings to directly query these residue-level protein representations.
+When TargetTrace was evaluated on a cluster-split BindingDB data set
+with zero target–ligand overlaps between splits, TargetTrace
+outperformed DrugBAN and MolTrans which were retrained from scratch
+on the same partitions under matched data and evaluation conditions.
+Subsequent evaluation of TargetTrace on a PDBbind test subset comprising
+317 training-represented targets, after removing all compound/target
+overlaps with ChEMBL, demonstrated an AUC-ROC of 0.776. A residue-level
+attention-versus-binding-pocket analysis against real PDBbind crystal
+structures further showed that the model’s attention weights
+are significantly enriched toward true binding-site residues. TargetTrace
+is open-source and provides a web interface that retrieves bioactivity
+data automatically from ChEMBL or by manual input, enabling retraining
+on new data sets.&lt;/span&gt;</description>
+</item>
+<item>
 <title>Dynamic Mechanism
 of SARS-CoV-2 Membrane Protein
 Conformational Locking and Inhibitor Efficacy Regulated by Mutation
@@ -4792,313 +5097,6 @@ hydrophobic interactions and specific hydrogen bonds with Thr273 and
 His435. Overall, this study repurposes &lt;strong&gt;Carvedilol&lt;/strong&gt; as
 a structurally distinct THRβ agonist and validates an effective
 AI-guided strategy for nuclear receptor-targeted drug discovery.&lt;/span&gt;</description>
-</item>
-<item>
-<title>HEIWA: Hybrid Explicit–Implicit
-Water Attention
-Affects Force Field Accuracy in Structure-Based Protein Language Model
-ESM3</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c01844/5457352/HEIWA-Hybrid-Explicit-Implicit-Water-Attention</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c01844</guid>
-<pubDate>Fri, 23 Oct 2026 13:00:40 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c01844/1/m_ci6c01844_0009.png?Expires=2147483647&amp;amp;Signature=fMbuAWnBWiNsm~A4LMpgKLNoS5mLHWyHtlZ5YJLzIxLZIyj-bPnoifQA4tHL413Z4-zwUQQGwaY6SI1JtcyyN2YrNAdoAbN839nr~RS03pw~CafjsPkaZAg097fUn72l3q3Z1eaiGIyCbfUMedxqQpsthjBYkSvJeumOzqMYKlRulsTJZq~jAaqn4fU9-LXOeZec2IW2o4lYYqc~hvAyPAUl6Vyv1GkDO-LtMNJ40bId8VUklEDnE4ALboo3r15-S~07W1mDvD3Vx6Ap4K32qyRcTXjbzWk13BbkDfco6000aWNtxVOgbMDSL7Qu6TL2uCWayr3slexygWjq12knwQ__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="HEIWA: Hybrid Explicit–Implicit
-Water Attention
-Affects Force Field Accuracy in Structure-Based Protein Language Model
-ESM3" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Protein language models have achieved remarkable success
-in structure
-prediction and &lt;span style="font-style:italic;"&gt;de novo&lt;/span&gt; design. However, their understanding
-of physical interactions remains limited. For structure-based models,
-we hypothesize that this limitation stems from the absence of explicit
-solvent modeling: water mediates hydrogen bonding, hydrophobic burial,
-and electrostatic interactions that govern protein thermodynamics
-and kinetics, yet current structure-based models treat proteins as
-if they exist in a vacuum. Using thermophilic protein classification
-as a proxy task for force-field awareness, per-residue logit mis-correlated
-with H-bonds as a destabilizing attribute and exhibits significant
-solvent-accessible surface area (SASA)-dependent error, despite high
-overall classification accuracy. These artifacts point to the water–protein
-interface as a source of systematic bias. To address this, we propose
-HEIWA (HybridExplicit-Implicit Water Attention), a novel attention
-module that injects solvent-mediated force-field information into
-static ESM3 residue embeddings via an all-query-to-all-key water–residue
-attention. Biophysics-guided model selection identifies configurations
-whose residue-level outputs are more consistent with the RMSF benchmark
-and selected biophysical attributes, while classification performance
-remains broadly comparable to the baseline. By forcing the model to
-predict the protein thermophilicity from the contributions of individual
-residues, HEIWA learns biophysical patterns that can be extended to
-SUPFAM absent from the training data set. HEIWA also largely preserves
-the embedding structure of ESM3. Molecular dynamics simulations show
-improved kinetic stability under thermophilic conditions, suggesting
-the potential to generate structures with greater kinetic stability.
-To our knowledge, this is the first study to incorporate explicit
-solvent encoding into a residue-resolution protein language model.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Drugging Pockets
-at the Surface of c-MYC Oncoproteins
-Revealed by Well-Tempered Metadynamics</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02197/5456059/Drugging-Pockets-at-the-Surface-of-c-MYC</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c02197</guid>
-<pubDate>Thu, 22 Oct 2026 11:00:35 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02197/1/m_ci6c02197_0008.png?Expires=2147483647&amp;amp;Signature=FqzuO3V1KzW4lXARS~XMk07FOyqrWcID27No~38K4b5Ayob9QH~LB8goBV13NOsrhVSUAn~ZTNi6VTzHFwjiBnKuEz4s1uetPTpjMkf7DbZ0QyJIRDkP8OiBGHCnfYR6YpnBO3TxGKqXTPSpc1i9vw8Pn~w3fh-dNduJckhAfylGDvg0bNh7FOEvzZDzHdirUmoXk02Az7sIHauOc~3JMkfGw5a~GAp8wynxaV77F6KSsJcPUoikhSoA41JQ-2P5PQEl-cBBnzzPy8qc1QvFH22tj0sXQgxtu501bcRB8gTI40Rx2dc9GEabvp9NeYMfB9K4FLCewns37gAeRZDw7A__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Drugging Pockets
-at the Surface of c-MYC Oncoproteins
-Revealed by Well-Tempered Metadynamics" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;The MYC oncogene encodes a master transcription factor
-essential
-for regulating cellular homeostasis, growth, and metabolism. However,
-its deregulation is involved in up to 70% of human cancers, where
-it drives uncontrolled cellular proliferation. Structurally, MYC is
-characterized by an N-terminal transactivation domain and a C-terminal
-bHLHLZ domain critical for DNA binding and dimerization with MAX.
-Despite its clinical significance, MYC has remained historically “undruggable”
-due to its intrinsically disordered structure and the absence of traditional
-binding pockets. In this study, we combined all-atom Molecular Dynamics
-and well-tempered metadynamics simulations to map the conformational
-landscape of a MYC motif in aqueous ionic solution. The selected energy-minimized
-structures exhibit stable conformations and drugging pockets, providing
-structural foundations for targetting c-MYC. Furthermore, both the
-electrostatic potential and docking results for the obtained structure
-and the MYC inhibitor’s 10074-G5 demonstrated excellent fit,
-highlighting its potential as a drug target. This inhibitor, introduced
-in several previously unpublished drugging pockets, maintained a steady
-binding to MYC over unbiased trajectories lasting 1 μs. These
-findings provide a previously uncharacterized structural foundation
-for the design of innovative therapeutic interventions, such as small-molecule
-inhibitors or peptides aimed at disrupting oncogenic MYC activity.&lt;/span&gt;</description>
-</item>
-<item>
-<title>AlphaFold3 Pseudo-Ensembles
-Capture β-Sheet
-Organization and Structural Diversity of Short Amyloidogenic Peptides</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02489/5455897/AlphaFold3-Pseudo-Ensembles-Capture-Sheet</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c02489</guid>
-<pubDate>Thu, 22 Oct 2026 07:00:43 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02489/1/m_ci6c02489_0008.png?Expires=2147483647&amp;amp;Signature=cm6YFY-UvwsVv1FubODikU-AQI142zRxCvbnxF1eNuGhCbWblkRkH6lOf0wZYQtEhJN6Du4tnaFe~QSVVvGc-dOZ1wsxaptWJof7vwVsAa6h73A2ilRCYmTyBl41i3-DPdmeMKkOl28vv4Ho28Mej8XuzkjrppPQz5DgdwhGuNBoIGd2bY93BwNiSKbqyHS7XJIb7ANuk3c6k-5mhVken7UoW11Z4MCm0HZ9SeuwVN51u68Av2uGDmeMq7jBD0dS2dsIW4QHz4hlQwqE-wHd0ncMDlhvx211KmxvU-MKrCYnNe22OG4Xkc3iUsOAFM-EIrArXeJIW2e766m4K0-pvA__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="AlphaFold3 Pseudo-Ensembles
-Capture β-Sheet
-Organization and Structural Diversity of Short Amyloidogenic Peptides" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Beyond predicting unique native globular protein structures,
-AlphaFold
-has been used to sample conformational diversity in globular proteins.
-Here, we asked whether this capacity can be transferred to amyloid
-fibrils formed by short peptides, despite the fundamental difficulties
-posed by their polymorphism, sensitivity to environmental variables
-such as pH and cofactors, limited evolutionary constraints, and underrepresentation
-of amyloids in structural databases. Using a comprehensive set of
-short amyloidogenic peptides, we show that sets of AlphaFold3 (AF3)
-models (pseudo-ensembles) are accurate predictors of parallel versus
-antiparallel β-sheet organization, correctly assigning 112 of
-the 117 peptides for which a clear preference is predicted. Moreover,
-the simultaneous sampling of both organizations provides a signature
-of structural diversity, as shown for the polymorphic peptides MVGGVVIA
-and LYIQWL. Modeling of the precise steric-zipper architecture is
-less reliable and biased toward compact arrangements, while prediction
-in the presence of cosolvents and metal ions does not reproduce solvent-mediated
-interfaces or noncanonical coordination geometries. Thus, although
-AF3 does not fully capture the physicochemical complexity of amyloid
-assemblies, its pseudo-ensembles provide a rapid and useful approach
-for predicting β-sheet organization and identifying amyloidogenic
-sequences with potential structural diversity.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Efficient and Accurate
-Ligand Strain Calculations
-in Solution with the AIMNet2 Neural Network Potential</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02468/5454993/Efficient-and-Accurate-Ligand-Strain-Calculations</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c02468</guid>
-<pubDate>Wed, 21 Oct 2026 08:00:38 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02468/1/m_ci6c02468_0007.png?Expires=2147483647&amp;amp;Signature=MOajc81D-Y60-n2dnyKmVDDF1OMG7zhgSTfT9LERvD6On4tFQ8c9SedQJIlH1j~wjx4qgs2gjQDacTIv7sSOiuRztpUefQZNmB6N-qdqoILe8aj675-rBMeWtl3RSh8t2vVu6Ar2rJDqbgZ65B6eqcneAEU8AjkZ9Wh0rItk4DGZQfWOXjktMt0u38i54k2R3cGvFJ5IaMehtvr7RHmeC12CxrMIyJnWYVHyE3Y8RXIubfeSR9xBMW2kXlcX2wANMA3dxDj~qd9hGg6lz9mGV4LS6QvGpTsc8qhKT2mbqKwQDQEHo8yzqZaOf3Y8CZLodIPDcFAyVOx3IIBUuNGZlw__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Efficient and Accurate
-Ligand Strain Calculations
-in Solution with the AIMNet2 Neural Network Potential" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Conformational strain, the energy a ligand pays to adopt
-its bound
-conformation, contributes to binding affinity but is routinely misestimated.
-The standard estimate references a single gas-phase energy minimum.
-This ignores solvent and mishandles charged ligands: in vacuo their
-intramolecular electrostatics collapse them into compact minima that
-deflate the unbound reference and inflate the apparent strain. We
-introduce AIMNet2-CPCM, a neural network potential trained to B97-3c
-energies and forces in a conductor-like continuum solvent (CPCM).
-It treats neutral and charged species on the same footing, and its
-batched GPU inference makes a solvated global-minimum search practical
-across an entire screening library. Across ∼8K PDB ligands
-the solvated strain has a median of 4.0 kcal/mol and rises with net
-charge. The trend is well determined through a net charge of −2.
-The −3 and −4 polyanions dominate the high-strain tail,
-where continuum solvation is least reliable, and their values are
-reported as upper bounds. Gas-phase force fields reproduce the neutral
-strains but overstate the charged ones, because they collapse the
-unbound minimum that solvent screening keeps open. Adding a continuum
-solvent to the force field removes most of this error and confirms
-the mechanism. Profiling at this scale further shows that the same
-ligand strains very differently across the targets that bind it: ligand
-strain is a property of the bound pose, not a transferable molecular
-descriptor.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Structure Prototype
-Learning for Federated Molecular
-Property Prediction under Scaffold Heterogeneity</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02297/5454778/Structure-Prototype-Learning-for-Federated</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c02297</guid>
-<pubDate>Tue, 20 Oct 2026 18:00:34 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02297/1/m_ci6c02297_0009.png?Expires=2147483647&amp;amp;Signature=l0xUgQX6vJ0IZmJtM8~y5O05WPzDVcMW-7QVuYgg-Zy7-2AXzEzrttKrmJmmYp6ABRrFVDKbuKzLRcPkwUekROGcndSdNasxe3BH-rSsQtFDnaTi44hr6pcvdf4lXBQBMxaVdoARHSOO3GL1vHYZdFxfURMis3Gowdt-JDaXp-ZY0GWztbop7kVOeZSArR6SQHe1OEcFPHtsxYw481BYs~MlbRojLjRFKl5n0buEMb~UfxFJ2KjiRlYgdyoTGsy8rJhlWuwS5bgEzdUzLmZKj~bhUCRNZK9Ks7Bn22uvtwmF9zSUU3qav1dwmRnsavjOyiqVFAZQsY0vn5sCjZRvlw__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Structure Prototype
-Learning for Federated Molecular
-Property Prediction under Scaffold Heterogeneity" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Federated molecular property prediction
-enables collaboration
-across
-private chemical libraries, but parameter averaging does not explicitly
-account for scaffold heterogeneity. FedSPL groups molecules using
-fixed descriptors and exchanges embedding prototypes alongside model
-parameters, enabling label-independent prototype matching while retaining
-supervised property prediction. Across five classification benchmarks
-and three heterogeneity levels, matched three-seed evaluation using
-masked, held-out server-model ROC-AUC showed higher mean final AUC
-than FedAvg in seven of 15 settings. Consistently positive differences
-on SIDER and mixed outcomes elsewhere indicate data set-dependent
-benefits, motivating validation-guided use of structural information
-in federated prototype learning.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Benchmarking Protein–Ligand
-Cofolding Models:
-Correct Ligand Placement Is Decoupled From Accurate Protein Conformation</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02169/5454660/Benchmarking-Protein-Ligand-Cofolding-Models</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c02169</guid>
-<pubDate>Tue, 20 Oct 2026 15:00:34 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02169/1/m_ci6c02169_0007.png?Expires=2147483647&amp;amp;Signature=qsyQNtVtjLIJ8iDo~lU0cpg6Uy81FVmcYWI64QaTZT1VkG-kNZxAGEh1wqkMMlXuGIeMpldSZBLwBGLPeD01D7xLvAqhnfBN6O4WCwpeCnpIEyctJPl6cn-mAoi8UTURYdJ8Jw3ugD1BUlulkVIoFEyh9zEYekcNGl7ZlXYDPqr-xPOCcu4W0p8eIVZyLqWfMQteach67oJiGxQUza6KqgX9PbY5xKW9VwEfOddlmNnkl7OmMgoY-F9rBXvFLU~bc~r~wdn-pY2cqaomKxUD9pQBG0lUF~kZlKUtqD1VkM2C4Br79k6rcROetii0JvQahK-BAIcnHi6qwioWtGF2kg__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Benchmarking Protein–Ligand
-Cofolding Models:
-Correct Ligand Placement Is Decoupled From Accurate Protein Conformation" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;AI-driven cofolding models have become central tools
-for predicting
-protein–ligand complexes, yet it remains unclear whether the
-resulting structures recover the correct protein conformation or merely
-place the ligand plausibly within an otherwise mispredicted fold.
-Here, we benchmark four state-of-the-art cofolding models, AlphaFold3,
-RoseTTAFold3, Boltz-2, and Chai-1, and show that correct ligand placement
-is systematically decoupled from accurate prediction of the surrounding
-protein conformation. As test systems, we use kinases and Class A
-G protein-coupled receptors (GPCRs), families whose pharmacology depends
-on well-defined conformational states. To enable a prospective assessment,
-we evaluate complexes released after the training cutoffs of all tested
-models, together with one earlier nucleotide-bound structure as a
-control. We find that state-defining structural features, including
-kinase activation-loop, DFG/DYG geometries, and GPCR intracellular
-conformations such as ICL3, are frequently mispredicted even when
-ligand root-mean-square deviation (RMSD) is low. Cofolding adaptively
-remodels the orthosteric pocket around the bound ligand, but this
-local adaptation rarely propagates to the correct global conformation.
-Incorporating state-annotated templates and filtered multiple sequence
-alignments (MSAs) improves conformational recovery in some cases but
-has little effect in others, and model confidence metrics correlate
-with small-molecule placement but cannot report whether the local
-pocket geometry was recovered. Furthermore, while orthosteric ligand
-placement is generally reliable, the single allosteric complex in
-our set is misplaced by all models, even under explicit guidance.
-These results identify conformational decoupling as a fundamental
-limitation of current cofolding approaches across the systems evaluated,
-with direct implications for state-selective and structure-based drug
-design.&lt;/span&gt;</description>
-</item>
-<item>
-<title>GLH 2 Syn: Global–Local Dual-View
-Heterogeneous Hypergraph Learning for Drug Synergy Prediction</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02413/5454108/GLH2Syn-Global-Local-Dual-View-Heterogeneous</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c02413</guid>
-<pubDate>Tue, 20 Oct 2026 09:00:38 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02413/1/m_ci6c02413_0007.png?Expires=2147483647&amp;amp;Signature=evCVay2804y~HrTsYOjk2sJFP3igA-NzDnCPoikrAFLrOiiwLYg5aPY1POli~nnL3EYYBI~JnatdlkcyZpt3v7~WWnntJZeoiGF8hpiSZcICgH0W3ySyxfIpr6VJ14mMUknjZD0V79WvhqjxiF0oZ1uZflqHqo4J8i0lDJMyghsozV84GMsQoc2uj0kMFd1YsrPAM2AWh6hkS0a0-Evl1aHtmjd3EWFgUr1IRC5L~AydEPwJ2X9vsp7oJ~sma5nLfpyQlLjqf7BGKM1MsoQiapB7m949If507PucZBj5C7IqlX8FnP4SBQqGJd9ogBkmAEbPJMZrST1CAA3Opwa5uw__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="GLH 2 Syn: Global–Local Dual-View
-Heterogeneous Hypergraph Learning for Drug Synergy Prediction" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Drug
-combination therapy has emerged as a promising strategy for
-improving therapeutic efficacy. While hypergraphs have demonstrated
-substantial potential for high-order drug synergy modeling, existing
-approaches still suffer from two critical limitations: (1) reliance
-on locally determined aggregation limits the utilization of multihop
-topological context and broader structural information across the
-hypergraph; (2) homogeneous message passing overlooks the structural
-heterogeneity of drugs and cell lines within hyperedges. To address
-these issues, we propose GLH&lt;sup&gt;2&lt;/sup&gt;Syn, a global–local
-dual-view heterogeneous hypergraph learning framework for drug synergy
-prediction. Specifically, GLH&lt;sup&gt;2&lt;/sup&gt;Syn operates on a heterogeneous
-hypergraph in which each drug–drug–cell line triplet
-forms a hyperedge, incorporating two complementary views: a global
-diffusion view and a local topology view. The global diffusion view
-performs diffusion over the node–hyperedge topology to derive
-globally informed incidence weights, thereby incorporating structural
-context into local aggregation. The local topology view captures fine-grained
-structural heterogeneity within hyperedges through structure-aware
-node-hyperedge propagation, distinguishing the heterogeneous roles
-of drugs and cell lines in high-order interactions. Furthermore, we
-design a joint optimization objective integrating drug synergy prediction
-with similarity reconstruction to preserve both predictive accuracy
-and biological consistency. Extensive experiments on two public data
-sets demonstrate that GLH&lt;sup&gt;2&lt;/sup&gt;Syn consistently outperforms
-11 competitive baselines on both classification and regression tasks
-across three test scenarios. Case studies further validate its potential
-in discovering novel synergistic drug combinations.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Reducing Data Requirements
-for Sequence–Property
-Prediction in Copolymer Compatibilizers via Deep Neural Network Tuning</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c00178/5454023/Reducing-Data-Requirements-for-Sequence-Property</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c00178</guid>
-<pubDate>Tue, 20 Oct 2026 00:00:33 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c00178/1/m_ci6c00178_0010.png?Expires=2147483647&amp;amp;Signature=Sfy5eqjZGfZc50fJhbaIjvwbK7juvp1rGz7cpUZw5PjzXufa6-1Fc~FKORerlkW5aXg0PkL2QpNUQIXoR~UxJbGpawDWE~3vTzgHPaxEHGeJGWUrofBH0Zvzw0ct6IDlZjmHhBg1X4G0nCNDDD30XPW7h5YAdi0KxStAmrXMv7vH8nU-OYFMjWUKNOm3qL5Wo6zog6UvgGYRvvfFtoquOWK2sZXmb2h6jnOUa05ZFEcoPGM3o6s-dtk9Ob8MXkX5KmSNuGrcL7bvd~pZKrDVkVshygNSyIkgQmtw0sz4upfBpER0~p3fg66uk~v5jwfeLgsbDMUJLwzbL7fI6XZGmQ__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Reducing Data Requirements
-for Sequence–Property
-Prediction in Copolymer Compatibilizers via Deep Neural Network Tuning" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Synthetic sequence-controlled polymers promise to transform
-polymer
-science by combining the chemical versatility of synthetic polymers
-with the precise sequence-mediated functionality of biological proteins.
-However, design of these materials has proven extraordinarily challenging,
-because they lack the massive data sets of closely related evolved
-molecules that accelerate design of proteins. Here, we report on an
-Artificial Intelligence strategy to reduce the amount of data necessary
-to accelerate the design of these materials. We focus on data connecting
-the repeat-unit-sequence of a model compatibilizer molecule to its
-ability to reduce the interfacial tension between distinct polymer
-domains. The optimal sequence of these molecules, which are essential
-for applications such as mixed-waste polymer recycling, depends strongly
-on variables such as concentration and chemical details of the polymer.
-We show that a deep neural network trained on low-fidelity data for
-sequence/interfacial tension relations at one set of conditions can
-be rapidly tuned to make higher-fidelity predictions at a distinct
-set of conditions, requiring far less data than would ordinarily be
-needed within the data sets we have tested. This priming using a pretrained
-model and then tuning it on unseen data from a different data set
-approach could allow a single low-fidelity parent data set to accelerate
-prediction and design in a larger set of related systems.&lt;/span&gt;</description>
-</item>
-<item>
-<title>A Multimodal Geometric
-Learning Framework for Interpretable
-Peptide Toxicity Prediction</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02423/5453814/A-Multimodal-Geometric-Learning-Framework-for</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c02423</guid>
-<pubDate>Mon, 19 Oct 2026 15:00:35 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02423/1/m_ci6c02423_0012.png?Expires=2147483647&amp;amp;Signature=4JhQ5JSaIhDQob9GqIiQ13VRoITzilKguXYvMcOJoydFQ8Xk2cY5a3BzDlO39RJFBaK7ti8YAKZ4344h84BgQbwby0jrlqJZezqVM9iLX7gpjuncENxuuh4JXN8fPKUpS7kGNHAvnAY51oFyHN1dhe9a6BwxCCvMeDO8zOMWdfoHcKCoz732R2DY2FgOZHTjv8lx9-PE1oIkxDKpv-dKGShxAtr~vIN9pU-27RLZODsikqG6lExkEH8gMibAo1GbyGB9DMQXraOcccmnMwTHC9N9UTjExjPPkmW9AVzzn85pD-J5S~Be-wI9m4QR9n3JmZ9p5DsEnOJZRC4BTI3NhA__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="A Multimodal Geometric
-Learning Framework for Interpretable
-Peptide Toxicity Prediction" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Peptide therapeutics are promising drug candidates because
-of their
-high activity and specificity. However, their potential toxicity poses
-a major hurdle, making accurate computational toxicity predictions
-urgently necessary for early safety screening. Existing methods largely
-rely on sequence data or simple graph representations, thereby limiting
-their ability to capture higher-order physicochemical interactions.
-To address this, we propose MBFGNK, an interpretable multimodal geometric
-learning framework, for peptide toxicity prediction. It integrates
-sequence representations from pretrained protein language models,
-3D structural features via an equivariant graph neural network (EGNN),
-and physicochemical hypergraph representations capturing global, local,
-and biologically synergistic residue interactions. A modality attention
-gate adaptively fuses these heterogeneous data types, while a Chebyshev
-polynomial-based Kolmogorov–Arnold network (ChebyKAN) models
-complex nonlinear toxicity patterns. We evaluated MBFGNK using 5-fold
-cross-validation and an independent test set. The experimental results
-show that the ensemble achieved an AUC of 0.9687, an MCC of 0.8449,
-an Acc of 0.9221, and an F1 of 0.9205 on the independent test set,
-suggesting improved performance relative to previously reported baseline
-results on the same benchmark. Integrated gradients and modality-level
-analyses further identified prediction-informative motifs, residues,
-and spatial regions, providing interpretable evidence consistent with
-known characteristics of toxic peptides. These results suggest that
-MBFGNK is an effective and interpretable framework for peptide toxicity
-prediction and may assist in downstream safety-oriented peptide screening.&lt;/span&gt;</description>
 </item>
 </channel>
 </rss>

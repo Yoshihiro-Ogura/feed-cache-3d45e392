@@ -5,6 +5,71 @@
 <link>https://pubs.acs.org/rss/acscii/asap.xml</link>
 <description>ACS Central Science (mirrored feed)</description>
 <item>
+<title>Click Chemistry
+in Plain Sight: Solvent-Dependent
+CuAAC Acceleration at an Air–Solution Interface</title>
+<link>https://pubs.acs.org/acscii/article/doi/10.1021/acscentsci.6c01531/5484682/Click-Chemistry-in-Plain-Sight-Solvent-Dependent</link>
+<guid>http://dx.doi.org/10.1021/acscentsci.6c01531</guid>
+<pubDate>Wed, 09 Dec 2026 18:00:39 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/acscii/pap/10.1021_acscentsci.6c01531/1/m_oc6c01531_0005.png?Expires=2147483647&amp;amp;Signature=bqvBmRLzEHLCcN0Tqw9NAplDwFjk1GSZQdG331XBdtAeP1s4xeG6c6GnsVW3Wpi3nOoe5D610WErfr87Lu2OhSU0cwtuUyzhSo0rfBwaFbOas03FgB3NBqnJjg0NN4iicfkmDOxSbIwnmoXhVD2jOI~0m51VGJaT6qMWYne~11g-zBhGv7l-5s0VW0yLoHy30HToC4xmOi01bKWVyrZdc3HLx8fIu6JqQP6UHpR9b~Ajwdbdt4JCd~KkEqFc7U26KwNyyGykx8CdIQaypLTaD3mNPFSCoVRvez285qqJi6emugeOg-7i9pxkzrkP0~XIN~NtgQcD5VXLTfokj0v4Yw__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Click Chemistry
+in Plain Sight: Solvent-Dependent
+CuAAC Acceleration at an Air–Solution Interface" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Chemical reactions in confined environments often differ
+from their
+bulk counterparts, but interface-specific kinetic measurements on
+the time scales of common organic reactions remain scarce. Here, we
+directly measured interfacial kinetics of the copper-catalyzed azide–alkyne
+cycloaddition (CuAAC) using infrared reflection–absorption
+spectroscopy with surface-tethered azide and solution-phase alkyne
+(2-methyl-3-butyn-2-ol), copper sulfate, and sodium ascorbate in ethylene
+glycol (EG)/water mixtures. Under selected solvent compositions, the
+initial fractional rate of azide consumption at the interface was
+10–30-fold higher than for a soluble azide analogue in bulk,
+even though the solution-phase copper and alkyne concentrations were
+lower in the interfacial experiments. The interfacial rate showed
+a pronounced, nonmonotonic dependence on solvent composition, with
+a maximum near 60–65% v/v EG, whereas the bulk rate varied
+little over the same range. These findings establish an experimental
+benchmark for solvent-dependent interfacial CuAAC kinetics, motivating
+further investigation of solvent-dependent activation barriers, interfacial
+partitioning, and copper speciation as potential contributors to the
+observed kinetics.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Learning from
+Heterogeneous Literature for Transferable
+Chiral Separation Prediction</title>
+<link>https://pubs.acs.org/acscii/article/doi/10.1021/acscentsci.6c01600/5483831/Learning-from-Heterogeneous-Literature-for</link>
+<guid>http://dx.doi.org/10.1021/acscentsci.6c01600</guid>
+<pubDate>Wed, 09 Dec 2026 09:00:44 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/acscii/pap/10.1021_acscentsci.6c01600/1/m_oc6c01600_0007.png?Expires=2147483647&amp;amp;Signature=m8VTqWcaqPbJ5rNruVKE8fGVH5FPO-5rAbikJ98MtfNtl7baGgBEeSg8sSVShK0tJb2s-ZNEyi4EHzE5tE3vqSxQtdYYMz1FNNc-Qn~EG50ftd4HUwhmPrHCnOYS5Yr4yW4jV-h9EDGWEmNPDJMf5wx9HYoMbHtubQpO5Y8Hz2ZH4rwGxD1fGmtLhEj1XJQoedDDvZdFdRHZncCOOiOwe91rn2oppW718Rw4HuOyMKwihnhpp4UPJvxb0iVuAaEB7d7ENdrRGqLPCLk0XPZiVDSAo1MZ0vOKRgMxTitRof~3ohZeRwCBKJHGo-uiLJ2Hb2uYhqkPvpvM4HQ2~DVrMg__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Learning from
+Heterogeneous Literature for Transferable
+Chiral Separation Prediction" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Developing chiral separation methods remains a labor-intensive
+process that relies heavily on the empirical screening of chromatographic
+conditions. Existing computational approaches address the forward
+problem of estimating retention behavior under predefined conditions,
+but they cannot recommend a separation protocol from the molecular
+structure alone. Here, we present NovaChrom, an artificial intelligence
+framework for the inverse design of chiral chromatographic separations.
+NovaChrom is built upon ChirSepDB, an open-source database of more
+than 100 000 chiral separation records automatically extracted from
+the literature using a large-language-model-assisted curation pipeline
+followed by automated filtering and manual verification. Given only
+a SMILES string, NovaChrom combines retrieval-based reasoning with
+molecular representation learning to recommend complete, ranked separation
+protocols (chiral stationary phase, mobile-phase composition, and
+operating conditions) together with the expected retention behavior.
+On a multicondition benchmark, NovaChrom achieves 74.9% Top-1 and
+90.0% Top-2 accuracy for chiral stationary phase recommendation and
+recovers multiple experimentally validated separation strategies for
+individual compounds. Most importantly, in blind prospective validations
+performed across independent laboratories, four of the five highest
+ranked recommendations successfully resolved previously unreported
+compounds. By transforming heterogeneous literature knowledge into
+an experimentally actionable resource, NovaChrom provides a practical
+route toward data-driven and transferable chiral separation method
+development.&lt;/span&gt;</description>
+</item>
+<item>
 <title>Rewriting Melanin
 Polymer Backbone by Nitrogen-to-Selenium
 Substitution for Enhanced Biological Radiation Protection</title>
@@ -2624,20 +2689,6 @@ friendly small agents.&lt;/span&gt;</description>
 <guid>http://dx.doi.org/10.1021/acscentsci.6c00694</guid>
 <pubDate>Fri, 19 Jun 2026 05:25:34 PDT</pubDate>
 <description>&lt;p&gt;&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/acscii/12/8/10.1021_acscentsci.6c00694/1/m_oc6c00694_0007.png" alt="TOC Graphic" /&gt;&lt;/p&gt;&lt;div&gt;&lt;cite&gt;ACS Central Science&lt;/cite&gt;&lt;/div&gt;&lt;div&gt;DOI: 10.1021/acscentsci.6c00694&lt;/div&gt;</description>
-</item>
-<item>
-<title>[ASAP] Polymer-Coated Nanoarchitectonics of Titanium Dioxide Nanoparticles with Enhanced Antimicrobial Activity: Mechanistic Insights into Localized Particle–Membrane Interactions</title>
-<link>http://dx.doi.org/10.1021/acscentsci.6c00511</link>
-<guid>http://dx.doi.org/10.1021/acscentsci.6c00511</guid>
-<pubDate>Thu, 18 Jun 2026 06:15:25 PDT</pubDate>
-<description>&lt;p&gt;&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/acscii/12/7/10.1021_acscentsci.6c00511/1/m_oc6c00511_0009.png" alt="TOC Graphic" /&gt;&lt;/p&gt;&lt;div&gt;&lt;cite&gt;ACS Central Science&lt;/cite&gt;&lt;/div&gt;&lt;div&gt;DOI: 10.1021/acscentsci.6c00511&lt;/div&gt;</description>
-</item>
-<item>
-<title>[ASAP] Modulating Viscoelasticity and Live Cell Response with Fibrillar Peptide Polymers</title>
-<link>http://dx.doi.org/10.1021/acscentsci.6c00960</link>
-<guid>http://dx.doi.org/10.1021/acscentsci.6c00960</guid>
-<pubDate>Wed, 17 Jun 2026 07:05:11 PDT</pubDate>
-<description>&lt;p&gt;&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/acscii/12/7/10.1021_acscentsci.6c00960/1/m_oc6c00960_0002.png" alt="TOC Graphic" /&gt;&lt;/p&gt;&lt;div&gt;&lt;cite&gt;ACS Central Science&lt;/cite&gt;&lt;/div&gt;&lt;div&gt;DOI: 10.1021/acscentsci.6c00960&lt;/div&gt;</description>
 </item>
 </channel>
 </rss>
