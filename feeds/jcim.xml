@@ -5,6 +5,236 @@
 <link>https://pubs.acs.org/rss/jcisd8/asap.xml</link>
 <description>J.Chem.Inf.Model. (mirrored feed)</description>
 <item>
+<title>Q-SFD: Joint
+QUBO Optimization for Reconstruction-Aware
+Fragment Pose Selection</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c04161/5492200/Q-SFD-Joint-QUBO-Optimization-for-Reconstruction</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c04161</guid>
+<pubDate>Thu, 10 Dec 2026 22:00:59 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c04161/1/m_ci6c04161_0007.png?Expires=2147483647&amp;amp;Signature=YGHgLaGpzE2TSUSQAdjOZQRRRVwTMmFG~VC2G4W98kS-AP1ZiyBRZFMqonTKjekkv0IFs60CqG7tjoimdaV0gCEwUOHT7MtcUdKvJSLGoLUvvMX-YvYR4vziAJeoc3kZdMTxc9yZpw0j-mnyeUlfZ-swczF4Giq~eG8zcBHRXRxfNc~5Ic3NT7ihapCYx1u4INd0DLiNswrL2dtQrNIBKc1QuefeHG-Hm-3HTH5aSThj0Mc3O1hgFGZwhrMmydtz9kmY4B~7XgM8aNhQnoT4Q2OnkId4pPKA3SIuu90JCYdXWrM22UcOAQzvdrav8fjzR8plmX1f7rBP21MuUx7tUw__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Q-SFD: Joint
+QUBO Optimization for Reconstruction-Aware
+Fragment Pose Selection" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;In structure-based computational drug discovery, molecular
+flexibility
+makes ligand pose generation increasingly difficult. Fragment-based
+strategies reduce this complexity by treating ligands as smaller rigid
+components, but favorable poses of individual fragments do not necessarily
+form geometrically compatible combinations for reconstruction. We
+therefore developed QUBO-based Simultaneous Fragment Docking (Q-SFD),
+which selects fragment poses jointly so that fragment–protein
+interactions and intra- and interfragment geometry influence the ranking
+together. In a matched retrospective benchmark of 773 two-fragment
+reassembly cases, Full Q-SFD achieved reconstruction-feasible recovery
+of 90.6% at Top-5 and 98.1% at Top-10. The corresponding values for
+the no-distance formulation were 67.4% and 80.3%. A restricted enumeration
+reference that applied the same attachment-distance criterion as a
+hard filter reached 61.4% and 72.7% recovery at Top-5 and Top-10,
+respectively. Thus, hard filtering followed by interaction-based ranking
+did not reproduce the same prioritization. The recovery advantage
+remained when reconstruction feasibility was combined with RMSD-based
+pose-preservation criteria. Together, these results demonstrate that
+Q-SFD can prioritize fragment arrangements through a reconstruction-aware
+objective in which local fragment–protein interactions and
+interfragment geometry are considered jointly.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Collective Response Variables for Experimentally Constrained
+Force-Field Refinement</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02290/5492147/Collective-Response-Variables-for-Experimentally</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c02290</guid>
+<pubDate>Thu, 10 Dec 2026 19:00:52 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02290/1/m_ci6c02290_0007.svg?Expires=2147483647&amp;amp;Signature=PEDKlCdJgfe30jmD0O0Rzy~dBKaRvr90YwreAZC~p8mrurDUntXXvMwOiMmRU17rsqAoOHeHL-mx~1xK3O4VaazZRKqCNTacNAtnVQk9HW-XrHs49LR8khou5bfjyer5LlY-55UHp2FhKA8EdDcH8lvlS4lZiEIVpqDXojNqI238qkzic6IDRXan0rAsCth8eQJg-64rKVAdzQCUGL~85yRWwi2T8eFymi9oP3dZMOysIkstLiwZE~RXI~eVWSDTMJ1ckZwaahebhmBVu0CLVXABXofzFPUzzqhb-l3T9XSCBoTL3AzXtZpknNtUx35-6sH4XiQmJGBVL8Dw9vOJ3g__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Collective Response Variables for Experimentally Constrained
+Force-Field Refinement" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Force-field refinement remains a
+central challenge in molecular
+simulation because experimental observables depend collectively on
+many interdependent parameters, obscuring parameter identifiability
+and hindering efficient optimization. Here, we show that the relationship
+between force-field parameters and experimental observables is intrinsically
+low-dimensional: although force fields contain many adjustable parameters,
+experimental data constrain only a small number of experimentally
+distinguishable combinations of parameter variations. To identify
+these combinations, we introduce collective response variables (CRVs),
+low-dimensional coordinates derived from sensitivity-informed dimensionality
+reduction that capture the experimentally resolvable structure of
+the parameter–observable mapping. Combined with ensemble reweighting,
+CRVs enable efficient force-field refinement within a compact, experimentally
+constrained parameter space. We apply this framework to the refinement
+of Lennard–Jones pairwise size parameters in the AMBER-OL3
+ribonucleic acid (RNA) force field using 1365 nuclear Overhauser effect
+(NOE) observables from nuclear magnetic resonance (NMR) experiments
+on 17 RNA systems. Analysis of the sensitivity structure reveals substantial
+parameter redundancy, with most observable variation represented within
+a small number of CRVs despite the much larger dimensionality of the
+original parameter space. Optimization in the CRV space improves agreement
+with experimental data while maintaining close proximity to the original
+parametrization, enhances stabilization of native conformations across
+diverse RNA motifs, and generalizes to systems excluded from training.
+These results demonstrate that experimentally constrained force-field
+refinement can be formulated as a low-dimensional optimization problem.
+More broadly, the CRV framework provides a general strategy for identifying
+experimentally resolvable directions of force-field variation, assessing
+parameter identifiability and redundancy, and refining molecular force
+fields within experimentally constrained subspaces. By explicitly
+separating identifiable and poorly constrained parameter variations,
+the framework offers a principled route toward more robust and transferable
+molecular models.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Breaking Equivariance
+in Autoregressive 3D Molecule
+Generation</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02369/5491963/Breaking-Equivariance-in-Autoregressive-3D</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c02369</guid>
+<pubDate>Thu, 10 Dec 2026 16:00:55 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02369/1/m_ci6c02369_0007.png?Expires=2147483647&amp;amp;Signature=D4aVqf2McHKoeYgaDBdV8QMrfkiJGyGrRrZ-rACoLdWDnpgT-plo1jOgm23kGMMWMHaH~xOoklx4~YB6yExHelkJ1L~5dS8F0fNAfp06aTh2AiUuUa~98K9MImNq7zq1fAik2JC7-bFMxbYTMQG90ygS1Igcqh1OPXatUTVM8tVBKksg2SabwfSivweULf~ruNBDyT2xPMVTGUmfv4cAgPZwoOJr59AWwsE3yHCSD0B-qVI5XdHMyQtnUNC2cTWgQDDblOT0ZmMac9g1lfw8vhIGiyXYCHGDEYjpHrFDiWogb4HfvqtXqxcnazMyRnL0jKyl0nnn-eXC-zOnrOg2tQ__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Breaking Equivariance
+in Autoregressive 3D Molecule
+Generation" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Equivariant neural networks are commonly embedded in
+current molecule
+generators, incorporating inductive biases by design. We found that
+the utility of these networks depends on the architecture employed,
+with unconditioned autoregressive models suffering from a collapse
+to lower dimensional spaces dependent upon the rank of input vectors
+used, as described by the Fundamental Theorem of Invariant Theory.
+We show this through practical examples by sampling the models Pocket2Mol,
+PocketFlow, and Tensor Field Networks. These findings impact the types
+of molecule generators used in early stage drug discovery and highlight
+the importance of training schemes employed. We recommend practitioners
+take into consideration the effects of using equivariant architectures
+for the 3D generation of molecules and to explore different representations
+or architectures that ensure equivariance by design, or to break symmetry
+through the addition of noise.&lt;/span&gt;</description>
+</item>
+<item>
+<title>ASTER: Association
+Structure-Guided Selective State-Space
+Modeling for miRNA-Disease Association Prediction</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03483/5488205/ASTER-Association-Structure-Guided-Selective-State</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c03483</guid>
+<pubDate>Thu, 10 Dec 2026 12:01:02 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c03483/1/m_ci6c03483_0004.svg?Expires=2147483647&amp;amp;Signature=vF54HXZQFbISF91mMNoBGicNvTQgoK47IklvrCvgMM5R2KsxdKn~098Feq3rCKwtSf1fJpnlfgJhXyMuf8OKkLjynD3fLbQoL~~Xw~Z4gtl~EL06P-tj9dnvtmU484bZYVfjgrapaSmvXIowPbdsxqZJr1NVxnBGavJSXODTZJSaudsdBkhf4CShl97dSukRJTp91XRO77nOr-Z47328GjByh4CGrNSl2W3ZvQaYFLjTXJcLEZS39fEW5~Zlaj5vtVeH~mIy7kFdQ4tvR5TdnGeKJXKLWUbmZntC2f6Ozob6MJDNnL9KWFVL9rsQHouYp2zMx7u0cHlShByqU~NaWQ__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="ASTER: Association
+Structure-Guided Selective State-Space
+Modeling for miRNA-Disease Association Prediction" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Accurate prediction of miRNA-disease associations (MDAs)
+can facilitate
+the discovery of disease-related regulatory mechanisms and candidate
+biomarkers. However, conventional graph-based methods often rely on
+permutation-invariant neighborhood aggregation, which may overlook
+heterogeneous neighbor contributions and contextual dependencies.
+We propose ASTER, an association structure-guided selective state-space
+modeling framework for MDA prediction. ASTER represents miRNAs using
+pretrained RNAErnie embeddings and diseases using Gaussian interaction
+profile features derived from the training associations. For each
+node, an attention mechanism evaluates one-hop neighbors and constructs
+a structure-informed neighborhood sequence, which is subsequently
+encoded by a selective state-space model. The resulting miRNA and
+disease representations were combined for association prediction.
+ASTER achieved AUC values of 0.9484 and 0.9541 and AUPR values of
+0.9548 and 0.9567 on HMDD v3.2 and HMDD v4.0, respectively, under
+5-fold cross-validation. ASTER outperformed representative baseline
+methods, while ablation experiments supported the contributions of
+its main components. Case studies of osteosarcoma and osteoarthritis
+further supported its ability to prioritize biologically relevant
+candidate miRNAs. Overall, ASTER provides a promising computational
+tool for MDA prediction and disease-related miRNA discovery.&lt;/span&gt;</description>
+</item>
+<item>
+<title>FragFlow: Depth-Resolved
+Cosolvent Mapping of Cryptic
+and Allosteric Sites Inside Lipid Bilayers</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c04065/5487996/FragFlow-Depth-Resolved-Cosolvent-Mapping-of</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c04065</guid>
+<pubDate>Thu, 10 Dec 2026 05:01:14 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c04065/1/m_ci6c04065_0013.png?Expires=2147483647&amp;amp;Signature=fQaDLPjRE7kq~fxyY7wXUxXlNgvz3v3tlkbLAl8oyxr86EqdrRVncYYmXIbdym3ySVTn2EP1gBcOPqzGTAzPNH1i1U-5avgbKSY-rhkc-XDIPNJQTkggOtzPo2OGFOlcZXqXBQKNbrQ2JAXRzwSL3ja8byVKafh~dpABBkzeRmd2F2z-UNxkGm-HQbtYiD4DwYeZvvBGNLdtSDPnDIg4FHuLt6zW3Sa7A4iUE7Q2Ce~-8ZbA5cGUaGGjNXXmhJMjxc7rbZANff4H8ziPbbTT0Csa2RVbmSXsqitrjxzeThWl7Jj2lSYBlmWPX~uzuSalcim6x9APSidBcJZcHq6wfg__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="FragFlow: Depth-Resolved
+Cosolvent Mapping of Cryptic
+and Allosteric Sites Inside Lipid Bilayers" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Cosolvent molecular dynamics maps druggable hotspots
+by converting
+probe density to free energy against a single scalar bulk-water reference,
+an assumption that fails inside a membrane. A hydrophobic probe partitions
+into the acyl core: benzene’s transfer free energy into a protein-free
+POPC core is −3.34 kcal mol&lt;sup&gt;–1&lt;/sup&gt;, so referenced
+to water the bilayer itself scores as a hotspot. We replace the scalar
+reference with a depth-resolved one: every voxel is scored against
+the far-field probe density at its own reduced membrane depth, measured
+in the same simulation box. On identical voxels, with only the reference
+term exchanged, the depth-resolved reference suppresses the bilayer
+background at the detection threshold fixed before scoring. The suppression
+ratio, the number of operational background voxels that fire under
+the scalar reference divided by the number that fire under the depth-resolved
+one, is 312.8 [199.3, 490.8] (geometric mean over &lt;span style="font-style:italic;"&gt;n&lt;/span&gt; = 7 replicates) on the mitochondrial ADP/ATP carrier (AAC) and 73.6
+[13.3, 408.2] (&lt;span style="font-style:italic;"&gt;n&lt;/span&gt; = 2) on the human complement C5a
+receptor 1 (C5aR1), where the scalar reference is undefined in 6 of
+8 replicates. At matched sensitivity, depth normalization reduced
+the background on AAC (scalar over depth-resolved, 3.77 [1.30, 10.92], &lt;span style="font-style:italic;"&gt;n&lt;/span&gt; = 8) and increased it on C5aR1 (0.644 [0.500, 0.831], &lt;span style="font-style:italic;"&gt;n&lt;/span&gt; = 8), so its effect on ranking is system-dependent. Brackets
+give replicate-level intervals. On the two-pore-domain potassium channel
+TREK-1, the scalar reference is undefined in all four replicates,
+so no suppression ratio is formed there. The benzene protocol does
+not recover the known ML335 activator site: the depth-resolved score
+ranks the ML335 voxels below the operational background, with an AUC
+of 0.283 [0.233, 0.339] against 0.948 [0.944, 0.951] for a geometry-only
+burial score (&lt;span style="font-style:italic;"&gt;n&lt;/span&gt; = 4). The cavity scan localizes the
+C5aR1 antagonist site without being given its position (98.3% of the
+detected region lies within 5 Å of the cocrystallized ligand),
+but in the reported analysis geometry alone identifies it; the descriptor
+readouts and probe occupancy characterize the site and do not select
+it. On AAC, the candidate cavity was nominated from four of the eight
+replicates that also enter its assessment, and a prospective selection
+rule registered before scoring was not formed at this sampling, so
+no result here uses it. In replicate simulations of TREK-1, the between-replicate
+reproducibility of the reference shape is 0.039 kcal mol&lt;sup&gt;–1&lt;/sup&gt;, while the reference level scatters by 0.420 kcal mol&lt;sup&gt;–1&lt;/sup&gt;; the level is one constant per simulation box and cancels in any
+comparison within that box.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Benchmarking a99SB-Disp
+and CHARMM36m for Molecular
+Dynamics Simulations of Intrinsically Disordered Proteins from AlphaFold2-Derived
+Structures</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02842/5487994/Benchmarking-a99SB-Disp-and-CHARMM36m-for</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c02842</guid>
+<pubDate>Thu, 10 Dec 2026 04:00:57 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02842/1/m_ci6c02842_0016.png?Expires=2147483647&amp;amp;Signature=lHfuCulFi60jfru2W12SkKGRSsYeGgboGqVRg5q5cKKS-HmSM9rWet5WeWsqMUH1TVqdajYwsqoCi5ku7qjhFYCV11cxsGtgMjxciSX-KTflbblfTd2bd4ru3ZF8cfZVwwcb3~JECM08KoHUf-86m5XtbScG8la1XpFEuYp9QHB~pwokwXpxHGTcUeK4tTY3QNJHF9vpwCre6aTE00q1vcK6hYwhS8neV6Vag55ZVAGaAE7lbwcpJnRbpTccyAx8i6~2X6lnQGga578rq850gT1zpXVRkWrIVkw5wc4VIuMAZFBxW6gnOM8WNpzrwSYLFv4jQmPf0w1x~GaHeR74pA__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Benchmarking a99SB-Disp
+and CHARMM36m for Molecular
+Dynamics Simulations of Intrinsically Disordered Proteins from AlphaFold2-Derived
+Structures" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Intrinsically disordered proteins (IDPs) are essential
+for diverse
+cellular functions and are implicated in numerous diseases, yet their
+inherent flexibility complicates experimental characterization and
+computational modeling. All-atom molecular dynamics (MD) simulations
+provide valuable information on IDP conformational ensembles, but
+simulation outcomes are heavily dependent on the chosen force field,
+initial coordinates, and sampling duration. To evaluate these dependencies,
+this study utilized a multiconformational workflow applied to conventional
+MD simulations of four well-characterized IDPs: histatin 5, α-synuclein,
+prothymosin α, and the N-terminal domain of p53 (p53-NTD; 1–93).
+For each studied IDP, independent 3–5 μs continuous trajectories
+were initiated from three dissimilar AlphaFold2-predicted structural
+extremes and were evaluated under two force fields, a99SB-disp and
+CHARMM36m. This multiconformational seeding strategy was explicitly
+employed to detect kinetically trapped replicas and ensure that the
+sampled ensembles were decorrelated from their initial structural
+biases. The accuracy of ensembles generated under a99SB-disp and CHARMM36m
+force fields was assessed against experimental data, which included
+the radius of gyration, small-angle X-ray scattering curves, nuclear
+magnetic resonance (NMR) chemical shifts, spin relaxation rates, and
+secondary structure content. Comparative analyses revealed force field
+performance was shaped by the interplay between intrinsic force field
+biases and sequence-specific properties; for histatin 5 and the highly
+charged prothymosin α, both force fields attained excellent
+agreement with experimental data. However, CHARMM36m induced excessive
+compaction of α-synuclein and p53-NTD, while yielding numerically
+accurate NMR spin relaxation rates. Conversely, a99SB-disp recovered
+the more expanded global dimensions of these IDPs but exhibited inaccuracies
+in capturing slower relaxation dynamics. Ultimately, for the extensively
+studied histatin 5 and α-synuclein, the adopted multiconformational
+approach yielded results comparable to prior computational studies
+employing enhanced sampling techniques or substantially longer trajectories.
+By demonstrating that inter-replica consistency can validate the loss
+of initial bias, this study describes an accessible framework for
+mapping IDP ensembles. This is particularly useful for IDPs lacking
+experimentally resolved structures, where initial protein coordinates
+must be generated computationally─whether through deep-learning
+models like AlphaFold2 or statistical random-coil generators such
+as flexible-meccano─to ensure the sampled conformational landscape
+remains largely independent of its initialization method.&lt;/span&gt;</description>
+</item>
+<item>
 <title>Computational Prediction
 of Aptamer–Protein
 Interactions by Integrated K-Mer and Physicochemical Descriptors
@@ -4889,214 +5119,6 @@ large, diverse database of ABC transporter inhibitors and present
 an applicable alternative protocol that incorporates model predictions
 to evaluate transporter-mediated DDIs for new drug candidates to prevent
 potentially harmful clinical outcomes.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Small-Molecule  1 H and  13 C NMR:
-From Chemical-Shift Prediction to Automated Structure Elucidation</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02915/5458533/Small-Molecule-1H-and-13C-NMR-From-Chemical-Shift</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c02915</guid>
-<pubDate>Mon, 26 Oct 2026 19:00:56 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02915/1/m_ci6c02915_0006.png?Expires=2147483647&amp;amp;Signature=xIjxRkjKa0dYvJ3gm3RmV9tyHxVMWhdQraGRg2R4qWkGjXkfgsRapo7Cas6CFGR8-ol9aYB5ktzmQ44V03j3CvZcxMoybz5r8nPyyF2N11PKyDRzlJLeD1uVNxZN0OuBJiWGSfXvcdTxrLyIs-RBGmZ~rDohow1~dOtaZX7GPZjm~jau74pjRJEUJ8bAjf3ffT~3-VXr1f085s4pjyAUijMs3S7qKHMa2qGK7nadjqnCzBW9eo9SqZUlseeFsVMwDHdLiXa9vUg2q5hWNWDDRoaOVvY6HqDN9wNTq5QUaaS1PFlxd3hqx3XOMtXFBnhT47ZKEc2OHNbW9zo0bjBydw__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Small-Molecule  1 H and  13 C NMR:
-From Chemical-Shift Prediction to Automated Structure Elucidation" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;&lt;sup&gt;1&lt;/sup&gt;H and &lt;sup&gt;13&lt;/sup&gt;C NMR chemical-shift prediction
-has progressed from empirical rules and experimental databases to
-graph neural networks, three-dimensional molecular representations,
-and approaches that integrate quantum chemistry with machine learning;
-its applications have likewise expanded from chemical-shift calculation
-for known structures to experimental spectral assignment, candidate-structure
-discrimination, and automated structure elucidation. Forward structure-to-NMR
-prediction can generate predicted spectral-library data for candidate
-molecules and support structure retrieval and candidate screening
-by matching predicted and experimental chemical shifts; inverse NMR-to-structure
-analysis progressively constrains the candidate space using structural
-constraints encoded in experimental spectra. This Review systematically
-surveys the development and growing integration of these two directions,
-focusing on how chemical-shift prediction contributes to peak-to-atom
-assignment, candidate-structure comparison, and automated structure
-elucidation, and examining how prediction error, candidate coverage,
-and experimental data quality affect final structural decisions. More
-recently, agentic approaches have begun to organize existing NMR prediction
-and structure-elucidation tools into iterative analytical systems
-that continuously update candidate structures from current spectroscopic
-evidence and select subsequent computational or experimental operations;
-further progress in automated structure elucidation depends on reliable
-predicted spectral libraries, clearly defined model applicability
-domains, and structural conclusions that can be tested against experimental
-spectroscopic evidence.&lt;/span&gt;</description>
-</item>
-<item>
-<title>DockBind: A Quality-Controlled
-Data Set of Modeled
-Protein–Ligand Complexes Associated with Affinity Data</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02093/5458481/DockBind-A-Quality-Controlled-Data-Set-of-Modeled</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c02093</guid>
-<pubDate>Mon, 26 Oct 2026 16:00:58 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02093/1/m_ci6c02093_0008.png?Expires=2147483647&amp;amp;Signature=bcTw5YR88880hNcu5MTyx0NSjn-MhbiSsvQ8QCAhFtjC44uA17JaVJvu81X7CVXKNVdnyDZt97hnJlsQlq3C7xdtmOif6h3SJKh6H0xw2ednyJmAlEeX6CVVxfF2CmSDW9IpC~eDtTCvJsmPMrp8bNjY-Lv5YncGGK-kcFJdj7CfTf9GzbtbI~K63gG8Gz8NFWWPAZin48JoHe3F3728lgfXHCFA2IpPBC6xYDhMPQQoGw9sLlwVjSSDbwIsB9aKVKqRKzKFz1Y~Y1zswAxrXXNV8y~7VLMwi8JtS0XUrGHjUU8rE4lGHjQDRlJAFTkMFpJVchqhV0zA6V1hVeNFXQ__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="DockBind: A Quality-Controlled
-Data Set of Modeled
-Protein–Ligand Complexes Associated with Affinity Data" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Ligand–protein interaction prediction is essential
-for structure-based
-drug discovery, but further development of machine-learning scoring
-functions is limited by a lack of high-quality training data sets.
-Here, we present DockBind, a curated data set of modeled protein–ligand
-complexes paired with experimental binding affinity data, generated
-through a quality-controlled docking workflow. This workflow was developed
-based on an expanded docking benchmark, where we systematically evaluated
-free and template-based docking methods as well as ligand similarity
-and maximum common substructure (MCS)-based pose filtering to generate
-and identify the most realistic poses. The resulting workflow was
-then incorporated into a pipeline integrating structural and binding
-affinity data from Binding MOAD, the Protein Data Bank, ChEMBL, and
-BindingDB, which resulted in 18,332 complexes across 612 protein targets,
-with high structural reliability and chemical diversity─the
-DockBind data set─providing a valuable resource for training
-and benchmarking machine-learning scoring functions.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Insights into Composition-Induced
-Structural Shifts
-in Lipid Nanoparticles</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02185/5458053/Insights-into-Composition-Induced-Structural</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c02185</guid>
-<pubDate>Mon, 26 Oct 2026 06:01:39 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02185/1/m_ci6c02185_0012.png?Expires=2147483647&amp;amp;Signature=EU7ERay6l~WZsL4H1dmN94B4xoOcdbNlj~EJZpSzzRQKvvEnDOHsL8dqE1TZT-3rOzGneJwU-Mz7ZjsEHItOT9oY2I2qJt1v-88Hiws6TtvOH7e9klUGnLXF6AbCiy2goHRn3yqiQOfYSwAqfx-mWZaoWWC0~LFMfLXpQx8U322bg4XwPdE8zFKkuR9xJFpcSlu4US8p-fu27RptARrhIgpvbH1GlrRQ2fcLIstJtuntzME8rvwXY0-oFk6B-TL3P~QzY5wWRa7GZa13wOgTp1NwXUyTByp9-OW9GGumAtRv0EY505V1e7XWD1x8GCAshiKsPqY8~qdl~4Y3LCvNsA__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Insights into Composition-Induced
-Structural Shifts
-in Lipid Nanoparticles" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Lipid nanoparticles
-(LNPs) are a leading platform for
-nucleic acid
-delivery, yet current formulations typically suffer from rapid &lt;span style="font-style:italic;"&gt;in vivo&lt;/span&gt; clearance and limited extrahepatic delivery. Recent
-experiments demonstrate that increasing the helper lipid content (e.g.,
-to 40% 1,2-distearoyl-&lt;span style="font-style:italic;"&gt;sn&lt;/span&gt;-glycero-3-phosphocholine
-[DSPC]) can significantly improve mRNA stability, prolong circulation,
-and enhance transfection efficiency. In this study, we used coarse-grained
-molecular dynamics simulations to provide mechanistic insight into
-the structural changes driving these improvements. Our simulations
-confirm that an elevated helper lipid content fundamentally alters
-the internal morphology of the LNP. Consistent with experimental observations,
-at high DSPC levels, the core transitions from a compact, disordered,
-predominantly lipid state to an extended structure with distinct lamellar-like
-elements encompassing lipid-rich and water-rich regions. This structural
-reorganization can be used to rationalize the enhanced stability and
-delivery properties reported in the experiments. These findings provide
-a molecular-level understanding of the composition-morphology relationship
-and suggest that coarse-grained modeling can inform the design of
-novel LNP formulations.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Systematic Profiling
-of Encoder Architectures and
-Multimodal Embeddings in Protein Foundation Models Reveals Data Set-Driven
-Separability Regimes in Prediction of Allosteric and Orthosteric Binding
-Sites</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03114/5458018/Systematic-Profiling-of-Encoder-Architectures-and</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c03114</guid>
-<pubDate>Mon, 26 Oct 2026 05:01:09 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c03114/1/m_ci6c03114_0009.png?Expires=2147483647&amp;amp;Signature=uWfjOwxxexvmAMyx-ki7AJXDDzyJlQOXvK3d~5YjWtS09sjW1uAeU22bfcFFK00D~4VwAZA6YUH9Zb75QyEdReTJO~yWTLHdwFKC65JSqse3SsXIDdADVDz-VpOIesR7Wn26fAKcygVynhO1EMvJinXEhaa7k-bDDFjAbJH7LQhqETWs3Wg7JFMGRPCqR5hjoaNsTF6a97WLZAUZQAUc60V-~KvO-g1MPiB12qORh3ltLpoobKXC2h0bryY0jZ4-MMdV8K4ctklcHtv15~uPaelEPcZ4Km04bPyaIRI9cjBrAsufzbDoh-VWbLKXP5hKxPc-pixz-6Ndq0-Ko5ShDQ__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Systematic Profiling
-of Encoder Architectures and
-Multimodal Embeddings in Protein Foundation Models Reveals Data Set-Driven
-Separability Regimes in Prediction of Allosteric and Orthosteric Binding
-Sites" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Allosteric regulation represents a fundamental mechanism
-of protein
-function, yet distinguishing allosteric from orthosteric protein-binding
-sites remains a persistent computational challenge. While multimodal
-protein foundation models offer the potential to integrate complementary
-biological signals, including sequence, structure, functional annotations,
-and conformational dynamics, their performance determinants in allosteric
-binding site detection remain poorly understood. We introduce a unified
-computational framework for profiling multimodal protein foundation
-models across distinct binding site separability regimes. Rather than
-evaluating models solely by predictive accuracy, the framework combines
-systematic modality embedding ablations, encoder architecture comparisons,
-and variance decomposition to characterize how evolutionary, structural,
-functional, and dynamical information contributes to allosteric site
-discrimination. Using the OneProt multimodal model, we evaluate two
-complementary levels of multimodal integration: (a) encoder architectures
-that differ in the modalities incorporated during pretraining and
-(b) downstream combinations of pocket, sequence, and text embeddings
-used for classification. To systematically probe the determinants
-of model performance, we benchmark these configurations across four
-assembled data sets of protein complexes representing a spectrum of
-biological complexity and a range of structural, dynamic, and evolutionary
-contexts for orthosteric and allosteric binding sites. Through comprehensive
-embedding ablations, encoder architecture comparisons, and variance
-decomposition, we demonstrate that model performance is governed primarily
-by intrinsic data set properties rather than architectural complexity,
-with data set identity accounting for 63.7% of explainable variance.
-Across the data sets examined, we identify substantial differences
-not only in overall separability but also in the information accessible
-from different pretrained representations. Single-modality controls
-show that high predictive performance does not necessarily imply reliance
-on the explicitly provided pocket representation: depending on data
-set composition, substantial discrimination can already be obtained
-from sequence- or text-based multimodal representations. Within-protein
-comparisons nevertheless demonstrate that pocket-containing representations
-retain binding site-specific discriminatory information when protein
-identity and the associated sequence and text representations are
-held constant. At the encoder level, structural and molecular dynamics
-encoders provide the greatest benefit in intermediate and high separability
-settings. Example-level analysis further shows that combining data
-sets can reshape which binding sites are preferentially recognized.
-These findings establish that the success of multimodal foundation
-models depends critically on alignment between available modalities
-and the biological signatures that distinguish regulatory classes
-in each data set.&lt;/span&gt;</description>
-</item>
-<item>
-<title>From Random Splits
-to Unseen Solvents: Quantum-Chemistry-Derived
-Surface Descriptors Improve Solubility Prediction</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c01879/5457690/From-Random-Splits-to-Unseen-Solvents-Quantum</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c01879</guid>
-<pubDate>Sat, 24 Oct 2026 00:00:44 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c01879/1/m_ci6c01879_0008.svg?Expires=2147483647&amp;amp;Signature=mgSzoMM4N4ZWbVq6kAo2qYns8igQ6NQLNw0M5h8ZGJtx4lvMwvs1PBoJfIRV0e~BzCscrEzF5DXX3GzsvvWcD51GitEAcxzBfnGY5TjwgC~TDk3lrsKYfBkTGV2GBjrU4lQsbXDEJV9UHGRvqLCNni7PyiYgKki6OZWqQyxG1~Ga0wzytfdNWmPNCOG9gLFt17RW--bjTaelpdKg6SlY9IjzURAF7dZGGcrTpu4oLlIj~2mEADrfjC92pU1FFVCkGDNlOkQ-iBuQi~R-HO6Cd2C9FiNtG6~DRyhFo8RSd2uZtJjSsJPwaV~D56siMPat~2q6PYPHSTShh4k8O5nVpA__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="From Random Splits
-to Unseen Solvents: Quantum-Chemistry-Derived
-Surface Descriptors Improve Solubility Prediction" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Solvent
-screening often requires predictions for solvents
-that
-are absent from the training data. Using 103,262 aligned BigSolDB
-v2.1 records, we constructed a fixed solvent-level OOD benchmark in
-which five solvent identities were excluded from model training, validation,
-early stopping, SHAP ranking, and feature selection. A compact RDKit
-two-dimensional baseline reaches an IID &lt;span style="font-style:italic;"&gt;R&lt;/span&gt;&lt;sup&gt;2&lt;/sup&gt; = 0.954 ± 0.001 under random splitting but falls to an OOD &lt;span style="font-style:italic;"&gt;R&lt;/span&gt;&lt;sup&gt;2&lt;/sup&gt; = 0.541 ± 0.019 on the held-out solvents.
-Under the same benchmark, adding Gasteiger charge proxies and monomer-level
-GFN2-xTB/COSMO σ-moment surface descriptors raises the OOD &lt;span style="font-style:italic;"&gt;R&lt;/span&gt;&lt;sup&gt;2&lt;/sup&gt; to 0.756 ± 0.007. A validation-selected
-47-feature representation that also includes deterministic solute–solvent
-compatibility features reaches an OOD &lt;span style="font-style:italic;"&gt;R&lt;/span&gt;&lt;sup&gt;2&lt;/sup&gt; = 0.788 ± 0.008, an MAE = 0.413, and an RMSE = 0.574 log&lt;sub&gt;10&lt;/sub&gt; &lt;span style="font-style:italic;"&gt;S&lt;/span&gt; unit under the 20-seed protocol.
-The improvement depends on solvent identity: DMSO, NMP, and cyclohexane
-show the largest error reductions, ethylene glycol changes little,
-and &lt;span style="font-style:italic;"&gt;n&lt;/span&gt;-propyl acetate is slightly worse than the electrostatic
-baseline. Learner controls and pair-xTB calculations are used as supporting
-checks; optimized 1:1 dimers and small 1:2/2:1 clusters do not improve
-the fixed-OOD result. MICA v0.2 distributes the frozen 20-seed ensemble
-for prepared-descriptor inference with ensemble-disagreement summaries,
-applicability-domain flags, and solvent-ranking reports.&lt;/span&gt;</description>
-</item>
-<item>
-<title>AI-Driven Discovery
-Pipeline Identifies Carvedilol
-as a Novel Partial Agonist of THRβ</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02366/5457622/AI-Driven-Discovery-Pipeline-Identifies-Carvedilol</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c02366</guid>
-<pubDate>Fri, 23 Oct 2026 18:00:40 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02366/1/m_ci6c02366_0011.png?Expires=2147483647&amp;amp;Signature=rDRYUhSFZ~ei5C4apk3Iudyy0Pu-PzkTGxLeAoeHpzZ3lrz5A2Pyj42Jv6gCpBxcigL8jqtfyaUqlmf~Rvi8KFNnHDjuyiId6-fHSkVPXt636IGOviKqxL43A3ZWyrF5Ot~wOOEM8N7alLmS~6gfVDVEqulhlaLVJc36FPL3-nsMvkt~I0DzS9LD5yFdh3VylatIYA7rroTlQ49pMRyJ3MYRoP2cXzkCqrKlOLWNVAtMlEbMHU-IvTBDSU3J9jhkv2xu6~1ZDJXq5m74lQnstSQRVr3F06H~PoXlhahK6CEneW-Z6enYKxKhZO93UZbpiVPN3hHNxaOI0Ig9LvDjng__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="AI-Driven Discovery
-Pipeline Identifies Carvedilol
-as a Novel Partial Agonist of THRβ" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Thyroid hormone receptor beta (THRβ) is a key therapeutic
-target for metabolic dysfunction-associated steatotic liver disease
-and dyslipidemia, yet the discovery of structurally diverse agonists
-remains challenging. Here, we developed an AI-driven hierarchical
-drug discovery framework integrating graph neural network (GNN)-based
-virtual screening, structure-based modeling, and multilevel biological
-validation to accelerate THRβ agonist identification. The optimized
-GNN model outperformed conventional machine-learning approaches and
-enabled efficient prioritization of active compounds from an in-house
-library. Subsequent molecular docking and MM/GBSA rescoring identified &lt;strong&gt;Carvedilol&lt;/strong&gt; as a high-confidence candidate. TR-FRET assays
-confirmed that &lt;strong&gt;Carvedilol&lt;/strong&gt; acts as a partial THRβ
-agonist with preferential SRC2-2 coactivator recruitment, comparable
-to &lt;strong&gt;Resmetirom&lt;/strong&gt;. Cellular assays further demonstrated that &lt;strong&gt;Carvedilol&lt;/strong&gt; significantly reduced lipid accumulation and triglyceride
-levels and upregulated key metabolic regulators, including &lt;span style="font-style:italic;"&gt;DIO1&lt;/span&gt;, &lt;span style="font-style:italic;"&gt;ME1&lt;/span&gt;, and &lt;span style="font-style:italic;"&gt;LDLR&lt;/span&gt;. Molecular
-dynamics and dcTMD analyses elucidated that &lt;strong&gt;Carvedilol&lt;/strong&gt; is stabilized within the ligand-binding pocket through dominant
-hydrophobic interactions and specific hydrogen bonds with Thr273 and
-His435. Overall, this study repurposes &lt;strong&gt;Carvedilol&lt;/strong&gt; as
-a structurally distinct THRβ agonist and validates an effective
-AI-guided strategy for nuclear receptor-targeted drug discovery.&lt;/span&gt;</description>
 </item>
 </channel>
 </rss>
