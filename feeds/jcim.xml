@@ -5,6 +5,148 @@
 <link>https://pubs.acs.org/rss/jcisd8/asap.xml</link>
 <description>J.Chem.Inf.Model. (mirrored feed)</description>
 <item>
+<title>Generation-Augmented
+Self-Training Framework for Anti-TNBC
+Activity Prediction with Imbalanced Data</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03319/5492947/Generation-Augmented-Self-Training-Framework-for</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c03319</guid>
+<pubDate>Fri, 11 Dec 2026 22:00:40 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c03319/1/m_ci6c03319_0011.png?Expires=2147483647&amp;amp;Signature=kfb4fhoRSX7-dXMnAf0ttnE5sWTkGL0tCyGFphLda4kFiOYDrm1O5-nSaYtugXYe2gbR-QdZyZ64RPWqVtgJrwQ-~tJ-s7-fYWQmI9ihjo~OD8-19ttka0S4qoCMmHOODXTPvfwE9GlPeNxvOMTn6LERrTjtBmjcek-IKbjWK4q71NouUoF5VrXO6R-qwYXj7e27MRGgZlQNsRTlf4kTlUw6ZARWouTaL2L7b659se~N8k25eUaJLRWc-lRbTUtpgq8QHKrUMZNa5mCaeGdx91b59FE0XZcXEm~8Zr1cNKl7AraG1bFSNwRroZ7UCgBG~dkTPr6UV28YGyQth37AVg__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Generation-Augmented
+Self-Training Framework for Anti-TNBC
+Activity Prediction with Imbalanced Data" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Accurate quantitative prediction of growth-inhibitory
+activity
+against triple-negative breast cancer (TNBC) cells holds significant
+promise for facilitating computational candidate prioritization in
+drug discovery. However, the long-tailed distribution of activity
+values across available compounds, characterized by a pronounced scarcity
+of highly potent samples severely undermines the robustness and accuracy
+of conventional quantitative structure–activity relationship
+(QSAR) models, thereby impeding the efficient identification of promising
+candidates. To address this data-driven challenge, we developed an
+interpretable, generation-augmented self-training framework for pGI&lt;sub&gt;50&lt;/sub&gt; prediction in the MDA-MB-231 cell line. The framework integrates
+three components. (1) A REINVENT-based molecular generator is coupled
+with disagreement-filtered pseudolabel selection to iteratively enrich
+the training set in underrepresented moderate-to-high activity ranges.
+(2) A multimodal feature representation concatenates Morgan, MACCS,
+and Avalon fingerprints with physicochemical and drug-likeness descriptors
+to capture structural and property information. (3) A ridge-based
+stacking ensemble is trained on the augmented molecular data set to
+predict pGI&lt;sub&gt;50&lt;/sub&gt;. The full model achieved a mean test &lt;span style="font-style:italic;"&gt;R&lt;/span&gt;&lt;sup&gt;2&lt;/sup&gt; of 0.82 under the original random split. Internal
+ablation studies showed that the full framework outperformed random
+selection, direct inclusion of generated molecules, a real-only iterative
+control, and a label distribution smoothing baseline. On the external
+categorical activity data set, the full framework achieved an area
+under the receiver operating characteristic curve (ROC-AUC) of 0.84,
+exceeding the no-augmentation baseline. Constrained and random selection
+from the same candidate pool yielded similar ROC-AUC estimates, with
+no clear difference in the paired comparison. Under scaffold-based
+splitting, the framework achieved a mean test &lt;span style="font-style:italic;"&gt;R&lt;/span&gt;&lt;sup&gt;2&lt;/sup&gt; of 0.65, indicating lower predictive performance on structurally
+distinct compounds. Model interpretation using Shapley additive explanations
+(SHAP), ZINC20 virtual screening, and exploratory molecular design
+supported computational candidate prioritization and hypothesis generation
+in the MDA-MB-231 system. The proposed compounds require experimental
+validation, and transferability to other biological end points remains
+to be established.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Expanding Chemical Diversity through a Virtual Peptide
+Monomer Library</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02581/5492933/Expanding-Chemical-Diversity-through-a-Virtual</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c02581</guid>
+<pubDate>Fri, 11 Dec 2026 20:00:40 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02581/1/m_ci6c02581_0012.png?Expires=2147483647&amp;amp;Signature=3nGY2~IvNr1HOek4Lg6kDHa0nOQ0ouqOazqZOsHKkChE0sB0lWi9QPqobClOKSARvx4z3KwUbdAtSPqzNgh9IKn~BHS64gAglkt59uzrAdv4-TNv~6OZeY3eIKzLMw4wef93L~4SPTMAppB4zsuJYM~Fr-RCtY-KZmVLNFoCHG4~5NdVy4tVJubc7FmeE-WBgXdJg9zWsaTB-CW5McX6GpHchmy~QHGNMyag4c5ZmJeqxzJEq-45xTjexLE6qZVS52Qb45I3IY11PBVWg6iqqVAreKHbgCUAuxJclJW3ajLLNolnyNIODdB4CUNL9DerYoLUvUlMIbWAKlS7IooPFg__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Expanding Chemical Diversity through a Virtual Peptide
+Monomer Library" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Recent
+commercial successes have spurred an already-growing interest
+in peptide therapeutics. The incorporation of noncanonical amino acids
+(ncAAs) and backbone modifications has been crucial in addressing
+challenges in the development of peptide-based drugs. Advancements
+in ncAA synthesis have expanded the chemical diversity of monomers
+and significantly improved the pharmacokinetic properties and physical
+and chemical profiles of peptide drugs. However, the extent of the
+limits of exploration in the ncAA space remains a question, given
+the vastness of chemical space, which is estimated to contain 10&lt;sup&gt;60&lt;/sup&gt; molecules. The absence of a comprehensive library for peptide
+monomers presents a barrier to the exploration of the new chemical
+space of peptide therapeutics. Here, three methods were utilized to
+address this issue: mining external chemical libraries, enumeration
+of modifications to existing monomers, and generative molecular design.
+This multifaceted approach culminated in the development of a &lt;strong&gt;vi&lt;/strong&gt;rtual &lt;strong&gt;pe&lt;/strong&gt;ptide monome&lt;strong&gt;r&lt;/strong&gt; (VIPER)
+library comprising over 1 million monomers with expanded chemical
+and property diversity. The implementation of tiered filtering mechanisms
+enabled enrichment of candidate monomers with favorable drug-like
+properties and without problematic functional groups for peptide optimization.
+The developed VIPER library represents a valuable resource for designing,
+screening, and optimizing peptide drug candidates, thus contributing
+to the advancement of drug discovery efforts.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Physics-Informed
+Pre-Trained Graph Learning for Quantum-Mechanical
+Interaction-Energy Prioritization in Ligand Screening</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c04163/5492480/Physics-Informed-Pre-Trained-Graph-Learning-for</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c04163</guid>
+<pubDate>Fri, 11 Dec 2026 09:00:41 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c04163/1/m_ci6c04163_0005.png?Expires=2147483647&amp;amp;Signature=GpDB6hu5m5-svSre7ZhondIFrnexgN9v8UvA7XKqAS4mvTZZsMc1TBBoiY5GOUTSTDh-KMGE9eclE8Zee-V4kVcQzAQhTyA0uuSgEh~j2VpLtAwwl9VQ6zXw1vZRHLemWo9ZkESs-8QhmkFPXsRBsfofgUC9WbflDD0cpIuT6ImcRLiNkrSbA7CzIQKbuTKHYDot1c631kXkm7-vt2ljyw3VfZ3oVLy5S~zOH~WM8OAYW3Xit8NrdUqSOH4qiBWvCAFkRPtw-ozH8Ch4ai4rzCcF-V-E6GrFpSJrCA5oYjPMe1FAAvLllPt-KupZuDVbkJ~yS92qZnCOO41CJKBRFA__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Physics-Informed
+Pre-Trained Graph Learning for Quantum-Mechanical
+Interaction-Energy Prioritization in Ligand Screening" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;We introduce a scalable workflow
+that couples molecular
+dynamics
+(MD) ensembles with a physics-informed, pretrained graph neural network
+(GNN) to approximate quantum-mechanical (QM)-level electronic interaction
+energies (E&lt;sub&gt;int&lt;/sub&gt;) for ligand prioritization. MD frames of
+protein–ligand complexes are converted to complex graphs (covalent
+and interfacial contact edges with 3D geometry) and a frozen encoder
+with lightweight readout then predicts QM -level energies with a dropout-based
+uncertainty proxy, which then guides a minimal set of QM single points.
+The resulting ligand-level E&lt;sub&gt;int&lt;/sub&gt; descriptors show empirical
+rank-level associations with experimental potency within tested congeneric
+benchmark series. Across representative targets, the fine-tuned model
+reproduces QM references with low error while reducing quantum calculations
+by prioritizing informative microstates; single-molecule biophysical
+assays provide orthogonal evidence for selected ligand–receptor
+engagement and kinetic context. This MD-GNN-QM pipeline delivers interpretable,
+cost-efficient, interaction-energy-based ligand prioritization upstream
+of rigorous free-energy calculations and experimental validation,
+closing the gap between throughput and quantum fidelity.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Coarse-Grained
+Neural Network Potentials for P3HT
+in Solution: Capturing Local Structure, Chain Conformation, and Early-Stage
+Aggregation Dynamics</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02923/5492447/Coarse-Grained-Neural-Network-Potentials-for-P3HT</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c02923</guid>
+<pubDate>Fri, 11 Dec 2026 07:00:54 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02923/1/m_ci6c02923_0005.svg?Expires=2147483647&amp;amp;Signature=VBJ0Iggqenj8X8FmE7D~Cl2B48fCh242R9qDFIJwNgSe6Udj87RnBic-u5MRrXMYlSaSeQxyHTX-hhVO95FM5mqLqXiXAb4MJkvF-hsjz7SMwcs7hV~Qbe~O0wAQe2LIxt9ytq9x~Ww7tWEFb1pVEmRPvsOt0OH-xuUVw1bcdvSPSjsZ8uZJirD9PgnuxgND~v-Ci7YDG-L-kEKEwhoAAiVwZyCCJghZZkayS7wiY6nUsxWVgUizG3XVWgahG~zEsYDu82pt4SqWbC0kCAfMv1WkquMxjNn-eTusrSxh5Ew3DL32nmF-Txcg1nrxJV8-Rtazav9r~L9TGF0APQ9eRg__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Coarse-Grained
+Neural Network Potentials for P3HT
+in Solution: Capturing Local Structure, Chain Conformation, and Early-Stage
+Aggregation Dynamics" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Solution-state preaggregation strongly influences the
+solid-state
+morphology and optoelectronic performance of conjugated polymers.
+However, conventional coarse-grained (CG) models often reduce molecular
+resolution in ways that compromise key structural and interaction
+details. Here, using poly(3-hexylthiophene) (P3HT) in anisole as a
+model system, we implement a bottom-up CG framework that combines
+physically motivated prior potentials with a residual-force graph
+neural network, enabling a balanced description that retains backbone
+orientation, conformational fidelity, and effective many-body interactions
+while maintaining computational efficiency. Trained on mapped all-atom
+(AA) trajectories containing dispersed chains and weakly associated
+small clusters, the model reproduces the principal bond-length and
+bond-angle distributions of the atomistic reference. It also preserves
+global chain dimensions and backbone orientational correlations, yielding
+a persistence length of approximately 3.89 nm in close agreement with
+the AA result and experimental estimates. By comparison, Martini 3
+provides a more extended and rigid representation compared with the
+atomistic reference. Multichain simulations further reveal a two-stage
+pathway comprising rapid chain coalescence followed by slower internal
+compaction and structural rearrangement, together with approximately
+3-fold faster chain diffusion in unscaled simulation time. Our results
+highlight the importance of preserving structurally relevant molecular
+features in machine-learned CG models and demonstrate the utility
+of this hybrid framework for modeling conjugated polymers across multiple
+structural scales.&lt;/span&gt;</description>
+</item>
+<item>
 <title>Q-SFD: Joint
 QUBO Optimization for Reconstruction-Aware
 Fragment Pose Selection</title>
@@ -4990,135 +5132,6 @@ mechanism by which one of these peptides, DRI-K6V, perturbs the structural
 integrity of TTR fibrils, and identify the segment K80-S100 as a potential
 target for modulating TTR fibril stability. Our results may open the
 way to the design of peptide drugs targeting established TTR amyloidosis.&lt;/span&gt;</description>
-</item>
-<item>
-<title>DBNAMP: A Chemically
-Curated Database of Noncanonical
-Antimicrobial Peptides with Standardized Molecular Representations</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02717/5458781/DBNAMP-A-Chemically-Curated-Database-of</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c02717</guid>
-<pubDate>Tue, 27 Oct 2026 11:01:06 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02717/1/m_ci6c02717_0005.png?Expires=2147483647&amp;amp;Signature=JwbZ1dB64m44KGjBXH0Fu0AME4qI~A20xrLZ5Xl1oW4aUew1B72O7m0nUErrnUEaTLLiTUK97TkOMoGOUQrlg3qMS1Y2v4fdllevJAO5W4HojlZxCXHou~i4E170Vjouh668yACWW5rKH00IP-9FGNPyKPUhNl233mDZMhfAJ1J8NGL6U8HZ0fRgJP0A75JypCy-I0sBjBOnfXG7rFRWUV-w7B8cHPddTHdBEffNdhW6uXTFcAcoKA9oxIDtBvUfKT2HgBe8R~HusF0J2Upj3nDLmFXlCMAyKiyVKAiuw4FrnuS6WeRfn7prDL5cBq1NdwObyUdCu-M0HZPQ-92IQg__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="DBNAMP: A Chemically
-Curated Database of Noncanonical
-Antimicrobial Peptides with Standardized Molecular Representations" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Antimicrobial peptides (AMPs) are promising anti-infective
-agents,
-yet conventional sequence-centered resources often inadequately represent
-noncanonical residues, stereochemical variations, terminal modifications,
-cyclization, lipidation, stapling, and peptidomimetic scaffolds, limiting
-chemically meaningful annotation, comparison, and structure–activity
-relationship analysis. Here, we present DBNAMP, a manually curated
-and chemically explicit database of AMP-like entities containing residue-level
-noncanonical features, molecular-level covalent modifications, or
-both; it currently comprises 1,859 curated entries, including 1,421
-entries with computed representative three-dimensional conformers
-and 129 standardized controlled-vocabulary records for noncanonical
-residues and peptide modifications. Among 537 source-level ambiguity-audit
-records, 84 remained unresolved after review, of which 82 retained
-at least one uppercase X character. Only one such record was included
-in the final release. Each DBNAMP entry integrates sequence, chemical
-annotation, antimicrobial activity, target organisms, physicochemical
-descriptors, molecular representations, structural information, and
-literature or patent provenance. In addition to browsing, filtering,
-and data download, DBNAMP enables chemically informed exploration
-of related peptide entities through standardized molecular representations
-and incorporates a lightweight SMILES-based prioritization module
-for preliminary ranking of candidate molecules. By bridging sequence-level
-peptide annotation and chemically explicit molecular representation,
-DBNAMP supports chemoinformatics analysis, structure–activity
-relationship studies, virtual screening, and computer-aided design
-of chemically diverse AMP candidates and is freely accessible at https://dbnamp.cn/.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Design Trade-Offs
-between Target Binding and Self-Association
-Revealed by  De Novo  SARS-CoV-2 Binders</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02394/5458779/Design-Trade-Offs-between-Target-Binding-and-Self</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c02394</guid>
-<pubDate>Tue, 27 Oct 2026 11:01:06 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02394/1/m_ci6c02394_0005.png?Expires=2147483647&amp;amp;Signature=vQpro2cgeukMH6Ip24Hn-zIXPBLzkwPo9UdXLBNj12H92d2bwKX~IJt0Yx0mrjh~tADqsZ0SfTDRqR~XNWQqU-yPdRQg9Em19Z8fnv~KClRVEQuYvsG~p8Eeaa2aVAK5nlxBQ97wmBFBKVa963s4v4U1iAKpa7fcrzvix6MqMXBkCh9Ws~Rc4SJbcYwNjg8k-Jc15A7sqdzXMNEnSpsl6FJ8wgXdbuMeuvK5yjLIC~IiGLm7Pa9j27VkRx6aN3It6rm2IAQUufBp1~Cq~E75tnrTK8zgBXEbKWoTpCADQgDsLjRIM-DrbAuGOUMlX2xKr~oyPzhU7bvaX4cRcoz8tA__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Design Trade-Offs
-between Target Binding and Self-Association
-Revealed by  De Novo  SARS-CoV-2 Binders" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;&lt;span style="font-style:italic;"&gt;De novo&lt;/span&gt; protein binders have emerged
-as a powerful
-platform for molecular recognition, yet achieving high affinity while
-maintaining favorable biophysical properties remains a major challenge.
-Here, using the SARS-CoV-2 receptor-binding domain (RBD) as a model
-target, we generated two &lt;span style="font-style:italic;"&gt;de novo&lt;/span&gt; protein binder design
-campaigns that deliberately imposed different trade-offs between binding
-and monomeric behavior, and benchmarked them against a set of experimentally
-validated binders. Through integrated experimental and computational
-analyses, we show that binder design is constrained by two distinct
-failure modes that require different optimization strategies. None
-of the 22 original designs showed measurable binding to the RBD, with
-one class remaining monomeric but failing to achieve sufficient target
-binding, while the other had more competent binding interfaces but
-exhibited excessive surface hydrophobicity that promoted self-association.
-By integrating AlphaFold-based predictions, molecular dynamics simulations,
-docking analyses, and surface aggregation propensity (SAP) calculations,
-we establish complementary computational signatures that distinguish
-these failure modes and reveal their underlying structural determinants.
-Guided by these insights, we prospectively redesigned a representative
-failed binder by reducing noninterface hydrophobicity while preserving
-folding and binding interface quality. Experimental characterization
-by SEC-MALS, surface plasmon resonance, and circular dichroism confirmed
-that the redesigned variants were stable monomers and acquired low
-μM binding affinities. Together, our results define the mechanistic
-trade-offs between binding and self-association in &lt;span style="font-style:italic;"&gt;de novo&lt;/span&gt; protein binder design and provide a framework for diagnosing and
-rationally overcoming common design failure modes.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Pharmacophore-Conditioned
-Diffusion Model for Ligand-Based  De Novo  Drug Design</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c01046/5458642/Pharmacophore-Conditioned-Diffusion-Model-for</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c01046</guid>
-<pubDate>Tue, 27 Oct 2026 03:00:59 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c01046/1/m_ci6c01046_0007.png?Expires=2147483647&amp;amp;Signature=yk4ib-vZkfi33-c0NexXC-B7dHgYddrekZgvMko4PT6WnTeF6AuE9Mx7Fi87-EFoaoV6JQ8uwHg8Fq9~AQ~8scvi1rIl--JbBME-fpm4nOhqkg6ccZP0xhb-XO4xAMC65CNxNXP3LholEeAcfKeCid0oZ8vwOMesC0w9p5jNEyWkXHVwOauX3EeiNKjMWy2-J7a3T5FnHx-hu0qjECRggW0AeQ42xoeoS8etGnVlbIHdEcYZ7cASyFDGAKLJE06KPDBEjD3zWk1rjBtg~rMIqwgwhU5U0wTYlilEUSjz6Wn3J~JcZywfTow6nuNVUxz8370w8zTiIvD-484TTSkYaA__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Pharmacophore-Conditioned
-Diffusion Model for Ligand-Based  De Novo  Drug Design" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Developing bioactive molecules remains a central, time-
-and cost-heavy
-challenge in drug discovery, particularly for novel targets lacking
-structural or functional data. Pharmacophore modeling presents an
-alternative for capturing the key features required for molecular
-bioactivity against a biological target. In this work, we present
-PharmaDiff, a pharmacophore-conditioned diffusion model for 3D molecular
-generation. PharmaDiff employs a transformer-based architecture to
-integrate an atom-based representation of the 3D pharmacophore into
-the generative process, enabling the precise generation of 3D molecular
-graphs that align with predefined pharmacophore hypotheses. Through
-comprehensive testing, PharmaDiff demonstrates superior performance
-in matching 3D pharmacophore constraints compared to ligand-based
-drug design methods. Additionally, it achieves higher docking scores
-across a range of proteins in structure-based drug design, without
-the need for target protein structures. By integrating pharmacophore
-modeling with 3D generative techniques, PharmaDiff offers a powerful
-and flexible framework for rational drug design.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Evaluating Drug–Drug
-Interactions by Constructing
-Advanced Machine Learning Models of ABC Transporter Inhibitors</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02847/5458641/Evaluating-Drug-Drug-Interactions-by-Constructing</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c02847</guid>
-<pubDate>Tue, 27 Oct 2026 03:00:59 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02847/1/m_ci6c02847_0007.png?Expires=2147483647&amp;amp;Signature=SXoNJXsNwQ1XRoDnu8dV2ZQL6h~yfHkkcGQUlMiSocDROiiA9DiruthgA2DbzDTYV4u0NsDpVERQvb4jRSfeTDG7WXyBGBDKY6TL9PCCIIve6Q3mi9ibzH6ZIQ48aqPrxqoR~aUh8GkMINJejdukUqwDQ9L62-61bnBS-8CUME0h9fxXWq0V4FwMwnyvbrTQBOUf5r9x4xZgJFxzoYyLaPJ-KVzJaQTHIwPLaHyjTP4QWsXRXM61i7xIWlrxyHQiz8m4zy12Rx0prfvGGJxPj7YXXgiNrgw8V5Ng3sPdKci565FvI9skok3i8x-xt7XHxJZ05HF3mc35RfI0nAi8YQ__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Evaluating Drug–Drug
-Interactions by Constructing
-Advanced Machine Learning Models of ABC Transporter Inhibitors" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;ATP-binding cassette
-(ABC) transporters play a critical role in
-transmembrane transport, and the inhibition of ABC transporter-mediated
-efflux can lead to unintended drug–drug interactions (DDIs).
-The identification of new drug candidates as perpetrators of transporter-mediated
-DDIs requires synthesis of significant drug products and costly experimental
-evaluation. Alternatively, computational approaches can rapidly and
-accurately screen the DDI liability of new drug candidates &lt;span style="font-style:italic;"&gt;in silico&lt;/span&gt;. Here, we developed a novel DDI risk assessment
-protocol incorporating classic and graph-based quantitative structure–activity
-relationship (QSAR) models. These models were trained on publicly
-available, large-scale, structurally diverse &lt;span style="font-style:italic;"&gt;in vitro&lt;/span&gt; chemical inhibition data for P-gp, BCRP, and MRP1. The resultant
-models yielded promising R&lt;sup&gt;2&lt;/sup&gt; scores (0.58 to 0.82). External
-predictions successfully identified inhibitors, verified by experimental
-validation or literature review, and detected drugs with the potential
-to perpetrate clinically relevant DDIs. In summary, we developed a
-large, diverse database of ABC transporter inhibitors and present
-an applicable alternative protocol that incorporates model predictions
-to evaluate transporter-mediated DDIs for new drug candidates to prevent
-potentially harmful clinical outcomes.&lt;/span&gt;</description>
 </item>
 </channel>
 </rss>
