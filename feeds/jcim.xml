@@ -5,6 +5,73 @@
 <link>https://pubs.acs.org/rss/jcisd8/asap.xml</link>
 <description>J.Chem.Inf.Model. (mirrored feed)</description>
 <item>
+<title>Local Frustration
+Modulates the Folding Dynamics of
+a Repeat Protein</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03112/5493146/Local-Frustration-Modulates-the-Folding-Dynamics</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c03112</guid>
+<pubDate>Mon, 14 Dec 2026 03:00:44 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c03112/1/ci6c03112_0009.png?Expires=2147483647&amp;amp;Signature=Bkz4f3Cu~b6YATvI6oYhmIMPR5a1MCsQZ6OvCEenKI5doil5zoCZpWthXyspHd0H~8Z5KYEJl~Ki76KGz9Bwe5GzFl1BV09zQ7KrvH1c98FWcMkxZ972cYtcbAtzLHx6cNpdSc1tJh4Imz9xSswQ2yHKtQL7ELPqsbC8wlFGhOTwLwU6QoEQmvOSlhEEPr6vAkbkoUZZ2KODpLV5K-4AlKDp45bsEhi3DeJOrUw4o9di9qM7659OqNFsstxOvfNZIusqkuKfeOX-MaO54KrN9vJAobw6Ngy2VrihMDsdorRaogdtYfoU8CdgUojp2s7kqFewD54lLHHmdz6lTN4MiQ__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Local Frustration
+Modulates the Folding Dynamics of
+a Repeat Protein" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Repeat proteins fold through pathways that are strongly
+shaped
+by local energetics, making them highly sensitive to mutations. The
+ankyrin repeat (AR) domain of IκBα is a cooperative folding
+unit in which the first four repeats (AR1–AR4) are stable,
+while the last two are destabilized. Despite this simple modular architecture,
+IκBα follows a complex folding trajectory involving high-energy
+intermediates. Here, we investigate how sequence variations modulate
+folding pathways using coarse-grained AWSEM simulations combined with
+the Energy Landscape Visualization Method (ELViM) and local frustration
+analysis. We compare the wild type (WT) with two consensus-designed
+variants: V93L, which accelerates folding, and L131V, which destabilizes
+and slows down folding of the protein in vitro. Our results show that
+WT and V93L share a similar folding funnel, though V93L folds more
+directly into the native state. In contrast, L131V reshapes the landscape
+by stabilizing a non-native kinetic trap with minimally frustrated
+contacts. Reversing the L131V mutation allows the protein to reach
+the native conformation, whereas maintaining it confines the protein
+to misfolded states that can only be escaped at very high temperatures,
+without productive folding. These findings highlight how subtle sequence
+changes can tune frustration, modulate kinetic trapping, and control
+folding efficiency in repeat proteins.&lt;/span&gt;</description>
+</item>
+<item>
+<title>QAC-AMR: A Curated
+Database of Antimicrobial Activity
+Records for Quaternary Ammonium Biocides</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03110/5493130/QAC-AMR-A-Curated-Database-of-Antimicrobial</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c03110</guid>
+<pubDate>Sun, 13 Dec 2026 15:00:58 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c03110/1/ci6c03110_0003.png?Expires=2147483647&amp;amp;Signature=evIjmxO51F~017LJlG~O7Qk0cnfewHGTbEsGU1~y-LzcElucD3452V2DSD9BldwYNB97gaKKmYuzEGk~4PFhTYLRqlXlCl6x9Kw36mJy-8vNgxxnLOa5M~qmH-roftvdOYGX9iGw8EmqsvdhZs-Bv0vESIj0Hn6EWsRww2m1rrSSYCWBWJljNJcwcxNFt7eq1SzpbidIT7dCpkxwXWhmHjaDKXJmDiBVSlTMmNKGSr195eOj3CtXC0d6QhyOfj8oNJmSl5SyueU~gFU9GEMQt9UE0-imd-yKpvkdtixKvjZ7i1DiyJJ6O6msDZwOQqRm49EgY3yFuqC3JsLNSxMj2A__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="QAC-AMR: A Curated
+Database of Antimicrobial Activity
+Records for Quaternary Ammonium Biocides" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Quaternary
+ammonium compounds (QACs) are among the most widely
+deployed cationic biocides, yet no centralized, machine-readable resource
+has linked their structures to quantitative antimicrobial activity
+at scale. We present QAC-AMR, a curated database of 24,230 antimicrobial
+activity records from 201 normalized source DOIs (2003–2026),
+covering 2,943 resolved canonical structures and 814 normalized strain
+designations spanning Gram-positive and Gram-negative bacteria and
+fungi. Each record carries a quantitative end point harmonized to
+μM with an explicit censoring qualifier, the microbial strain
+and genus, assay conditions, and complete bibliographic provenance;
+26 RDKit descriptors, three fingerprint representations and PCA/UMAP
+embeddings accompany every unique structure and support reuse. QAC
+class is reconstructed from the quaternary-nitrogen count of each
+resolved structure rather than from curator labels, and every strain
+carries an explicit phenotype field so that resistant, clinical and
+reference subsets are selectable as a field rather than by string
+matching. Compound-level analyses retain chain-bin minima at C16–17
+for mono-QACs and C10–11 for bis-QACs. Median MIC is lower
+for bis-QACs across Gram-positive, Gram-negative and fungal-labeled
+subsets; the advantage persists after excluding &lt;span style="font-style:italic;"&gt;Staphylococcus&lt;/span&gt;. Compound-median MIC varies nonmonotonically with calculated MolLogP,
+with the lowest values at MolLogP 2–6 for mono-, bis- and tris/tetra-QACs.
+Organism stratification and resistance-phenotype comparisons illustrate
+the value and limits of a heterogeneous literature resource. The database,
+descriptor tables and complete code analysis are released openly.&lt;/span&gt;</description>
+</item>
+<item>
 <title>Generation-Augmented
 Self-Training Framework for Anti-TNBC
 Activity Prediction with Imbalanced Data</title>
@@ -5064,74 +5131,6 @@ clustering by viscosity and Arrhenius activation energy, and manufacturing
 robustness assessment, providing actionable tools for rational DES
 formulation together with explicit and empirically measured boundaries
 on their use.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Geometry-Aware
-Molecular Representation Learning for
-Approximating NORMAN-Predicted Retention Time Indices in Nontargeted
-Screening</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02699/5459257/Geometry-Aware-Molecular-Representation-Learning</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c02699</guid>
-<pubDate>Tue, 27 Oct 2026 14:01:12 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02699/1/m_ci6c02699_0007.png?Expires=2147483647&amp;amp;Signature=4yf51XFgUgF-taMIqHdU6eCkvmlq5~j5VouEpanRfWH9sFaAdiculvIF60wFGWG7MCrUam2AYDCS89P9sqpczOP1aaO7oAHM8YKltOgG6j4CfzeRJCEobSSBZobvmhDqwyvHOjikHiTAnzWrv0JTE23Y51uo3xm40x-sbAZPFG3zfveCAVdJpUHY3LGzRk179FaQdxy9STIXgODgIKswcJNZNdsvY0iiD6J1YV~Wjcg9qwNmk3s8LHRCAB0gHWKcjv0VS2S4NuPU-7IMc9P03dbhNq8kE5j8PP3KYTUA5uXDVG0jiVYjgcG9cGpa1i7U34MutJsMnc-4DIxhyOiG-A__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Geometry-Aware
-Molecular Representation Learning for
-Approximating NORMAN-Predicted Retention Time Indices in Nontargeted
-Screening" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Retention information provides chromatographic evidence
-complementary
-to mass spectrometric data in LC-HRMS nontargeted screening (NTS),
-yet many existing models rely mainly on 1D SMILES or 2D molecular
-graphs and make limited use of three-dimensional structure. Here,
-we developed ViSRTI (Vector-Interaction-Spatial Retention Time Index),
-a ViSNet-based geometry-aware framework that integrates 3D molecular
-representations with multimodal descriptors to model the precomputed
-positive- and negative-mode RTI labels in NORMAN SusDat. On fixed
-held-out test sets, ViSRTI-G outperformed all three baselines. Relative
-to the best-performing baseline for each metric, R&lt;sup&gt;2&lt;/sup&gt; increased
-by 0.022 (vs GNN-RT) and 0.025 (vs SMILES-BiLSTM), while MAE decreased
-by 5.39 and 6.56 RTI units (both vs SMILES-BiLSTM) in positive and
-negative modes, respectively. Incremental feature integration and
-SHAP-guided retraining identified ViSRTI-GP with K&lt;sub&gt;OC&lt;/sub&gt; and
-LogP masked for positive mode and ViSRTI-GPT for negative mode, achieving
-R&lt;sup&gt;2&lt;/sup&gt; values of 0.9433 and 0.9258 and MAEs of 40.42 and 40.76
-RTI units, respectively. Under Bemis–Murcko scaffold-disjoint
-5-fold cross-validation, R&lt;sup&gt;2&lt;/sup&gt; remained at 0.9114 ± 0.0126
-and 0.8937 ± 0.0117, indicating substantial agreement for unseen
-scaffold groups. Laboratory-specific RT-RTI calibration using 21 standards
-yielded R&lt;sup&gt;2&lt;/sup&gt; values of 0.8575 and 0.9525 in positive and
-negative modes. In a benzo[a]pyrene/benzo[e]pyrene case study, calibration-derived
-expected RTs differed from measured values by only 0.28 and 0.11 min,
-respectively, and reproduced the observed elution order. Overall,
-ViSRTI provides a geometry-aware surrogate for NORMAN-predicted RTI
-and enables laboratory-specific conversion of predicted RTI into complementary
-retention-time constraints for candidate evaluation in NTS.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Modulating Transthyretin
-Fibril Stability with D-Retro-Inverso
-Peptides</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02525/5458888/Modulating-Transthyretin-Fibril-Stability-with-D</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c02525</guid>
-<pubDate>Tue, 27 Oct 2026 13:01:14 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02525/1/m_ci6c02525_0006.png?Expires=2147483647&amp;amp;Signature=fXV6EzsuUX14onGcMRghpu1UHo~Y3E2HlDkFtdAiG9MCNgINKolsiueOhLcuywjPQczDdxEi3ZESH7lLVz6vChu3PsfqLpKtE7CoJwlxAM6-M6yTo8kSv5F8vVNerqGOVWm7-Dewqnhd4mLKxWO6N26Dzl2kBBBW7B~l6xNnM7Rxa~-pZ4nqTkt1-2UnUeOjBaRnNOYd6DP55~KDr5dYJjdq7rrEhWUaHa3E9-gMtc~scDzrj2HqP8aGrUzE4kCrT3P6Seu1vG~JPcMCooCB2~B0lo-t~qB6qHrjP6uZrnYp8bWYQW3qv3OW8KZNXdJ8K6R0h5-Y-cyVYx0eNWqWDQ__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Modulating Transthyretin
-Fibril Stability with D-Retro-Inverso
-Peptides" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;A major cause of
-heart failure in elderly patients is
-the deposition
-of transthyretin (TTR) fibrils. Using molecular dynamics simulations,
-we explore how the stability of TTR fibrils can be modulated by D-retro-inverso
-(DRI) peptides, built from D-amino acids with the sequence of the
-parent peptide switched. We screened a library of peptide candidates
-generated from aggregation-prone regions in the TTR sequence, including
-peptides from WALTZ-DB 2.0 database of amyloid peptides, and selected
-three peptides based on their potential to disrupt interactions in
-a structurally flexible region of the fibril. Peptides were docked
-to the surface of the TTR fibril using HADDOCK 2.4, followed by all-atom
-molecular dynamics simulations to evaluate peptide–fibril interactions
-and their effects on fibril structure. We finally describe a potential
-mechanism by which one of these peptides, DRI-K6V, perturbs the structural
-integrity of TTR fibrils, and identify the segment K80-S100 as a potential
-target for modulating TTR fibril stability. Our results may open the
-way to the design of peptide drugs targeting established TTR amyloidosis.&lt;/span&gt;</description>
 </item>
 </channel>
 </rss>
