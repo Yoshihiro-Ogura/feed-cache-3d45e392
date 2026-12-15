@@ -5,6 +5,44 @@
 <link>https://onlinelibrary.wiley.com/rss/journal/10.1002/(ISSN)1521-3773</link>
 <description>Angewandte Chemie International Edition (mirrored feed)</description>
 <item>
+<title>El Agente Estructural: An Artificially Intelligent Molecular Editor</title>
+<link>https://onlinelibrary.wiley.com/doi/10.1002/anie.8919170?af=R</link>
+<guid>10.1002/anie.8919170</guid>
+<pubDate>Tue, 15 Dec 2026 00:33:50 -0800</pubDate>
+<description>&lt;!-- publisher-bridge-image:start --&gt;&lt;p&gt;&lt;a href="https://onlinelibrary.wiley.com/doi/10.1002/anie.8919170?af=R"&gt;&lt;img src="https://onlinelibrary.wiley.com/cms/asset/985e5a8e-67da-4f7e-9ceb-27ec9e2faa81/anie76056-gra-0001-m.png" alt="Graphical abstract" style="max-width:100%;height:auto;" /&gt;&lt;/a&gt;&lt;/p&gt;&lt;!-- publisher-bridge-image:end --&gt;
+&lt;p&gt;We introduce an agent that performs molecular manipulations through natural-language interaction. By translating chemical intent into three-dimensional structural operations traditionally carried out by computational chemists, the system opens a new route for interactive and autonomous exploration of chemical space. 
+
+&lt;/p&gt;
+&lt;br/&gt;
+&lt;h2&gt;ABSTRACT&lt;/h2&gt;
+&lt;p&gt;We present &lt;span class="smallCaps"&gt;El Agente Estructural&lt;/span&gt;, a multimodal, natural-language-driven geometry-generation and manipulation agent for autonomous chemistry and molecular modeling. Unlike molecular generation or editing via generative models, &lt;span class="smallCaps"&gt;Estructural&lt;/span&gt; mimics how human experts directly manipulate molecular systems in three dimensions by integrating a comprehensive set of domain-informed tools and vision-language models. This design enables precise control over atomic or functional group replacements, atomic connectivity, and stereochemistry without the need to rebuild extensive core molecular frameworks. Through a series of representative case studies, we demonstrate that &lt;span class="smallCaps"&gt;Estructural&lt;/span&gt; enables chemically meaningful geometry manipulation across a wide range of real-world scenarios. These include site-selective functionalization, ligand binding, ligand exchange, stereochemically controlled structure construction, isomer interconversion, fragment-level structural analysis, image-guided generation of structures from schematic reaction mechanisms, and mechanism-driven geometry generation and modification. These examples illustrate how multimodal reasoning, when combined with specialized geometry-aware tools, supports interactive and context-aware molecular modeling beyond structure generation. Looking forward, the integration of &lt;span class="smallCaps"&gt;Estructural&lt;/span&gt; into &lt;span class="smallCaps"&gt;El Agente Quntur&lt;/span&gt;, an autonomous multiagent quantum chemistry platform, could enhance its capabilities by adding sophisticated tools for the generation and editing of three-dimensional structures.&lt;/p&gt;</description>
+</item>
+<item>
+<title>Unveiling Near‐Infrared Photothermal Conversion Mechanism From Au42 and Au60 Quantum Rods: Roles of Triplet Yield and Nonradiative Relaxation</title>
+<link>https://onlinelibrary.wiley.com/doi/10.1002/anie.3792108?af=R</link>
+<guid>10.1002/anie.3792108</guid>
+<pubDate>Tue, 15 Dec 2026 00:32:29 -0800</pubDate>
+<description>&lt;!-- publisher-bridge-image:start --&gt;&lt;p&gt;&lt;a href="https://onlinelibrary.wiley.com/doi/10.1002/anie.3792108?af=R"&gt;&lt;img src="https://onlinelibrary.wiley.com/cms/asset/c96f1836-d00a-4470-ac4a-1aee9ea7b1c5/anie76192-gra-0001-m.png" alt="Graphical abstract" style="max-width:100%;height:auto;" /&gt;&lt;/a&gt;&lt;/p&gt;&lt;!-- publisher-bridge-image:end --&gt;
+&lt;p&gt;Triplet yield and triplet-mediated nonradiative relaxation govern heat generation in Au&lt;sub&gt;42&lt;/sub&gt; and Au&lt;sub&gt;60&lt;/sub&gt; quantum rods under near-infrared irradiation. Under identical conditions, Au&lt;sub&gt;42&lt;/sub&gt; exhibits a substantially higher triplet-state population (∼0.60) than Au&lt;sub&gt;60&lt;/sub&gt; (∼0.10), leading to greater nonradiative T&lt;sub&gt;1&lt;/sub&gt; relaxation and, consequently, a higher photothermal conversion efficiency (51.4% vs 10.4%, respectively).
+
+&lt;/p&gt;
+&lt;br/&gt;
+&lt;h2&gt;ABSTRACT&lt;/h2&gt;
+&lt;p&gt;Atomically precise metal nanoclusters have attracted interest in photothermal conversion, yet the excited-state mechanisms governing heat generation remain less understood. Here, homologous Au&lt;sub&gt;42&lt;/sub&gt;(PET)&lt;sub&gt;32&lt;/sub&gt; and Au&lt;sub&gt;60&lt;/sub&gt;(PET)&lt;sub&gt;44&lt;/sub&gt; (PET = 2-phenylethanethiolate) quantum rods serve as models for disentangling the effects of rod elongation, light harvesting, and excited-state relaxation. Despite its longer kernel and threefold larger extinction coefficient, Au&lt;sub&gt;60&lt;/sub&gt; exhibits substantially lower photothermal performance than Au&lt;sub&gt;42&lt;/sub&gt; under excitation of their respective longitudinal absorption. At equimolar concentrations in toluene, Au&lt;sub&gt;42&lt;/sub&gt; exhibits a photothermal conversion efficiency (PCE) of 51.4%, almost five-fold that of Au&lt;sub&gt;60&lt;/sub&gt; (10.4%), under respective 808 and 1064 nm excitation (1 W·cm&lt;sup&gt;−2&lt;/sup&gt;); this contrast persists across optical power densities and various organic solvents, aqueous dispersions (Au&lt;sub&gt;42&lt;/sub&gt;: 63.7% vs Au&lt;sub&gt;60&lt;/sub&gt;: 25.0%), and polymethyl methacrylate films. Transient-absorption and energy-partitioning analyses reveal that the fractions undergoing nonradiative triplet-state (T&lt;sub&gt;1&lt;/sub&gt;) relaxation are 0.51 for Au&lt;sub&gt;42&lt;/sub&gt; and 0.10 for Au&lt;sub&gt;60&lt;/sub&gt; under longitudinal excitation, closely tracking their PCEs. Interestingly, 400-nm excitation produces comparable PCEs (69.8% and 75.8%), which is explained by comparable nonradiative T&lt;sub&gt;1&lt;/sub&gt; fractions (0.62 and 0.60). The origin of Au&lt;sub&gt;60&lt;/sub&gt;’s low PCE under 1064-nm excitation remains unresolved. This work decouples light harvesting from heat generation and identifies excitation-dependent T&lt;sub&gt;1&lt;/sub&gt; population and associated nonradiative relaxation as some key contributors to photothermal conversion.&lt;/p&gt;</description>
+</item>
+<item>
+<title>Ricardo J. Fernández‐Terán</title>
+<link>https://onlinelibrary.wiley.com/doi/10.1002/anie-26-26548?af=R</link>
+<guid>10.1002/anie-26-26548</guid>
+<pubDate>Tue, 15 Dec 2026 00:28:50 -0800</pubDate>
+<description>&lt;!-- publisher-bridge-image:start --&gt;&lt;p&gt;&lt;a href="https://onlinelibrary.wiley.com/doi/10.1002/anie-26-26548?af=R"&gt;&lt;img src="https://onlinelibrary.wiley.com/cms/asset/f66b95f6-7c37-4d44-8d37-e726fc2743f5/anie76220-gra-0001-m.png" alt="Graphical abstract" style="max-width:100%;height:auto;" /&gt;&lt;/a&gt;&lt;/p&gt;&lt;!-- publisher-bridge-image:end --&gt;
+&lt;p&gt;“I am most proud of my students when they become independent thinkers, able to question the &lt;i&gt;status quo&lt;/i&gt;… I lose track of time when I am in the laser lab aligning or measuring something exciting…”&lt;/p&gt;
+&lt;p&gt;Find out more about Ricardo J. Fernández-Terán in his Introducing… Profile.
+
+&lt;/p&gt;
+&lt;br/&gt;</description>
+</item>
+<item>
 <title>Single‐Atom Gold Shifts Biohybrid Carbon Dioxide Fixation Toward Acetate</title>
 <link>https://onlinelibrary.wiley.com/doi/10.1002/anie-26-23224?af=R</link>
 <guid>10.1002/anie-26-23224</guid>
@@ -2018,46 +2056,6 @@
 &lt;br/&gt;
 &lt;h2&gt;ABSTRACT&lt;/h2&gt;
 &lt;p&gt;Independently controlling phosphorescence dynamics while preserving the intrinsic emissive state is essential for establishing mechanistically clear framework-phosphorescence relationships and rationally developing diverse phosphorescent metal–organic frameworks (MOFs). Yet conventional ligand/metal screening typically alters the emissive center. Herein, a novel solvent-mediated multi-factor structural modulation strategy yields five Zn-based MOFs with tunable dimensionalities (1D, 2D, 3D) from a single metal/ligand system, exhibiting widely tunable phosphorescence lifetimes (12.6–1045.4 ms) and quantum yields (0.2%–16.2%), while retaining broadly similar ligand-centered green emission, allowing kinetic differences to be attributed primarily to coupled structural variations. Single-crystal structures reveal dimensional, terminal-ligand, and guest-confinement variations governing supramolecular interactions and framework rigidity. Theoretical analysis links these factors to distinct excited-state localization, while γ/β descriptors link orbital mixing to intersystem crossing and radiative decay. Among the five structures, strong hydrogen bonding and guest confinement in the guest-containing 2D MOF afford a 1045.4 ms lifetime, whereas semi-chelate coordination and excited-state localization in 1D MOF may favor a 16.2% quantum yield. These color-stable, lifetime-tunable materials enable covert exclusive-OR optical encoding featuring parity-check self-validation and single-bit error correction. This paradigm provides new chemical insights into decoupling phosphorescence dynamics from the intrinsic emissive state, enabling mechanistic elucidation and rational construction of multiscale, tailorable phosphorescent MOF systems.&lt;/p&gt;</description>
-</item>
-<item>
-<title>Adaptive Spirobifluorene Chromophore in Pillared‐Layer Zr‐MOFs for Record Electrochemiluminescence Efficiency and Femtomolar Tetracycline Detection</title>
-<link>https://onlinelibrary.wiley.com/doi/10.1002/anie.2272127?af=R</link>
-<guid>10.1002/anie.2272127</guid>
-<pubDate>Mon, 07 Dec 2026 04:01:55 -0800</pubDate>
-<description>&lt;!-- publisher-bridge-image:start --&gt;&lt;p&gt;&lt;a href="https://onlinelibrary.wiley.com/doi/10.1002/anie.2272127?af=R"&gt;&lt;img src="https://onlinelibrary.wiley.com/cms/asset/2348127c-7e1f-478f-aa31-b6bdb0099f75/anie75602-gra-0001-m.png" alt="Graphical abstract" style="max-width:100%;height:auto;" /&gt;&lt;/a&gt;&lt;/p&gt;&lt;!-- publisher-bridge-image:end --&gt;
-&lt;p&gt;Three isoreticular Zr-MOFs (NKM-611, NKM-612, and NKM-613) with spirobifluorene chromophores are constructed via a pillared-layer strategy. NKM-612 achieves a record electrochemiluminescence (ECL) efficiency of 3512.86%, and NKM-613 enables tetracycline detection down to 0.339 fM, establishing a platform for high-performance ECL that eliminates the need for exogenous luminophores or post-synthetic modifications.
-
-&lt;/p&gt;
-&lt;br/&gt;
-&lt;h2&gt;ABSTRACT&lt;/h2&gt;
-&lt;p&gt;The widespread contamination of tetracycline hydrochloride (TC) in aquatic environments poses serious risks to ecological balance and human health, necessitating highly sensitive detection methods. Herein, three isoreticular Zr-MOFs (NKM-611, NKM-612, and NKM-613) are rationally constructed via a pillared-layer assembly strategy, employing spirobifluorene-based tetracarboxylate ligands as both emissive chromophores and geometrically adaptive pillars. This design effectively suppresses topological diversification and interpenetration, enabling precise regulation of framework geometry. Notably, among the MOF-based ECL emitters evaluated against the Ru(bpy)&lt;sub&gt;3&lt;/sub&gt;
-&lt;sup&gt;2+&lt;/sup&gt; reference system, NKM-612 delivers the highest reported relative ECL efficiency of 3512.86%. Leveraging ultrafast photoinduced electron transfer between TC and excited spirofluorene units, the NKM-613-based sensor achieves an ultralow detection limit of 0.339 fM over a wide linear range of 1 × 10&lt;sup&gt;−16&lt;/sup&gt; to 1×10&lt;sup&gt;−10&lt;/sup&gt; M, along with excellent selectivity. This work provides a novel strategy for designing high-performance ECL-active MOFs and an ultrasensitive platform for TC monitoring in complex environmental samples.&lt;/p&gt;</description>
-</item>
-<item>
-<title>Single‐Step Orientational Self‐Assembly of Pd Metallacycles and Heterometallic Pd–Pt Helical Cages From Heteroditopic Ligands</title>
-<link>https://onlinelibrary.wiley.com/doi/10.1002/anie.2313660?af=R</link>
-<guid>10.1002/anie.2313660</guid>
-<pubDate>Mon, 07 Dec 2026 04:01:55 -0800</pubDate>
-<description>&lt;!-- publisher-bridge-image:start --&gt;&lt;p&gt;&lt;a href="https://onlinelibrary.wiley.com/doi/10.1002/anie.2313660?af=R"&gt;&lt;img src="https://onlinelibrary.wiley.com/cms/asset/a4855f8e-2d35-46f5-8fad-35dfaddb6d61/anie75670-gra-0001-m.png" alt="Graphical abstract" style="max-width:100%;height:auto;" /&gt;&lt;/a&gt;&lt;/p&gt;&lt;!-- publisher-bridge-image:end --&gt;
-&lt;p&gt;Donor inequivalence combined with coordination mode adaptability in heteroditopic tetrazole–pyridine ligands enables orientational self-assembly of metallacycles and helical cages with selective Pd(II)/Pt(II) partitioning in a single step, despite their closely matched coordination preferences. This strategy provides single-step access to heterometallic helical cages with guest-induced chiroptical properties.
-
-&lt;/p&gt;
-&lt;br/&gt;
-&lt;h2&gt;ABSTRACT&lt;/h2&gt;
-&lt;p&gt;Controlling the self-assembly of heterometallic supramolecular architectures without generating statistical mixtures remains a major challenge. Here, we show that adaptable coordination modes of tetrazole units in heterodipotic tetrazole–pyridine ligands direct both orientational self-sorting and selective metal organization. Reaction with cis-protected Pd(II) acceptors afforded Pd&lt;sub&gt;6&lt;/sub&gt;(&lt;b&gt;L&lt;/b&gt;)&lt;sub&gt;4&lt;/sub&gt; metallacycles (&lt;b&gt;L&lt;/b&gt; = &lt;b&gt;L1&lt;/b&gt;–&lt;b&gt;L3&lt;/b&gt;), in which tetrazolate coordination through an unusual (2,3) binding mode is exploited in the orientational self-sorting. In contrast, ligand &lt;b&gt;L4&lt;/b&gt; employed its (1,3) coordination mode together with the pyridyl donors to generate a Pd&lt;sub&gt;9&lt;/sub&gt;(&lt;b&gt;L4&lt;/b&gt;)&lt;sub&gt;6&lt;/sub&gt; helical cage and the heterometallic Pd&lt;sub&gt;9&lt;/sub&gt;Ag(&lt;b&gt;L4&lt;/b&gt;)&lt;sub&gt;6&lt;/sub&gt;, and Pd&lt;sub&gt;3&lt;/sub&gt;Pt&lt;sub&gt;6&lt;/sub&gt;(&lt;b&gt;L4&lt;/b&gt;)&lt;sub&gt;6&lt;/sub&gt; cages in single-step self-assembly processes. Remarkably, despite the closely matched coordination preferences of Pd(II) and Pt(II), the synergistic effects of donor inequivalence and the flexible coordination behavior selectively partitions the two congeneric d&lt;sup&gt;8&lt;/sup&gt; ions into distinct coordination sites within the Pd&lt;sub&gt;3&lt;/sub&gt;Pt&lt;sub&gt;6&lt;/sub&gt;(&lt;b&gt;L4&lt;/b&gt;)&lt;sub&gt;6&lt;/sub&gt; cage. The uncommon (1,2,3) tetrazolate binding mode additionally enables formation of the Pd&lt;sub&gt;9&lt;/sub&gt;Ag(&lt;b&gt;L4&lt;/b&gt;)&lt;sub&gt;6&lt;/sub&gt; cage. Encapsulation of enantiopure guests by the helical cages induces host chirality and corresponding chiroptical responses. These results demonstrate that coordination mode flexibility of the tetrazole moiety combined with the pyridyl unit can direct the formation of metallacycles and helical cages and enable selective partitioning of closely related metal ions in a single-step assembly.&lt;/p&gt;</description>
-</item>
-<item>
-<title>π‐Electronic Effects Dictate Interlayer Charge Transfer in Covalent Organic Frameworks With Boosted Photocatalytic Activity</title>
-<link>https://onlinelibrary.wiley.com/doi/10.1002/anie.2363144?af=R</link>
-<guid>10.1002/anie.2363144</guid>
-<pubDate>Mon, 07 Dec 2026 04:01:55 -0800</pubDate>
-<description>&lt;!-- publisher-bridge-image:start --&gt;&lt;p&gt;&lt;a href="https://onlinelibrary.wiley.com/doi/10.1002/anie.2363144?af=R"&gt;&lt;img src="https://onlinelibrary.wiley.com/cms/asset/30562875-b244-4e46-85de-fa06f417e4a6/anie75612-gra-0001-m.png" alt="Graphical abstract" style="max-width:100%;height:auto;" /&gt;&lt;/a&gt;&lt;/p&gt;&lt;!-- publisher-bridge-image:end --&gt;
-&lt;p&gt;We disclose that the extended π-electronic effects of rigid knot and linker units strengthen interlayer π–π interactions, thereby prolonging the kinetics of interlayer charge separation and transfer. This enhanced electronic coupling results in a substantially larger interlayer charge transfer amount and integral and, consequently, superior photocatalytic hydrogen evolution activity.
-
-&lt;/p&gt;
-&lt;br/&gt;
-&lt;h2&gt;ABSTRACT&lt;/h2&gt;
-&lt;p&gt;Understanding interlayer charge transfer is central to the rational design of two-dimensional (2D) covalent organic frameworks (COFs) for high-performance photocatalysis. Herein, we successfully modulate the interlayer charge transfer in donor–imine–donor type COFs by regulating the π-electronic character of knots and linkers. We demonstrate that the rigid pyrene-based knot with profound π-electronic effect promotes efficient interlayer charge transfer, whereas the twisted biphenyl-based counterpart effectively inhibits it combining with experimental and theoretical calculations. Specifically, the pyrene-based units endow enhanced conjugation, improved planarity, and strengthened π–π stacking, giving rise to a substantially larger interlayer charge transfer amount for the fully rigid R–R–COF compared with the twisted T–T–COF. Consequently, R–R–COF achieves a superior H&lt;sub&gt;2&lt;/sub&gt; evolution rate of 80.6 mmol g&lt;sup&gt;−1&lt;/sup&gt; h&lt;sup&gt;−1&lt;/sup&gt;, 89.6 times that of T–T–COF (0.9 mmol g&lt;sup&gt;−1&lt;/sup&gt; h&lt;sup&gt;−1&lt;/sup&gt;) under identical conditions. Additionally, we reveal that topological selectivity correlates closely with the electronic nature of the knot. This work establishes π-electronic effect as a key determinant of both interlayer charge transfer efficiency and photocatalytic activity, and provides a rational design strategy for advanced COF-based photocatalysts.&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
