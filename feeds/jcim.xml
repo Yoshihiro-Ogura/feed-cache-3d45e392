@@ -5,6 +5,278 @@
 <link>https://pubs.acs.org/rss/jcisd8/asap.xml</link>
 <description>J.Chem.Inf.Model. (mirrored feed)</description>
 <item>
+<title>Machine Learning-Enabled
+Identification of Isomers
+from High-Resolution Mass Spectrometry Data with Interpretable Fragment
+Ion Feature</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03626/5493911/Machine-Learning-Enabled-Identification-of-Isomers</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c03626</guid>
+<pubDate>Tue, 15 Dec 2026 03:01:03 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c03626/1/m_ci6c03626_0009.png?Expires=2147483647&amp;amp;Signature=bfoPYDYgS93IqmH5rZbA8~gJ0bPGQvqSsO8pF2emi~J9kpw7eRsw7kgof8iyElaxVD3J26F7efedwDx8uvIBIKC8r31gUVXqjDFgoiWgnqYJ6uVwqZIUYAQNF7hOS0jsXnH2sQ2ck3KBsRNr9Pu4neOm0mgNd6BvK3INmAU866Ld3Tmzbp-mUXfFTuUDLQjKb66suT~FpsTR4aU0xHNWmFie9NW84YF3LdRABEWsf-MR40QtXBiKhr1TzEmPEMyQecIdOheaNmqHK1OVV10P1D7BgnAo-xRT47GovbeqOUVeAKYnkyFCb9FPAUytBSK7tJvi~ocEVG440P57thD89w__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Machine Learning-Enabled
+Identification of Isomers
+from High-Resolution Mass Spectrometry Data with Interpretable Fragment
+Ion Feature" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;The identification of isomers remains a persistent challenge
+in
+forensic analysis, particularly under the increasing demand for rapid
+drug screening. Conventional approaches rely on chromatographic separation
+coupled with mass spectrometry, which often require extensive method
+development and limit analytical throughput. Here, we present a machine
+learning (ML)-assisted workflow for isomer discrimination based solely
+on high-resolution mass spectrometry (HRMS) data. Four representative
+isomer pairs, ephedrine/pseudoephedrine, butyrylfentanyl/isobutyrylfentanyl, &lt;span style="font-style:italic;"&gt;R&lt;/span&gt;/&lt;span style="font-style:italic;"&gt;S&lt;/span&gt;-metomidate, and butonitazene/&lt;span style="font-style:italic;"&gt;sec&lt;/span&gt;-butonitazene, were systematically investigated using
+five ML models in combination with three feature selection strategies.
+Among these, eXtreme Gradient Boosting (XGBoost) and logistic regression
+with elastic net regularization (LR-ElasticNet), coupled with genetic
+algorithm (GA)-based feature selection, demonstrated superior classification
+performance and generalizability. To enhance interpretability, SHapley
+Additive exPlanations (SHAP) analysis was employed to identify key
+fragment ions driving classification, revealing distinct feature utilization
+patterns across different isomer types. The proposed workflow enables
+isomer discrimination based on MS&lt;sup&gt;2&lt;/sup&gt; fragmentation patterns
+without relying on chromatographic retention time differences. Validation
+using spiked and authentic samples confirmed its practical applicability,
+achieving accurate identification of &lt;span style="font-style:italic;"&gt;R&lt;/span&gt;-metomidate
+in e-liquid samples and pseudoephedrine in wastewater samples. This
+study establishes an interpretable analytical framework for MS&lt;sup&gt;2&lt;/sup&gt;-based isomer discrimination, highlighting its potential as
+a complementary approach for forensic toxicology applications.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Exploring the Role
+of Ligand-Induced Structural Dynamics
+in Allosteric Regulation of Translation Initiation Factor eIF4E</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03362/5493811/Exploring-the-Role-of-Ligand-Induced-Structural</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c03362</guid>
+<pubDate>Mon, 14 Dec 2026 17:00:40 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c03362/1/m_ci6c03362_0006.png?Expires=2147483647&amp;amp;Signature=BR-IKWQu0SBMILM0HFl4VkBwx-f5~6GEMJOS8-dvKRpToZvYvWNM~AFLPNvRiv7eztOE9HubHPI7RlFZw2N1aOjCBG84v0sBbkb7Lv3-N~HhmfIuA0a5n5DZ5cjlox6UDMd7GGyUW~4MC2SjX~Mc3LP32TDymIJc1p4l62U728vwcHrOFN3ycC2wHOf2H-1wdafwFSGOqx65kuOwJjzN7aRt3wX2ogvNLLy5YuqB-vLjgH1PPh1qr8gO92g7JGpeEWBAo7Q4w~D45GR5fWZGV0LEu7C83IFNZj6X2hqEwWdMGZ7rxsYApasf4mRWRoFVoaPzv5yV~7PmiT~xELKTLA__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Exploring the Role
+of Ligand-Induced Structural Dynamics
+in Allosteric Regulation of Translation Initiation Factor eIF4E" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;The eukaryotic translation initiation factor eIF4E is
+a key regulator
+of cap-dependent translation and an attractive therapeutic target
+in cancer and neurological disorders. Small-molecule inhibitors of
+eIF4E, such as 4EGI-1 and its analogue i4EG-BiP, are known to disrupt
+its interaction with the partner protein eIF4G while promoting association
+with the repressor 4E-binding proteins (4E-BPs). However, structural
+studies have suggested different binding sites for the two ligands,
+leaving the basis of their shared activity unresolved. Here, an integrated
+approach combining advanced free-energy calculations, site-directed
+mutagenesis, and fluorescence binding experiments sheds light on the
+binding mechanism of 4EGI-1 and i4EG-BiP and provides a molecular
+rationale for their common ability to reprogram eIF4E interactions
+with protein partners of opposing function. Our results show that
+both compounds preferentially engage the same region of eIF4E and
+that the ligand-bound conformation is compatible with 4E-BP1 binding
+but unfavorable for eIF4G association. These findings reconcile previous
+seemingly conflicting observations and support a molecular model of
+allosteric regulation of eIF4E, providing the basis for the rational
+design of next-generation therapeutics targeting aberrant protein
+translation.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Data-Efficient
+Construction of Material-Specific Machine-Learning
+Interatomic Potentials from Ab Initio Molecular Dynamics Trajectories</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02807/5493717/Data-Efficient-Construction-of-Material-Specific</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c02807</guid>
+<pubDate>Mon, 14 Dec 2026 14:00:42 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02807/1/m_ci6c02807_0006.svg?Expires=2147483647&amp;amp;Signature=GqQgeG2JFCQ0m9DLhAHDzCz5Y3yHchUbNM1N9q0gJHS-Mm5cjb5aktpXb5bnIkg0jYVdAOcciAR~XcJ~MKlpI7kPVirJe8Qc3fIEgFz9hh-WNoaWW12F18yMgyYOGPzK81LJu4XQN2tT5HKTc8nFoZ2gXIWVgpKn9Yq5kz7MdSFSF7tTKhjHanEVwty0gO4pLsszAHXu4Qg7Eb0o2YctnOY1FSJZtVgz7rkdTVf6bgC37TxVAGhnS7X5naWbGWwPi~R54Ky11DoMxUNW5y783Uh3U-39hEo3ndfc23MkftgG5iMG~qZFrf-2L8kYmSHbE7UqeiHqJUfBa-SnqQ662A__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Data-Efficient
+Construction of Material-Specific Machine-Learning
+Interatomic Potentials from Ab Initio Molecular Dynamics Trajectories" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Large-scale pretrained machine-learning interatomic potentials,
+so-called universal or foundation models, provide an appealing starting
+point for atomistic simulations, but their accuracy for material-specific
+observables often remains limited without additional reference data
+(fine-tuning). Here, we systematically quantify how much first-principles
+data are required to convert universal models into ab initio-accurate
+material-specific potentials, and we ask whether fine-tuning is necessarily
+preferable to training models from scratch. We compare five universal
+MLIP frameworks, &lt;span style="text-transform:lowercase;font-variant:small-caps;"&gt;MACE-MP-0&lt;/span&gt; (small), &lt;span style="text-transform:lowercase;font-variant:small-caps;"&gt;SevenNet-0&lt;/span&gt;, &lt;span style="text-transform:lowercase;font-variant:small-caps;"&gt;GRACE-1L-OAM&lt;/span&gt;, &lt;span style="text-transform:lowercase;font-variant:small-caps;"&gt;MatterSim-v1.0.0–5M,&lt;/span&gt; and &lt;span style="text-transform:lowercase;font-variant:small-caps;"&gt;ORB-v2&lt;/span&gt;, across seven chemically diverse systems incorporating rare and
+reactive events. Fine-tuning on only 10 AIMD-derived configurations
+is for the investigated systems insufficient; 200 configurations succeed
+in favorable cases, but the outcome remains strongly system-dependent.
+By contrast, 2000 AIMD configurations constitute a robust default,
+yielding low force and energy errors and reproducing the investigated
+material-specific observables in most cases. Moderately dense subsampling
+of the AIMD trajectory reduces the required trajectory length 10-fold
+without substantially degrading model quality. Training from scratch
+on the same data sets is competitive with, and often slightly more
+accurate than, naive fine-tuning for &lt;span style="text-transform:lowercase;font-variant:small-caps;"&gt;MACE&lt;/span&gt; and &lt;span style="text-transform:lowercase;font-variant:small-caps;"&gt;SevenNet&lt;/span&gt;, whereas &lt;span style="text-transform:lowercase;font-variant:small-caps;"&gt;GRACE&lt;/span&gt; requires more data in this setting. The
+energy profile for a sulfur-vacancy jump in MoS&lt;sub&gt;2&lt;/sub&gt; demonstrates
+that low trajectory-level errors do not necessarily guarantee a correct
+reaction energy profile, highlighting the need for observable-level
+validation. Finally, we show that averaging independently trained
+models improves predictions in scarce-data regimes at no additional
+first-principles cost. Together, these results provide practical guidelines
+for converting limited AIMD reference data into reliable material-specific
+MLIPs for nanosecond-time-scale simulations at near-DFT accuracy.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Predicting Solubility
+Curves in Solvent Mixtures Using
+Thermodynamic Cycles and Machine Learning</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03244/5493636/Predicting-Solubility-Curves-in-Solvent-Mixtures</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c03244</guid>
+<pubDate>Mon, 14 Dec 2026 13:00:42 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c03244/1/m_ci6c03244_0010.png?Expires=2147483647&amp;amp;Signature=Qgc~vfJnjXQervJMaVkieIj2PqSnhtvyOckowzKiMtEuIzK8EgyR4kc7mWm3KMzdaDFa9q5IMS~POx4hwTT2LLFjLXFCPqP4qdzLH2RN72DIxtOZYfsAKS8JeYwyLA8SDz5NQxVlw78Zbd~q5x0E~lrp3yoGG3YxO~-ltXOiyiE-kdtYPNf-YBD7BXTAOJbfTcb5LU6YHw6sI7MOU7YY16QDsN1lPCwGAx9lV5fLqFJI77FmrMisMP4eVjdHKC6R87O7nEhO~65sIeO2joCC6Vs9OmQRj6xUJWUdl~VphfaaYZpFMUvef926YVnDKwqyAvTq3vdSBhcC3btpfPz6Zw__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Predicting Solubility
+Curves in Solvent Mixtures Using
+Thermodynamic Cycles and Machine Learning" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Predicting the solubility
+of neutral organic compounds in solvent
+mixtures is crucial for solvent screening in chemical and pharmaceutical
+applications, yet machine learning approaches remain largely limited
+to single-solvent systems. In this work, we extend two thermodynamics-informed
+machine learning models, SolProp and FusionCycle, to solvent mixtures
+and evaluate them on 125 952 experimental solubility data points
+in binary mixtures, where both achieve mean absolute errors below
+1 log unit without being trained on solubility data in mixtures. We
+further compare them with models trained directly on solubility data,
+using held-out and segmented test sets. When such data are available,
+the directly trained models perform on par with or better than the
+thermodynamics-informed models, and pretraining graph-based models
+on COSMO-RS data further improves their accuracy. The two approaches
+thus have complementary strengths. Thermodynamics-informed models
+provide useful predictions without solubility data in mixtures and
+give access to interpretable intermediate properties, whereas directly
+trained models are highly competitive when mixture data are available.
+The thermodynamics-informed models also achieve errors similar to
+those of modified UNIFAC 1.0 and 2.0, although the applicability of
+modified UNIFAC is limited by the availability of group assignments.
+Beyond aggregate metrics, we analyze the predicted solubility curves
+and show that, for all models, most of the error arises from a constant
+offset of each curve rather than from its composition dependence,
+whereas cosolvency remains difficult to predict.&lt;/span&gt;</description>
+</item>
+<item>
+<title>SPKB: A Manually
+Curated Knowledge Base of Signal
+Peptide Structure and Activity</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03548/5493631/SPKB-A-Manually-Curated-Knowledge-Base-of-Signal</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c03548</guid>
+<pubDate>Mon, 14 Dec 2026 13:00:42 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c03548/1/m_ci6c03548_0005.png?Expires=2147483647&amp;amp;Signature=RlmKErGaNIQg8iWq01KcbEAhBhXFwxXCbudm1eZuCgNS5boD2QyV33UHEc1BF5gZps1GQ8zZV-0zAc7M8qjwiF7it5qsUSi4jPF-F~FC3gisdv6G40gXbGHmI9IxmDSB77PMgiB1HES0nIEl6F4-s5Bt~Eh4ZwDU5PaW4JhPKkbFE8zzcpiu9hcRLcRYStsIHV8zjNNwpJ5h32tFbUKeAvXZSLhxL4bn7Icy7FIac-uvh6tBgauOk4-NkDDDbV0mNGFH0U5Miswyfo31nd1QJlufzUyzUWt4-E4kbsUI1jgBPnT55fO667w2Dr2hdpmR2bUQ~rTfZ4OhU9V--yO9oQ__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="SPKB: A Manually
+Curated Knowledge Base of Signal
+Peptide Structure and Activity" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Signal peptides are central to protein secretion engineering,
+but
+relevant sequences and annotations are dispersed across journal articles,
+patent documents and UniProt, with secretion-related results reported
+for a subset. We developed SPKB, an open-access knowledge base containing
+45,020 source-linked records representing 37,833 distinct signal peptide
+sequences, including 5,191 records curated from 3,053 research articles,
+2,065 records curated from 149 patent documents and 37,764 imported
+reviewed UniProt records. Of these, 5,798 records (12.9%) have experimental
+support. SPKB integrates source provenance, evidence labels, biological
+annotations, physicochemical descriptors, isolated-peptide AlphaFold
+3 models, BLAST sequence search, Foldseek structural-similarity browsing
+and source-specific secretion-related descriptions for 905 records
+(2.01%), with links to their original experimental context; all data
+can be downloaded, and SPKB is freely accessible at http://spkb.duanlab.ac/.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Correction to “Biophysical
+Modeling Elucidates
+Mechanistic Principles for Rational Molecular Glue Design”</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c04180/5493469/Correction-to-Biophysical-Modeling-Elucidates</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c04180</guid>
+<pubDate>Mon, 14 Dec 2026 12:00:42 GMT</pubDate>
+<description>&lt;span class="paragraphSection"&gt;AstraZeneca10.13039/100004325NA&lt;/span&gt;</description>
+</item>
+<item>
+<title>Learning RNA Structural
+Primitives for 3D Modeling
+amid Structure Scarcity</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03213/5493422/Learning-RNA-Structural-Primitives-for-3D-Modeling</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c03213</guid>
+<pubDate>Mon, 14 Dec 2026 11:00:38 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c03213/1/m_ci6c03213_0006.png?Expires=2147483647&amp;amp;Signature=yy2chDBPf~YUweRkieOBM850QRJUYaamHhUYebntVNweKHxy4enDW5t1q-2-ez-GNjUK4L5v42w6pw~LHFo9EOFuKNDaZzMxm5lev6jzT8dpq3G1QeDbPWhOLnrZY5~bFeR3v8n8P-Jvgx06klasorqz3npYos-eL32R0CtkO~uUWrQWmDAEaNwQNJfo~tX3QplMk4F3xOdfIJyJOKvn6dxUP9-if4PpDhj2gLeJdsY6OFOYmZnUSVhvGlxLNABpqql63d2jbWo468~Z5Op3L7-ntJ24GqZvoxCGno5UGGVxOHtJR21NqKe9RvSsgOz036Y3K~h6pYcAXs1y~~pDyQ__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Learning RNA Structural
+Primitives for 3D Modeling
+amid Structure Scarcity" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Accurate modeling of RNA three-dimensional (3D) structures
+remains
+challenging: end-to-end approaches are constrained by the scarcity
+of full-length structures, whereas template-assembly approaches are
+limited by incomplete template coverage. Here, we address the coverage
+bottleneck by applying deep learning at the motif level to expand
+a reusable 3D template library. Rather than directly predicting a
+complete RNA fold, the model generates templates for motifs extracted
+from large secondary-structure resources. For a target RNA, its secondary
+structure is decomposed into motifs, candidate templates are retrieved
+from experimental and predicted libraries using sequence-similarity
+thresholds, and a global structure is assembled. Templates are generated
+on demand for motifs without suitable matches, and optional refinement
+addresses challenging topologies. On a benchmark of 53 nonredundant
+RNAs, the resulting workflow improves global structure prediction
+accuracy while remaining computationally efficient on a CPU. These
+results suggest that scalable template-library expansion can turn
+template assembly into a practical alternative to data-hungry end-to-end
+regression.&lt;/span&gt;</description>
+</item>
+<item>
+<title>GPU-Accelerated
+Hartree–Fock QM/MM Molecular
+Dynamics with QUICK through the MiMiC Framework</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03618/5493369/GPU-Accelerated-Hartree-Fock-QM-MM-Molecular</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c03618</guid>
+<pubDate>Mon, 14 Dec 2026 09:00:43 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c03618/1/m_ci6c03618_0008.png?Expires=2147483647&amp;amp;Signature=Ck1K6qve5H7e4nFGAF0qep~mK8FtHU75k-YtqxPAX75emUGOogHqhDb9TkkXgjUwxov44QvR7dNXWhUyQvr-g7Sa62OD-Tusg~-R1BnAvF6O~S-laSVvgmXFGu2aVkN018dxvPcHYhsTTSwM0BEeV59B-OJBc14gXG1zgn1p4nhrfVYIYtnUw7suMTKOMB7M1JA~YTI4aLadb2act21kj0igaHbxIotBiptmLbVNlIpvX5KawJPJgDFvlLrlCRR2LmE74IRkfdrJqc7eojPh1IzcNj--dAR5nT9y1COF1ZJSjecVidtCy~An9ac9OjdBYmgZvgUs8HxSrNAGv2xhMw__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="GPU-Accelerated
+Hartree–Fock QM/MM Molecular
+Dynamics with QUICK through the MiMiC Framework" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;MiMiC
+is a flexible framework for high-performance multiscale
+molecular
+dynamics (MD) simulations, with a particular focus on hybrid quantum
+mechanics/molecular mechanics (QM/MM) models. In this work, we add
+to MiMiC the open-source, GPU-accelerated quantum chemistry program
+QUICK, as a further QM client for wave function-based methods. The
+implementation currently supports Hartree–Fock calculations
+and, as in the existing QUICK interface with Amber, uses an electrostatic
+embedding scheme with a hard cutoff. We validate our implementation
+against the original QUICK/Amber interface in QM/MM MD simulations,
+using GROMACS as the MM client, of two systems in explicit water:
+a single &lt;span style="font-style:italic;"&gt;N&lt;/span&gt;-methylacetamide molecule and the photoactive
+yellow protein. Our benchmarks show that the new interface retains
+the GPU-accelerated efficiency of QUICK, while giving access to the
+flexibility of the MiMiC framework, in which QUICK can be combined
+with the MM programs and force fields available in MiMiC.&lt;/span&gt;</description>
+</item>
+<item>
+<title>A Traceable Workflow Using a Protein Language Model
+for Prospective Antimicrobial Peptide Optimization and Mechanistic
+Characterization</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03318/5493360/A-Traceable-Workflow-Using-a-Protein-Language</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c03318</guid>
+<pubDate>Mon, 14 Dec 2026 09:00:43 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c03318/1/m_ci6c03318_0010.png?Expires=2147483647&amp;amp;Signature=tI62LSqRw92sU5XOKb-nNoe0aqtsHT4XirvpHuY8SJAw6rdJ7cf9uuCIzfTkU11lboutgcbrc~JL0HuNIozajWR4JFvgCFMLpyiie4N8v3NvIrP3bxz2tvAq9pWQzf7PJACzzLcgE1hzqsSd3eN3nbwgy5SzZsZr~c8WxmPKpaTWgD9fcms3OKBnvEWI0GMk56Z~WLrGisW3I1o5tkhM5EK8~qDvWBeuMn2B6L3FQD2NiPW0dU7x51-xFIMJprZuZtgesNomAhzShmQICBr~J5xPCa0gCVUL0qiZq3IDfRkUAyIeXSEaQOm3eOn~foPTyfvhve1yr-~uu3C49gcoCQ__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="A Traceable Workflow Using a Protein Language Model
+for Prospective Antimicrobial Peptide Optimization and Mechanistic
+Characterization" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Generating antimicrobial peptide
+(AMP)-like sequences is increasingly
+tractable, but prospectively converting inactive or weakly active
+starting sequences into experimentally active peptides through interpretable
+optimization remains challenging. Here, we establish a prospective,
+mechanism-aware peptide optimization framework that integrates quantitative
+activity prediction, biophysically constrained sequence evolution,
+mechanism prediction and experimental validation. For the 654 held-out
+AMPs with measurement-derived minimum inhibitory concentration (MIC)
+targets, the ESM-2 ensemble achieved a Pearson correlation of 0.449
+between predicted and reference log&lt;sub&gt;10&lt;/sub&gt; MIC. The correlation
+was 0.900 on the full test set of 1,309 peptides, which included 655
+non-AMPs each assigned a fixed MIC of 8,192 μM. The model then
+provided a continuous fitness signal for a beam search that introduced
+traceable, stepwise amino-acid substitutions under physicochemical
+constraints. Seven of nine synthesized candidates inhibited at least
+one tested bacterial strain, two exhibited broad-spectrum activity,
+and model-guided substitutions restored antibacterial activity to
+an inactive natural peptide scaffold. A multilabel mechanism model
+trained on a curated, cluster-aware dataset achieved a microaveraged
+ROC-AUC of 0.950 and micro-AUPRC of 0.941 on an independent test set.
+Sequence analyses identified aromatic enrichment and lineage-dependent
+changes in cationicity, while structure predictions generated testable
+conformational hypotheses. In &lt;span style="font-style:italic;"&gt;Aeromonas veronii&lt;/span&gt;, electron microscopy and NPN- and PI-uptake assays supported disruption
+of both the outer and cytoplasmic membranes, whereas gel retardation
+demonstrated concentration-dependent genomic DNA binding in vitro,
+consistent with the predicted dual-action mechanism. Preliminary qualitative
+safety assessments showed no visible hemolytic halos on sheep-blood
+agar and no overt morphological damage to HEK293T cells exposed to
+the lead peptides at 300 μg mL&lt;sup&gt;–1&lt;/sup&gt; for 12 h.
+Together, these results move protein-language-model-guided AMP discovery
+beyond static sequence scoring toward a prospective and experimentally
+accountable design–evolve–test–explain workflow.&lt;/span&gt;</description>
+</item>
+<item>
 <title>Local Frustration
 Modulates the Folding Dynamics of
 a Repeat Protein</title>
@@ -4814,323 +5086,6 @@ estimated number of new molecules that must be screened before Delta-ML
 recovers the cost of generating its training data falls from about
 19,400 to 5,100. The model reproduces a harmonic computational target,
 not experimental or anharmonic spectra.&lt;/span&gt;</description>
-</item>
-<item>
-<title>An Informatics
-Approach to Recommender Systems for
-PFAS Molecule Replacement</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02203/5460565/An-Informatics-Approach-to-Recommender-Systems-for</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c02203</guid>
-<pubDate>Thu, 29 Oct 2026 06:01:15 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02203/1/m_ci6c02203_0009.png?Expires=2147483647&amp;amp;Signature=ZOtCsIg~aM~Zvp9bE2ph7SrSBQ71Y~u1MWpsSFnYcSwdeD72X30F-SRJmQ3EnRBZh1vdTL~G3zrFa1Q2h0u0ZH3kyy3uoY4UzrxcvF2jvAXaUakyg7PUNYYVrKGI2x9vs8HEw5xbEZ-~hw8iYCyzNY4Ey346Ovxs0Zq6qS8UqhusWa34q0k6hysxInDyDQ0muzYla8HLSQrnamhGY6Y~ynO-Y1IBsiM5abL4P3D16tmsiddkzDD47no1-xMX5EG7Om1Fj1dyMRwxbSToKYxdH5R6p7Ir0Xzfgbj9VUztH-qgs4K90uMZBhyRkEpMq7dyh4hI4Ei5E7Nq2-42l5Be5g__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="An Informatics
-Approach to Recommender Systems for
-PFAS Molecule Replacement" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Per- and polyfluoroalkyl substances (PFAS) are persistent
-environmental
-contaminants used across an enormous range of industrial and consumer
-applications, and identifying safe, nonfluorinated replacements remains
-a slow, largely trial-and-error process. In this work, we construct
-a recommender engine for suggesting PFAS alternative chemistries based
-on past replacements. We present a data-driven recommender framework
-that learns molecular substitution relationships from experimentally
-documented PFAS-to-non-PFAS pairings, and we demonstrate its viability
-through two case studies. In the first, a recommender approach grounded
-in known substitution chemistry and validated by first-principles
-physics is shown to accelerate the identification of over 500 potential
-nonregrettable PFAS alternatives across diverse application domains.
-In the second, we consider substitutions with silicone molecules,
-performing ab initio calculations on 95 unique PFAS molecules that
-have been replaced by silicones and 12 unique silicone molecules that
-have served as replacements, and we then use our recommender engine
-to identify chemistries that are prime candidates for replacement.
-Together, these results demonstrate that a data-driven recommender
-approach can meaningfully navigate the vast space of possible PFAS
-replacements and surface chemically plausible, synthesizable candidates
-for experimental evaluation.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Machine Learning
-Predictions of Experimental Mössbauer
-Properties of Fe-Containing Molecular Complexes and Protein Models</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02183/5460523/Machine-Learning-Predictions-of-Experimental-Mo</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c02183</guid>
-<pubDate>Thu, 29 Oct 2026 03:00:58 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02183/1/m_ci6c02183_0007.png?Expires=2147483647&amp;amp;Signature=AiFBdLWKWImZO1yrCpXcgtEAlZM~OVKzAWOItgs81b0UsBHcFV0fYfw40cHu5Mlt7O8J4Mnyu4TYCX333nf3nau3yTmTE5TXm5SKjRd21rTb7XEyFpg29147Or6r5WUeFfz8u4gltlGrJ7kDxqYtzAlNBam2kQv1zNboR-iid0hCKNqDML7UCaA8k4Tvgd0kWUW9J1dlhOgOvZ1FUsVHsogw7vSRdl9CGVwok2gu5qaKZJNxRLVln4~xxJEzphsSC2chWyPY~cpuY-KVAHnQ35ONPD~khD9QtIe7RjC2OlCTS~vtXJHwYML2Z2HjZAKgqFJnFfkU3-Vr05kaPjHE~w__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Machine Learning
-Predictions of Experimental Mössbauer
-Properties of Fe-Containing Molecular Complexes and Protein Models" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Mössbauer spectroscopy is among the best techniques
-for
-probing molecular structures of iron complexes and proteins. Extracting
-structural insights from experimental spectra often necessitates accurate
-DFT predictions of isomer shift (IS) and quadrupole splitting (QS)
-parameters. However, substantial computational cost and sensitivity
-to the choice of functional and basis set limit their utility for
-high-throughput structural screening. To address this gap, various
-traditional machine learning (ML) and deep learning (DL) models were
-investigated, using a curated experimental data set of 522 diverse
-compounds. After engineering models and descriptors, the DL model
-Chemprop has the highest coefficient of determination (&lt;span style="font-style:italic;"&gt;R&lt;/span&gt;&lt;sup&gt;2&lt;/sup&gt;) for the test data set (0.92 for IS; 0.73 for QS), with &lt;span style="font-style:italic;"&gt;R&lt;/span&gt;&lt;sup&gt;2&lt;/sup&gt; = 0.98/0.91 for IS/QS in the overall data
-set. Validation of this model corroborates its high, close-to-DFT
-accuracy for IS predictions, and also shows a significant improvement
-room for QS predictions. Its predictions of several iron sites in
-both heme and nonheme proteins and both first- and second-coordination
-sphere models with challenging and/or unique novel structural features
-replicated previous DFT structural predictions that are in excellent
-agreement with experiment, which is a significant application given
-that no protein data was used to train the ML model. This approach
-achieved a 218-fold reduction in computational time compared to DFT
-calculations with same geometries. Results from this first ML work
-on Mössbauer data of molecular iron complexes will facilitate
-rapid structural screening previously impractical for large sets of
-iron complexes and iron-protein binding site structures.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Benchmarking and
-Experimental Validation of Machine
-Learning Strategies for Enzyme Engineering</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c01200/5460312/Benchmarking-and-Experimental-Validation-of</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c01200</guid>
-<pubDate>Wed, 28 Oct 2026 15:01:11 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c01200/1/m_ci6c01200_0007.png?Expires=2147483647&amp;amp;Signature=EBOtTNiGFp~4siP5dlrCq4n7mhJSAE78YG8HBDhfbetgi7zkL~ri3q~ouwtuN0MmZWD1TdNUKXlSgMtVEYf3MboBG3HfOetN3yQPiGIoLvjfQO~rMrjEx9eeS27MebQAADjiddYCd881sp2rf0MehgcRsFCB~G87h8o~U4uXsldDKBII14EsFGuCbZdqRsaX2eQdKUNTCaJpPlwJO20R2OpshB-oL--Ecz5fckxC0rBKygImgU8PsRaZ0zB~S0w5VGhhyfpepIx5P73hifsCqi82HnIjoKmqdChXunk9hIkA27DKGmwttq9omPtp9gsJVQwH3wh3Ph-d-v~CIrbk2Q__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Benchmarking and
-Experimental Validation of Machine
-Learning Strategies for Enzyme Engineering" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Enzyme-directed evolution increasingly relies on computational
-tools to prioritize mutations, yet their practical value is difficult
-to assess because kinetic data are often aggregated across heterogeneous
-assay conditions, inflating apparent generalization. Here we introduce
-EnzyArena, a curated benchmark in which kinetic parameters (&lt;span style="font-style:italic;"&gt;kcat&lt;/span&gt;, &lt;span style="font-style:italic;"&gt;Km,&lt;/span&gt; or &lt;span style="font-style:italic;"&gt;kcat&lt;/span&gt;/&lt;span style="font-style:italic;"&gt;Km&lt;/span&gt;) are grouped by experimental campaign and measured under
-matched conditions, thereby minimizing confounders such as pH, temperature,
-reaction, and batch. Using EnzyArena, we systematically evaluate 20
-models spanning four widely used strategies for guiding enzyme evolution:
-protein–ligand binding affinity prediction, protein stability
-prediction, zero-shot fitness prediction and enzyme kinetic parameters
-prediction. Across subsets derived from public databases and 25 literature-derived
-mutagenesis data sets, most models exhibit weak, fragile, or inconsistent
-correlation with measured functional outcomes. Kinetic-parameter predictors
-perform strongly on database-derived subsets but lose their advantage
-on literature-derived mutagenesis data sets, whereas zero-shot predictors
-show more consistent generalization. A simple consensus of multiple
-zero-shot models further improves the precision of identifying beneficial
-mutants in retrospective analyses. We prospectively validated these
-findings in a wet-lab campaign (150 mutants) comparing random mutants,
-UniKP-prioritized mutants, and ESM-1v-prioritized mutants (representing
-supervised kinetic parameters prediction and zero-shot fitness prediction,
-respectively), where ESM-1v achieved the highest utility and UniKP
-underperformed the random baseline. Together, this study establishes
-realistic baselines for computational mutant prioritization and indicates
-that zero-shot strategies provide the most consistent, although still
-modest, performance among the approaches evaluated.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Modeling the Soil
-Dissipation Kinetics of Small Molecules</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c01812/5459970/Modeling-the-Soil-Dissipation-Kinetics-of-Small</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c01812</guid>
-<pubDate>Wed, 28 Oct 2026 12:01:14 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c01812/1/m_ci6c01812_0012.png?Expires=2147483647&amp;amp;Signature=lvPbbM2QJ24HTHZ3JFqSw1KMsXr1ywN1RDAtCacu--oI0ISsP6-pzHlubMA9p0zQhQeETbjRH-mw72d0Ip~u~VySLCuahp8VEevK1F5lFKjP9ngnV4LjCCNcZ6E4PeG5ODsU8VXs846oBgVVKnzXUyewQ2FpBU4-9iiOoakIClili~p78Of3Y-UnVn6Td5bSRP4MwuEP90xVmZuXSmXiVi19KglQh9qgoK4T05WkaNrtS3h8vjfDtB13dvmqA0OmpI3KD3QftoDqRjrNkbpmCDtQCJOC5NV8PK50BUI38f9hQY3GxJE-UdoTGZzO3GXYPlv~PE1-big9NwhhzB6VPQ__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Modeling the Soil
-Dissipation Kinetics of Small Molecules" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Understanding the
-metabolic fate of small molecules is
-central
-to risk assessment and the rational design of plant protection products,
-pharmaceuticals, cosmetics, and food additives. In environmental systems,
-dissipation is governed by kinetic processes operating across soil,
-water, and other compartments. For chemicals released into the environment,
-especially active ingredients of plant protection products, assessing
-soil persistence is an essential regulatory requirement. The ability
-to predict soil persistence, ideally in advance of commissioning experiments,
-is highly valuable for identifying novel active ingredients for plant
-protection products. Here, we introduce machine learning models that
-predict the full time course of small-molecule dissipation in soil.
-These models are explicitly constrained by mechanistic assumptions
-encoded as ordinary differential equations (ODEs). By design, this
-physics-constrained parametrization enforces physical plausibility.
-To the best of our knowledge, our models are the first to predict
-soil dissipation kinetics from molecular structures using a constrained
-time course framework. We found that this framework almost always
-outperformed a conventional QSAR approach of predicting prefitted
-kinetic parameters. We further investigated the incorporation of soil
-metadata, i.e., predefined and experimentally measured soil parameters,
-into the model, with mixed results. Our framework supports screening
-and design decisions by linking molecular properties and soil metadata
-to predicted environmental lifetimes and dissipation profiles.&lt;/span&gt;</description>
-</item>
-<item>
-<title>QRxVision: Multimodal
-QR Encoding and Computer Vision
-for Domain-Specific Drug Discovery</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c01321/5459575/QRxVision-Multimodal-QR-Encoding-and-Computer</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c01321</guid>
-<pubDate>Wed, 28 Oct 2026 05:01:43 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c01321/1/m_ci6c01321_0012.png?Expires=2147483647&amp;amp;Signature=AbiAhjVHjgpUI58A2Yy6~lxdR0kELivTIu8wiGc-3SGZoCCUE5ZV1aSDeTfpz7jhj1~PxN~RHgp0P6PTO-b8XSAAxNMWf2BjKsKqGQOZyLjn9C7cxdQ99yzMHqemVhA-nSJiieHknjQISLXWUceONAUY0yQczPqD~o-awFQRk4jwQgQZCnGdKX18Oelx0n5dh-7lkut-iBOLLvIFHII24o4kCGIzaKJefcH5FiII5EDhM9gpzmGNHYYgHMg1vsypV8qE-6LutmvsAKSEXkkE55x9V5iKW16VeDPPGpQrnfJvrJ7QqgPgDln5I4-Pd-3TqSe~bVwdSB8joXkBQude8g__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="QRxVision: Multimodal
-QR Encoding and Computer Vision
-for Domain-Specific Drug Discovery" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Computational approaches applied to the drug discovery
-pipeline
-are invaluable because of their overall speed or time to solution,
-sustainability, accessibility combined with ever improving accuracy.
-Furthermore, the high-throughput virtual screening supports practical
-sampling of the vast chemical space for target-relevant bioactive
-compounds that can be experimentally validated further downstream
-in the drug development process. The current paradigm being practiced
-in computer-aided drug screening strategies centers around structure-based
-and ligand-based approaches supported by a range of computational
-tools including de novo design, molecular dynamics-based approaches,
-and machine learning (ML). Overall, the latter approach has shown
-great promise generating models of high computational speed coupled
-with good accuracy. In this work, we developed QRxVision, a domain-specific
-multimodal ML model explicitly optimized for kinase target assignment
-using similarity-based profile matching and retrieval. QRxVision utilizes
-image vision from a pretrained VGG16 (Visual Geometry Group–16)
-model for deep spatial feature extraction and cosine similarity calculation.
-By encoding drug multimodality-associated parameters (MAP) into standardized
-QR code images, QRxVision can evaluate the similarity between test
-and reference compounds. Drug targets can then be assigned via transitive
-profile matching. Validation using kinase inhibitors shows that QRxVision
-is 71% successful at assigning viable small molecules within the Top-5
-predictions (&lt;span style="font-style:italic;"&gt;p&lt;/span&gt;-value &amp;lt; 0.05). Overall, we believe
-that with the appropriate algorithmic modifications and domain retargeting,
-the QRxVision framework can be applied to other target assignment
-tasks.&lt;/span&gt;</description>
-</item>
-<item>
-<title>C-MAGE: Automated Extraction and Organization
-Engine for Molecular Representations in Chemical Documents</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02975/5459556/C-MAGE-Automated-Extraction-and-Organization</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c02975</guid>
-<pubDate>Wed, 28 Oct 2026 03:01:18 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02975/1/m_ci6c02975_0004.png?Expires=2147483647&amp;amp;Signature=0rLzSISlq3HUdVo7QpNQZhfCQG1JRUCrHDyK6W~yvjgMdfXJKcBETEOu5u4ad88HdNq6-StGQgLDXK5Qxw14lx-OW~abG5yOO5dFf~AlP7pTo7GsAEOdNUQkpA2ZIDXOENiKCryJsmGL6pBbI2h96mtfm2SykBOTSKC-6nU9KBp5MunrmBGyl2X1Xb~Rkd0kRgREfzk2-1kgDV9cBWXJ-KcYmQBGqqIB5m9eNb3n-4KtrmuiYGbF1sM-YG1sy5ZIoPeipsytgRrWTmS~NyoX~TqA8Fg9or2ptFY0iDNrzxWhiRg9WOW6CGrjghuuQ242tmt0A0tEi7Y93D~NJdEEtw__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="C-MAGE: Automated Extraction and Organization
-Engine for Molecular Representations in Chemical Documents" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;To exploit the data
-present in chemical literature for AI applications
-in chemistry, an expanded and reliable extraction pipeline is needed.
-AI-ready chemical databases broaden chemical space coverage and provide
-benchmarking and training sets for machine learning model development
-to drive innovation within the field. To curate data from chemical
-documents, a multimodal approach is needed. C-MAGE is an open-source
-molecule extraction engine that processes figures and tables in PDF
-files to provide machine-readable molecule data sets of the structures
-as CXSMILES strings, an encompassing representation that evades heuristic
-translation of superatoms to SMILES subunits. This led to a 7.1% increase
-in accurate molecular representations generated. All data extracted
-undergo confidence-based sorting to ensure high precision (77.6%)
-in data set collection and remove the need for manually sorting data
-point validity. Both the CXSMILES and their confidence values are
-reproducible and are generated efficiently (1.7 s per molecule). C-MAGE’s
-use is demonstrated by the generation of an annotated data set containing
-1454 CXSMILES strings from 38 chemical documents. C-MAGE thus enables
-large-scale information extraction of chemical structures in a consistent
-and reproducible pipeline, complementing the more common text extractions.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Antimicrobial Peptide Databases and Prediction Tools:
-Toward a Standard Evaluation Framework</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02141/5459546/Antimicrobial-Peptide-Databases-and-Prediction</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c02141</guid>
-<pubDate>Wed, 28 Oct 2026 02:01:24 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02141/1/m_ci6c02141_0008.png?Expires=2147483647&amp;amp;Signature=gRA3pNIVGH2Xm-TBe0APKI-5f8dhGGu8uVkwrOiWiyevSpNJWztqs5JJJJOgfoJwV~syq6AFHvIaJcleacHXbMpyqIjkuP~3IOtITUWAqnD1btEhyYtN1uQ6agvoBWvDarEqQav80lrkKXGeFjJrX2lUe83OSuMlm9kOS382QHp8Da-uDAnIUPu7w7RElhVaKkfO0w6I5JfPUK4w5nxotw7GR1VgXYKvbP5DWDXdnyJVmkhzWmcjrH7myD6d~Gq7XNeQdml8KIgYAjwsuX-4zm2Xug~ZDhZkL4W3rl7u~8TLWJ8I3xGvSGyznyKmFXlXYtzbid9CQNBywdUtsrmQcg__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Antimicrobial Peptide Databases and Prediction Tools:
-Toward a Standard Evaluation Framework" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Antimicrobial resistance
-(AMR) has a profound impact on animal
-and human health and is associated with substantial morbidity, mortality,
-and public health costs. There is a clear need to develop novel, effective
-antibiotic agents, which can overcome the current AMR crisis. Antimicrobial
-peptides (AMPs) may offer such a solution and have attracted growing
-attention for their potential to combat AMR. In parallel, the growing
-availability of peptide sequences in public databases has stimulated
-the development of numerous machine learning and deep learning tools
-to predict antimicrobial activity computationally. However, it remains
-unclear how reliably these tools can be compared, as existing studies
-often rely on heterogeneous data sets and inconsistent evaluation
-protocols that may lead to data leakage and inflated performance estimates.
-This raises a central question: what evaluation criteria and benchmark
-resources are needed to enable fair, reproducible, and biologically
-meaningful assessment of AMP prediction tools? We address this question
-by focusing specifically on antibacterial peptides (ABPs). We first
-provide an overview of AMP databases relevant to antibacterial activity
-and compare their content, redundancy, and experimental metadata.
-We then critically assess existing computational tools for ABP prediction,
-highlighting key limitations related to data set construction, affinity
-to certain sequences, data leakage, and inconsistent performance reporting.
-Based on these limitations, we propose a reference evaluation framework
-designed to improve comparability, reproducibility, and practical
-utility in ABP prediction. Finally, we provide targeted recommendations
-for AMP databases and future tool development to support more robust
-progress in the computational discovery of ABPs.&lt;/span&gt;</description>
-</item>
-<item>
-<title>LESS-PseU: A Language
-Model-Enhanced Semistacking
-Framework for RNA Pseudouridine Site Prediction</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02817/5459538/LESS-PseU-A-Language-Model-Enhanced-Semistacking</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c02817</guid>
-<pubDate>Wed, 28 Oct 2026 01:01:31 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02817/1/m_ci6c02817_0008.svg?Expires=2147483647&amp;amp;Signature=3KZk7OJOJ7Z7N8aB8f7SO9h80sk2mCJP02OqUXx4EPpbpTdUGzm7oobf1H6d2QY8sBDVwZTrzeRXdZi5TsZIsqWuU2jq07HhXS8hEdmcV3ITS1NhsGTUZz~rGDosg6vmxtGuVQAtJ9WdPVYG8PJDyeHPPgca2fBdm58zmvDN~XYActTyMZW7Kfma-YOzaKn6UOCP9ENJs6VBJyeVnvId0SerKQlI9vGJ5AdXUby2XHaWw~7qV-HGUtLnG6RR3QSCkSo~X1N4KpSNAUb2I5hIpbDUTw~9A-wha1iIpmXqTxonHWKWnM3Ubma9LFSuQBbFVODZyFZ1MX2EaNYvCSUy2A__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="LESS-PseU: A Language
-Model-Enhanced Semistacking
-Framework for RNA Pseudouridine Site Prediction" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Accurate prediction of RNA pseudouridine (Ψ) sites
-remains
-challenging because existing models often struggle to integrate interpretable
-handcrafted features with high-dimensional contextual representations
-from pretrained genomic language models. To address this issue, we
-propose LESS-PseU, a language model-enhanced semistacking framework
-that fuses the predicted probability features of primary learners
-with DNABERT2 embeddings for multiple species Ψ site prediction.
-Specifically, we first built three primary learners based on three
-kinds of hand-crafted features, including one-hot, k-mer, and nucleotide
-chemical property features. Instead of training a primary learner
-based on the embeddings extracted from DNABERT2, the embeddings were
-directly concatenated with the predicted probabilities of the three
-primary learners as the input features for a Logistic Regression meta-learner
-for final prediction. Under a leakage-aware cross-validation setting,
-our model was validated on the training sets of three species. Furthermore,
-on independent test sets from human, mouse, and yeast, LESS-PseU achieved
-AUC values of 0.9069, 0.8833, and 0.8820, respectively, which were
-higher than those of the compared models. A Friedman test indicated
-an overall difference (&lt;span style="font-style:italic;"&gt;p&lt;/span&gt; = 0.029). Paired DeLong
-tests further showed that the AUC improvements over Meta-PseU were
-significant for the human and mouse data sets, while those over PseU-ST
-were significant for all three species. Ablation analysis, fusion-strategy
-comparison, and pretrained language-model comparison further demonstrate
-the effectiveness of the proposed framework. Additional evaluations
-on m5C and m7G benchmarks provided preliminary evidence that the framework
-may be applicable to other RNA modification prediction tasks.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Sustainable Design of Deep Eutectic Solvent Viscosity:
-A Structure–Property Machine Learning Framework with Structure-Disjoint
-Validation</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c01153/5459467/Sustainable-Design-of-Deep-Eutectic-Solvent</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c01153</guid>
-<pubDate>Tue, 27 Oct 2026 19:01:07 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c01153/1/m_ci6c01153_0016.png?Expires=2147483647&amp;amp;Signature=Cwh9FEPISohoRnin8dHhOdnMf-xd5739G-kM9Y8XTMI5P3RvEIwtVlC3T8l-LrTJOJqLHlrHXv0Zn-vF2aGRikBLmJgq4rdWm2xrsRQGRPK0VKKbuX5vDIHfS5T5qvlsPjGkZFhbCiFkEkwXNTX5~9wb7edZ4182AtMjwahZh~GLcLiVq3QpufSzdJjvbGT7oJHqpxGtqJN~GLjLpnF7KKWVM79XBSnc9hPQ5hShmOCs3cZQCGCRQ~CT7dK6Oun-~Zdy~8exzZxUfv3F3fImy9klB-DYAnOtjBTulb9ozyrXM58bSUHeFpHHByf8z2NdASLpio0m5Xz7B7ipYVnkpg__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Sustainable Design of Deep Eutectic Solvent Viscosity:
-A Structure–Property Machine Learning Framework with Structure-Disjoint
-Validation" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Deep eutectic solvents
-(DES) have emerged as sustainable alternatives
-to conventional organic solvents, yet their industrial adoption remains
-hindered by limited predictive capability for transport properties,
-particularly viscosity. This work reports a machine learning framework
-for DES viscosity prediction built on 3440 experimental measurements
-spanning 237 systems (85 hydrogen bond acceptors, 86 hydrogen bond
-donors), with viscosities from 1.3 to 85,000 mPa·s over 278–378
-K, in which component identity is defined by canonical isomeric SMILES
-rather than by name and structural assignments have been audited and
-corrected. A hierarchical feature engineering strategy generated 236
-candidate descriptors, reduced to 128 modeling features by removing
-noncomputable, monotonically redundant and collinear terms, with no
-imputation of missing values at any stage. Ten algorithms spanning
-linear, kernel, neural and tree-ensemble families were benchmarked
-under identical tuning and evaluation; support vector regression achieved
-the lowest cross-validated error (R&lt;sup&gt;2&lt;/sup&gt; = 0.974, AARD = 12.2%)
-against 42% for linear models, establishing that nonlinearity accounts
-for two-thirds of the achievable error reduction. The central result
-is a quantified separation between interpolation and extrapolation
-obtained on identical data and a single model: AARD is 13% on a random
-hold-out, 75% for an unseen acceptor under structure-disjoint leave-one-HBA-out
-validation, 129% for an unseen donor, and 145% for an unseen chemical
-family. This 10-fold spread demonstrates that a single reported accuracy
-figure is uninterpretable for DES property models unless the splitting
-protocol is stated. Global SHAP attribution on the final model assigns
-31.4% of total contribution to composition-weighted mixing descriptors
-and 23.7% to asymmetry descriptors quantifying HBA–HBD dissimilarity,
-establishing both families as substantial and nonredundant. The framework
-integrates gradient-free inverse design on a smooth surrogate, application-oriented
-clustering by viscosity and Arrhenius activation energy, and manufacturing
-robustness assessment, providing actionable tools for rational DES
-formulation together with explicit and empirically measured boundaries
-on their use.&lt;/span&gt;</description>
 </item>
 </channel>
 </rss>
