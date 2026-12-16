@@ -5,6 +5,133 @@
 <link>https://pubs.acs.org/rss/jcisd8/asap.xml</link>
 <description>J.Chem.Inf.Model. (mirrored feed)</description>
 <item>
+<title>Comparative Molecular
+Fingerprint Analysis Reveals
+Subtype Divergent Regions at the Transmembrane-Lipid Interface of
+Class A GPCRs</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03223/5494693/Comparative-Molecular-Fingerprint-Analysis-Reveals</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c03223</guid>
+<pubDate>Tue, 15 Dec 2026 20:00:47 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c03223/1/m_ci6c03223_0005.png?Expires=2147483647&amp;amp;Signature=SNDIK87Zbs~ynFzC6LhA~otK4gL-eHHkbUmR4ri1aqHouawiP9cI~evmiH~tQpxNl8GB7Eaz9mIltBhP-0CWeb1Xy6r9Ka2DoJH27BzZAJzec-em14YsTtEcNNBlnL1gBZGf3m-W92fpgXaEOvymf1CtM-Pgkp0zbcUST-rdDMkX3y5cSq3OCEBlLU5lCzeczi-VlZSWUIHF~bkl~M-~c~bj2B0RJi~rBjzuF2neGqjJDis0HP1yS7wuhCrJX4xF17fm3QtZQMLMAMdfgpSfQ1hZTRnu7Yaqx43fitEumwDn717CqeJFOhffZAqFsHjS-gqbdAM2zAShidSymCGErg__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Comparative Molecular
+Fingerprint Analysis Reveals
+Subtype Divergent Regions at the Transmembrane-Lipid Interface of
+Class A GPCRs" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;G protein-coupled receptors (GPCRs) represent one of
+the most important
+classes of druggable targets. However, closely related GPCR subtypes
+often share highly conserved orthosteric pockets, posing a major challenge
+for subtype-selective ligand discovery. Here, we developed a computational
+framework to systematically identify subtype-divergent protein–lipid
+interface hotspots across class A GPCRs and exploit these differences
+for selective ligand discovery. By combining dMaSIF-derived surface
+fingerprints with generic residue numbering, we compared structurally
+equivalent membrane-facing regions and identified divergent hotspots
+for each of 163 receptor pairs. These hotspots showed spatial overlap
+with known allosteric pockets in a common-template comparison, supporting
+their potential as ligand-binding regions. Virtual screening followed
+by AI-driven molecular generation yielded molecules with predicted
+subtype-selective potential. The resulting candidates, together with
+their divergent sites and predicted selectivity profiles, were integrated
+into a searchable database. Overall, our study establishes a scalable
+strategy for translating divergence at GPCR protein–lipid interfaces
+into structurally defined protein–lipid interface hotspots
+and experimentally testable subtype-selective ligand candidates.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Gaussian Process
+Optimization of Transferable Force
+Fields: A Case Study for Six Common Solvents from Liquid Density and
+Surface Tension Data</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02798/5494139/Gaussian-Process-Optimization-of-Transferable</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c02798</guid>
+<pubDate>Tue, 15 Dec 2026 13:01:03 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02798/1/m_ci6c02798_0014.png?Expires=2147483647&amp;amp;Signature=uUmh6SjMx6yVk8mjWpWYwHaUGtPuXipxyweDF6bVEl-EGQOyRFF2wNmEO~0FhtIDi~lw4pR3hi2eTEZL1pp17OApICppVjuh8dR5P6f8Xj14kPL-N8mouQ-mshf8tef7WfdTIrcladDnldC4yRubAd1BhBkyt4J6Fif-NZ1aIAVUmZtQ3V5qOXBA1DsGRpM7jof5hFEPYvC3FBBTChz9Hf9lFq1Prtvp2Bzz0Fv~6Qczb-NRzzdjOgahw-PHE-4JdaMJHTiSbaqTDdSSk3m28LS-IiVrIMjm4474h9QgsCh10OgqzLhDngBbUczBdfoL1aAJgIHqoIy8sUYRO1NrOw__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Gaussian Process
+Optimization of Transferable Force
+Fields: A Case Study for Six Common Solvents from Liquid Density and
+Surface Tension Data" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;This work develops
+a Gaussian process (GP) surrogate-assisted
+workflow
+for calibrating classical force fields using liquid density and surface
+tension data. We demonstrate the workflow by optimizing the Lennard–Jones
+(LJ) parameters of Class I force fields for methanol, ethylene glycol,
+glycerol, &lt;span style="font-style:italic;"&gt;N&lt;/span&gt;,&lt;span style="font-style:italic;"&gt;N&lt;/span&gt;-dimethylformamide,
+dimethyl sulfoxide, and diethyl carbonate. Different parameter sets
+can reproduce both properties about equally well. Rank correlations
+and sensitivity analyses suggest that the two properties provide complementary
+information. Liquid density primarily informs LJ size parameters,
+and surface tension can help constrain LJ interaction strengths. We
+tested transferability to vapor density, vapor pressure, enthalpy
+of vaporization, and critical properties. The fitted force fields
+were competitive with literature models in several cases, with accuracy
+varying by solvent and property. Generating simulation data for training
+and validation accounted for most of the computational cost. Once
+the GP surrogates were trained, parameter optimization took minutes.
+Active learning could reduce the number of molecular simulations needed
+for calibration.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Toward High-Throughput
+Antibody Binding Affinity Screening
+with λ-Dynamics: A Retrospective Benchmark on HIV-1
+Antibodies</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03272/5494129/Toward-High-Throughput-Antibody-Binding-Affinity</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c03272</guid>
+<pubDate>Tue, 15 Dec 2026 12:00:55 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c03272/1/m_ci6c03272_0008.png?Expires=2147483647&amp;amp;Signature=WUYsqOVCHE1l9ve9CsQ9uK1pV86QnwZ24DAzDmJP8ziYOoxXtriRLu2Ke~PBaNWSXXB~PWMHMXIiMoD6mYVTxAe66kbYbXXG-E9eEL456RJBGVDWhNjSNpzDkQuJrAEkNXCdoRF-qZC7-Z0uZSsayAbg4L3ReTeWxnpzvmK4H2Z8MT-TqJ4soIeJ87Yp2d5scm7aHNp1OxqvwzIS0~KMVUlyCeL-Cupe3X8svDMYHsLgMuzltHMvCGCgqjmQTpt-lbVsnbVthmmwrjMmdzMO26UudMepcEGqU36rlfslg08jpJWjchP7jIy6ptsoYYBFuekCVGG376-J6~C-wUUmqg__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Toward High-Throughput
+Antibody Binding Affinity Screening
+with λ-Dynamics: A Retrospective Benchmark on HIV-1
+Antibodies" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Computational antibody optimization requires methods
+that can evaluate
+large mutation libraries while maintaining useful predictive accuracy.
+Free energy perturbation with replica exchange solute tempering (FEP/REST)
+provides accurate pairwise alchemical estimates but requires separate
+calculations for individual mutations, whereas λ-dynamics can
+sample multiple alchemical states within a single simulation; to compare
+its accuracy directly with prior FEP/REST calculations, we applied
+λ-dynamics to a previously characterized alanine-scan benchmark
+of 58 neutral substitutions at the VRC01-class antibody–HIV-1
+gp120 interface with one mutation to alanine per calculation. Modeling
+the full system achieved the lowest aggregate error (RMSE 0.95 kcal
+mol&lt;sup&gt;–1&lt;/sup&gt;) with minimal bias, whereas system truncation
+added a significant positive bias (+0.26 kcal mol&lt;sup&gt;–1&lt;/sup&gt;) without a significant increase in RMSE and reduced the GPU-hour
+cost by about 45%; explicit NAG776 did little to improve accuracy,
+in contrast to the improvement reported previously with FEP/REST,
+and the largest errors were concentrated among tryptophan, glycine,
+other aromatic, and glycan-contacting mutations. Although its aggregate
+point-estimate accuracy remained below that reported for optimized
+FEP/REST, λ-dynamics preserved useful ranking and mutation-screening
+performance, enriching both deleterious and acceptable mutations beyond
+random selection and supporting its use as a scalable first-pass approach
+for narrowing antibody mutation libraries before targeted high-accuracy
+free energy calculations or experiment.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Time-Aware Bidirectional
+Interactive Field Diffusion
+for Molecular Conformation Generation</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02736/5493951/Time-Aware-Bidirectional-Interactive-Field</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c02736</guid>
+<pubDate>Tue, 15 Dec 2026 06:01:10 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02736/1/m_ci6c02736_0007.png?Expires=2147483647&amp;amp;Signature=WUrREE9q29m8cD3~az2KYCDo6x5~8GkXK8kgV6~E60WuPvmpBtY5S1Il1Wpv2UvnOPxl0Y~2ejLrGeTR2d-q4UmJAdZS5~C1dxsF1f04SFpAgJQaQc6XlwTPlLzmZyh30xTH9Q6EA5p2ycCi6fWVFfu6b0iaM08BoIgRjD5CCHDKSVRaQo56RT4AhzMmOA2itQt71kFOmEbWdW3yuwj9rprsLtWFrc3h~EbufTUht3bOfPXdlLp3nO5nNIgSfJgWiWe5Y11kvnk4rPZYUH2qoZ~geQGj17DBhf2j-ZFgnGYt4CSVVmW5-vTtPKR5fBndMaUyyVUb0L-OVrrW4WxwEw__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Time-Aware Bidirectional
+Interactive Field Diffusion
+for Molecular Conformation Generation" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Molecular conformation generation plays an important
+role in computational
+chemistry and drug discovery. However, existing diffusion-based methods
+often emphasize atom-level and local representations, which can limit
+the interaction between geometric structures and atomic features.
+To address this problem, we propose BIF (Bidirectional Interactive
+Field), a framework for 3D molecular conformation generation. BIF
+integrates atom-level features and geometric information into shared
+latent representations through iterative bidirectional interactions
+to improve structural consistency. We also introduce time-aware spectral
+positional encoding to adapt graph spectral representations to different
+diffusion noise levels and capture molecular structures at multiple
+scales. To improve sampling efficiency, we adopt velocity parametrization
+and integrate the training-free UniPC sampler. Experiments show that
+BIF achieves favorable conformer generation performance with a compact
+model and supports efficient sampling under limited computational
+resources.&lt;/span&gt;</description>
+</item>
+<item>
 <title>Machine Learning-Enabled
 Identification of Isomers
 from High-Resolution Mass Spectrometry Data with Interpretable Fragment
@@ -4948,144 +5075,6 @@ diverse protein targets, including a 23-fold increase for the challenging
 CDK4 pocket. These results demonstrate that RL alignment can substantially
 improve the experimental accessibility of SBDD candidates without
 sacrificing structural or chemical quality.&lt;/span&gt;</description>
-</item>
-<item>
-<title>RAVEN: Frozen Random Graph Reservoirs with Physics-Informed
-Interaction Fingerprints for Protein–Ligand Binding Affinity
-Prediction</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02897/5461567/RAVEN-Frozen-Random-Graph-Reservoirs-with-Physics</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c02897</guid>
-<pubDate>Fri, 30 Oct 2026 12:00:40 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02897/1/ci6c02897_0006.png?Expires=2147483647&amp;amp;Signature=cMBOdPBnmlE5dnc509Feu4U88az2Hetv8U4VenoD35aoaTn6pp7QoORSxIGKRsLwQ2f5HGodFGLiVHhSwKUT0-QqiKWcgJPKeUAKwP4qdfNM52sgXqJ7KW6xy4PO1ztuRZJy-eqgdlWtDnoFXG4rx7iqAX7DS0RkosFrQIA2Jih-DszYOQfDh71YG07ifZHfB8SE51ptCv2GpI5xEFSereibHODi2arH7a27CmYc0iHGixvj80yuLMPlPheXc7K19XLX3ruaEaLRxkWCq0oD4ZFwmZuVl8sSXB72YHhOaEqJL4aSIAVbjkOZnb9-BLCKIEOQ1aYx3zg3uwuP2z~BcQ__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="RAVEN: Frozen Random Graph Reservoirs with Physics-Informed
-Interaction Fingerprints for Protein–Ligand Binding Affinity
-Prediction" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Predicting
-protein–ligand binding affinity directly from
-three-dimensional complex structures remains challenging because available
-structure–affinity data are limited, heterogeneous, and highly
-susceptible to similarity-driven data set bias. Most graph-learning
-approaches address this problem by optimizing molecular representations
-end-to-end against affinity labels, potentially coupling representation
-learning to data set-specific correlations. Here, we introduce RAVEN
-(Randomized Atomistic Views with Ensemble Neural Reservoirs), a different
-learning paradigm in which multiple independently initialized atomistic
-graph neural networks are used as fully frozen reservoirs of nonlinear
-structural representations. Rather than adapting the graph encoders
-to affinity labels, RAVEN samples multiple independently initialized
-structural views from the initialization-induced representation space
-and integrates them with deterministic, physics-informed interaction
-fingerprints. Heterogeneous neural and tree-based readers then exploit
-these representations, followed by validation-based nonnegative fusion.
-On a similarity-isolated PDBbind 2020R1 benchmark reconstructed using
-GEMS similarity criteria, RAVEN achieved a Pearson correlation of
-0.8005 and an RMSE of 1.2346 p&lt;span style="font-style:italic;"&gt;K&lt;/span&gt; units on the held-out
-test set, and a Pearson correlation of 0.8415 on the protected CASF-2016
-subset. Ablation analyses further show that increasing the number
-of frozen graph views generally improves the predictive utility of
-the structure-only representation, whereas physics-informed tree-based
-readers exhibit distinct residual patterns that enhance heterogeneous
-model fusion. These results demonstrate that competitive protein–ligand
-affinity prediction does not require end-to-end optimization of every
-representation component and establish frozen randomized graph reservoirs
-as a modular strategy for combining structural diversity, physical
-priors, and complementary inductive biases in molecular prediction.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Instance-Wise Contrastive
-Graph Neural Network Enables
-the Discovery of Novel  Aedes aegypti  Larvicidal Compounds</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02558/5461380/Instance-Wise-Contrastive-Graph-Neural-Network</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c02558</guid>
-<pubDate>Fri, 30 Oct 2026 09:00:42 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02558/1/ci6c02558_0006.png?Expires=2147483647&amp;amp;Signature=wRGrUyvpBuNx2XFBcD50FM5fQxlCCUtUHbC6egKF0ABdy07bsdLxF017MsGxUjKf5uwGbh3becCstiBv9lzPK6hAQw8im~7QPij3F~ebnTfXFpBqGqahvhCW2bqd5Cz-pL4DyC7QZhsoXrQHaC5zEMkwJBgO-HPpJuv~NnIOF6COCs5a~0D0YJJxfK40zcPiHeKIZ~ZvtgoxtQWFKgriPTDdMhIQ4ahjg-66Y5NE2XeDEYNZPhP7RCqOk0O~w82ZqxLBgTMSA9z8zCny4zvGVKYFuRaahwbNrMeGbtr03WF8aErcXB6K5l6u1S~KFwOkVCpd-m0ANxb-zekBQMTPIw__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Instance-Wise Contrastive
-Graph Neural Network Enables
-the Discovery of Novel  Aedes aegypti  Larvicidal Compounds" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;&lt;span style="font-style:italic;"&gt;Aedes aegypti&lt;/span&gt; remains
-a major arboviral
-vector, making larval control a critical strategy to reduce mosquito
-populations. However, resistance to commercial larvicides has reduced
-the long-term effectiveness of current interventions, reinforcing
-the need for new compounds with improved potency and selectivity.
-Here, we present an instance-wise contrastive graph neural network
-(GNN) framework to accelerate the discovery of novel larvicidal compounds.
-The model was trained on a curated data set of 556 organic compounds
-organized into LC&lt;sub&gt;50&lt;/sub&gt;-derived multitask classification thresholds
-and integrated Transformer-inspired graph learning with whole-molecule
-and fragment-level contrastive regularization. This model achieved
-strong held-out performance, with global AUC = 0.95 ± 0.01, PR-AUC
-= 0.93 ± 0.01, MCC = 0.77 ± 0.03, and G-mean = 0.88 ±
-0.02, outperforming conventional machine learning and graph-based
-baselines. Predictive uncertainty analysis and counterfactual maps
-further supported the interpretation of threshold-sensitive predictions
-and substructural contribution patterns. The model was applied to
-screen 1.3 million compounds, resulting in 10 candidates for experimental
-validation. Three compounds showed measurable larvicidal activity
-against &lt;span style="font-style:italic;"&gt;A. aegypti&lt;/span&gt; larvae. Among them, &lt;strong&gt;LC-79&lt;/strong&gt; emerged as the most promising hit, with 2-day and 5-day
-LC&lt;sub&gt;50&lt;/sub&gt; values of 0.24 μg/mL (0.66 μM) and 0.05
-μg/mL (0.13 μM), respectively, an IE&lt;sub&gt;50&lt;/sub&gt; of 0.06
-μg/mL (0.16 μM), and rapid larval mortality (LT&lt;sub&gt;50&lt;/sub&gt; = 1.10 days at 1 μg/mL). &lt;strong&gt;LC-79&lt;/strong&gt; also showed no
-measurable acute toxicity to &lt;span style="font-style:italic;"&gt;Daphnia magna&lt;/span&gt; at the highest tested concentration [EC&lt;sub&gt;50–48h&lt;/sub&gt; &amp;gt;
-43 μg/mL (&amp;gt; 119 μM)], resulting in selectivity indices
-&amp;gt; 180 and &amp;gt; 860 relative to its 2-day and 5-day LC&lt;sub&gt;50&lt;/sub&gt; values.
-Overall, this study demonstrates that contrastive graph learning can
-move beyond retrospective larvicide modeling to experimentally validated
-hit discovery, identifying &lt;strong&gt;LC-79&lt;/strong&gt; as a potent and preliminarily
-selective acylthiourea larvicide candidate for further mechanism-of-action,
-resistance, and semifield evaluation.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Rule-Defined Multitopology
-PEG Ligand Library for
-Virtual Screening</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02712/5460952/Rule-Defined-Multitopology-PEG-Ligand-Library-for</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c02712</guid>
-<pubDate>Thu, 29 Oct 2026 14:01:13 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02712/1/m_ci6c02712_0009.png?Expires=2147483647&amp;amp;Signature=RlWIywzG~Ak-Rv8~NzPULW-GBCDjQrKfBGawB2COjipIo2Tllnzcou16pz3uGUVg1u0TKSMK-9oeQCLSg7Mq6~mtddqvxY8nfNBctdtfoXTtEnq0hBfDA~qJfMojxbAI0q2AwZ2vIG1kS4GstYF-hoYB3D-pcB0qyDksloCzerOpJXbkalsZJPCYfE5exxSORKhYHBRUsrKQvm1KqxOyi0f7ITM5LWaG2V4Ze9m-Zah93p50eqWg4ckUjoi7ft9kTTlCnieMA405kGfCz4itc2ThIXlj4zFJhXAaPSq8EYmXL1609Q-o7qUnERxJfW1lkJnp07xxFHtjE-PHx~pfZA__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Rule-Defined Multitopology
-PEG Ligand Library for
-Virtual Screening" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Poly(ethylene glycol) (PEG) is widely
-used in drug delivery,
-primarily
-as a passive protective component, whereas active targeting typically
-relies on additional, structurally complex ligands. Developing PEG
-as a ligand with targeting potential could simplify the architecture
-of targeted nanomedicines; realizing this concept first requires treating
-PEG topology as a ligand-scaffold design variable and establishing
-a unified multitopology structural resource. Using a shared local
-assembly grammar and topology-specific rules, we constructed a rule-defined
-PEG ligand 2D master library spanning seven topology classes; the
-generated view contains approximately 123 million unique structures,
-and the default-retained view contains approximately 50 million unique
-structures. The library extends the represented PEG ligand space beyond
-linear chains to include branched, multiarm, ring-constrained, and
-multicyclic regions, thereby providing a traceable 2D structural basis
-for downstream virtual screening.&lt;/span&gt;</description>
-</item>
-<item>
-<title>The Delta-ML IR Spectroscopist: Structured Delta-Learning
-between Harmonic DFT Infrared Spectra</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02679/5460597/The-Delta-ML-IR-Spectroscopist-Structured-Delta</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c02679</guid>
-<pubDate>Thu, 29 Oct 2026 08:01:09 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02679/1/m_ci6c02679_0009.png?Expires=2147483647&amp;amp;Signature=LiVYv7MHxdHbefNeu6vKZR6dti3vHOqO~YFS~-Nh0iuu6LAhkgZHEjxWC6YbDPNqGikyF04HydxgvV5bfkvMqlPfWP9VdWtjLBslhbyENQVagaLJ2ssNWNMsoc7ES2U6jqnLq7gl2yRUA7-bFAPevsLEw89sfIfhvHdq90d2an~iTC8IkKGhHI9QJ3fkx6YXpQ4MgaZdF9-ZpKRtluFEVXfh-0qjbjHpB5Q5jRJRxNEMt58DgEe~504vbmlx3OQNyVXUV5KNXPa7KdHKlsWepmpx~Pts4yWuDqBFscrpo0eIR5CfyhsAx-wTuEWpholBk340dNYUYEBDh5hJEXSOOA__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="The Delta-ML IR Spectroscopist: Structured Delta-Learning
-between Harmonic DFT Infrared Spectra" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Accurate
-theoretical infrared spectra support molecular identification
-and high-throughput screening, but higher-level harmonic density functional
-theory (DFT) calculations are costly at scale; we therefore test whether
-a low-cost PBEh-3c harmonic spectrum can serve as a physical prior
-for predicting an ωB97X-D3/def2-TZVPD target using a bounded
-frequency-axis warp, broad-intensity adjustment, and local peak refinement.
-On 494 held-out test molecules, Delta-ML reaches a mean Spectral Information
-Similarity (SIS; 1 for identical spectra) of 0.7800 against the target,
-up from 0.3290 for the uncorrected PBEh-3c spectrum; a direct model
-given the same structure and PBEh-3c spectrum reaches 0.5759, indicating
-that most of the gain comes from the structured correction rather
-than from access to the PBEh-3c spectrum. In a learning-curve experiment,
-3,000 training molecules (22% of the training set) reach a mean SIS
-of 0.7301, 94% of the value obtained with all 13,338 molecules, with
-a corresponding 10th-percentile SIS of 0.4736 compared with 0.5473
-for the full-data controlled benchmark; at this training size, the
-estimated number of new molecules that must be screened before Delta-ML
-recovers the cost of generating its training data falls from about
-19,400 to 5,100. The model reproduces a harmonic computational target,
-not experimental or anharmonic spectra.&lt;/span&gt;</description>
 </item>
 </channel>
 </rss>
