@@ -5,6 +5,13 @@
 <link>https://github.com/Yoshihiro-Ogura/feed-cache-3d45e392</link>
 <description>ACS Bridge Error (mirrored feed)</description>
 <item>
+<title>[2026-12-17 01:00 UTC] 1件の問題 / 1 issue(s)</title>
+<link>https://github.com/Yoshihiro-Ogura/feed-cache-3d45e392</link>
+<guid>acs-bridge-error-2026-12-17T01:00:28.940383+00:00</guid>
+<pubDate>Thu, 17 Dec 2026 01:00:28 +0000</pubDate>
+<description>[scraper] 全体が失敗 / stage failed entirely: ReadTimeoutError("HTTPConnectionPool(host='localhost', port=65386): Read timed out. (read timeout=120)")</description>
+</item>
+<item>
 <title>[2026-12-14 16:01 UTC] 7件の問題 / 7 issue(s)</title>
 <link>https://github.com/Yoshihiro-Ogura/feed-cache-3d45e392</link>
 <guid>acs-bridge-error-2026-12-14T16:01:52.014013+00:00</guid>
@@ -346,13 +353,6 @@
 <guid>acs-bridge-error-2026-08-13T15:02:17.993153+00:00</guid>
 <pubDate>Thu, 13 Aug 2026 15:02:17 +0000</pubDate>
 <description>[scraper] ACS Catalysis: FAIL: ValueError("取得結果がRSS/Atomと認識できない / response doesn't look like RSS/Atom")&lt;br&gt;[scraper] ACS Central Science: FAIL: &lt;HTTPError 404: 'Not Found'&gt;&lt;br&gt;[scraper] ACS Medicinal Chemistry Letters: FAIL: &lt;HTTPError 404: 'Not Found'&gt;&lt;br&gt;[scraper] Chem.Rev.: FAIL: &lt;HTTPError 404: 'Not Found'&gt;&lt;br&gt;[scraper] J.Med.Chem.: FAIL: &lt;HTTPError 404: 'Not Found'&gt;&lt;br&gt;[scraper] J.Am.Chem.Soc: FAIL: &lt;HTTPError 404: 'Not Found'&gt;&lt;br&gt;[scraper] Org.Lett.: FAIL: &lt;HTTPError 404: 'Not Found'&gt;&lt;br&gt;[scraper] OPR&amp;D: FAIL: &lt;HTTPError 404: 'Not Found'&gt;&lt;br&gt;[scraper] J.Chem.Inf.Model.: FAIL: &lt;HTTPError 404: 'Not Found'&gt;&lt;br&gt;[scraper] J.Am.Chem.Soc. Au: FAIL: &lt;HTTPError 404: 'Not Found'&gt;&lt;br&gt;[scraper] ACS Bio &amp; Med Chem Au: FAIL: &lt;HTTPError 404: 'Not Found'&gt;&lt;br&gt;[scraper] ACS Chemical Biology: FAIL: &lt;HTTPError 404: 'Not Found'&gt;&lt;br&gt;[scraper] ACS Omega: FAIL: &lt;HTTPError 404: 'Not Found'&gt;</description>
-</item>
-<item>
-<title>[2026-08-12 21:21 UTC] 13件の問題 / 13 issue(s)</title>
-<link>https://github.com/Yoshihiro-Ogura/feed-cache-3d45e392</link>
-<guid>acs-bridge-error-2026-08-12T21:21:42.253850+00:00</guid>
-<pubDate>Wed, 12 Aug 2026 21:21:42 +0000</pubDate>
-<description>[scraper] ACS Catalysis: FAIL: ValueError("取得結果がRSS/Atomと認識できない / response doesn't look like RSS/Atom")&lt;br&gt;[scraper] ACS Central Science: FAIL: &lt;HTTPError 403: 'Forbidden'&gt;&lt;br&gt;[scraper] ACS Medicinal Chemistry Letters: FAIL: &lt;HTTPError 403: 'Forbidden'&gt;&lt;br&gt;[scraper] Chem.Rev.: FAIL: &lt;HTTPError 403: 'Forbidden'&gt;&lt;br&gt;[scraper] J.Med.Chem.: FAIL: &lt;HTTPError 403: 'Forbidden'&gt;&lt;br&gt;[scraper] J.Am.Chem.Soc: FAIL: &lt;HTTPError 403: 'Forbidden'&gt;&lt;br&gt;[scraper] Org.Lett.: FAIL: &lt;HTTPError 403: 'Forbidden'&gt;&lt;br&gt;[scraper] OPR&amp;D: FAIL: &lt;HTTPError 403: 'Forbidden'&gt;&lt;br&gt;[scraper] J.Chem.Inf.Model.: FAIL: &lt;HTTPError 403: 'Forbidden'&gt;&lt;br&gt;[scraper] J.Am.Chem.Soc. Au: FAIL: &lt;HTTPError 403: 'Forbidden'&gt;&lt;br&gt;[scraper] ACS Bio &amp; Med Chem Au: FAIL: &lt;HTTPError 403: 'Forbidden'&gt;&lt;br&gt;[scraper] ACS Chemical Biology: FAIL: &lt;HTTPError 403: 'Forbidden'&gt;&lt;br&gt;[scraper] ACS Omega: FAIL: &lt;HTTPError 403: 'Forbidden'&gt;</description>
 </item>
 </channel>
 </rss>
