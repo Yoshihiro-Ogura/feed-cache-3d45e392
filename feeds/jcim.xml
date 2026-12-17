@@ -5,6 +5,110 @@
 <link>https://pubs.acs.org/rss/jcisd8/asap.xml</link>
 <description>J.Chem.Inf.Model. (mirrored feed)</description>
 <item>
+<title>ProtMutMap: Predicting
+Protein Binding Free Energy
+Changes Using Multiple-Mutation Networks</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03341/5495399/ProtMutMap-Predicting-Protein-Binding-Free-Energy</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c03341</guid>
+<pubDate>Wed, 16 Dec 2026 15:00:56 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c03341/1/m_ci6c03341_0006.svg?Expires=2147483647&amp;amp;Signature=r6Q2aRUOja2HlI2YJ9pHZRnbblCPvEMSwMTkHqS0V6xNEu1r1Cq6O12n2alH2SKZzCFdlO~hcuEmZ3yLhn-wjPINLBMW7B26xJuoe1OkoKlyf74uKbgfGadvYisRjmkYCyxx5sBPq-2wczBkPyrKDoMm-SBwTRWpPZNWwQXrwuS8O7655iusZZ80GG5F7CqeHACLyHHRvdEMW614qlHEG8UwTuZrvpTcT4WqdX523yDZA8VGbSI2Nzucc4~y5nJkHmaY8IOHgEKqt1XrFYtv~72t3V~N3ou4f6l2Qjz8yAMzYQY4VABbHu6toWW1aCZIWOnTXS~NHitqJDW2UGCnzg__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="ProtMutMap: Predicting
+Protein Binding Free Energy
+Changes Using Multiple-Mutation Networks" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Predicting changes in binding free energy ΔΔ&lt;span style="font-style:italic;"&gt;G&lt;/span&gt; caused by multiple mutations at protein–protein
+interfaces requires accounting for nonadditive interactions between
+mutations and dependence on the computational pathway. The additive
+approximation omits these interactions, whereas estimates from stepwise
+FEP can depend on the chosen mutation pathway. We construct a network
+whose nodes represent target variants and variants containing subsets
+of their mutations, and whose edges represent free energy perturbation
+(FEP) calculations for residue substitutions. We propose ProtMutMap,
+which simultaneously estimates the binding ΔΔ&lt;span style="font-style:italic;"&gt;G&lt;/span&gt; of each variant from the FEP estimates for all edges using Huber
+loss. We compared ProtMutMap with the additive approximation and the
+stepwise method at 30 evaluation points, including intermediate variants,
+using a multiple-mutation data set comprising 7 protein complex systems
+derived from SKEMPI2. ProtMutMap achieved a root mean squared error
+(RMSE) of 1.13 kcal/mol, lower than that of either comparison method.
+ProtMutMap also yielded lower prediction errors than Rosetta flex
+ddG. These comparisons demonstrate that integrating multiple pathways
+through intermediate variants is effective in improving the accuracy
+of binding ΔΔ&lt;span style="font-style:italic;"&gt;G&lt;/span&gt; predictions for variants
+with multiple mutations.&lt;/span&gt;</description>
+</item>
+<item>
+<title>HarmoGATE: Coordinated
+Multimodal Gated Attention
+for Joint Drug–Target Interaction and Affinity Prediction</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03704/5494861/HarmoGATE-Coordinated-Multimodal-Gated-Attention</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c03704</guid>
+<pubDate>Wed, 16 Dec 2026 07:01:09 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c03704/1/m_ci6c03704_0014.png?Expires=2147483647&amp;amp;Signature=PDPCf8Rtmgn7dB1IpqsMqUmbF1Oi1FZpI9uSwyW4jwJ483hDX~~vdtXfWv4In-6O-v0q1U-Wgi2Yj8~3ZiB3H8TuekoMXcCVG6e3zU4D5SsgnEp1t6RQH9146THR-kmq8CDPVFv8Y3Be-p7y236piNVCGMGGP5wUIEhU4NLa4k221g9T1dZAwZhZ9dpnf7o7wofMgWTLx9mfBA2trDQOMjmE5oRjVp8mV3dJxQ6wKkszoIKmjBWntiblwOmzflaTrzZ5~uCzbdmcPOutCETe8EB37AOJ8o1Cgc8r8WxZjik3Vd~V7~K0eqJMRowHcFTYA0QG2HhenY4Txur9apHluw__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="HarmoGATE: Coordinated
+Multimodal Gated Attention
+for Joint Drug–Target Interaction and Affinity Prediction" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Drug–target interaction (DTI) identification and
+drug–target
+affinity (DTA) prediction support candidate-interaction screening
+and binding-strength estimation in virtual screening, drug repurposing,
+and lead optimization; however, existing methods often focus on a
+single prediction task or fixed multimodal fusion, limiting joint
+characterization of complementary drug views, fine-grained drug–protein
+interactions, and sample-level modality contributions. We present
+HarmoGATE, a coordinated multimodal gated-attention framework that
+jointly performs DTI classification and DTA regression: CNN–Transformer
+and graph convolutional encoders extract sequence context and molecular
+topology from drug SMILES, molecular graphs, and protein sequences;
+bidirectional cross-attention models drug-token/protein-residue correspondences
+and retains the pooled interaction as an independent modality; sample-adaptive
+gates, a nonlinear residual path, and a drug sequence–graph
+consistency constraint coordinate four representations, while DTI
+and DTA objectives jointly optimize their shared representation. Across
+three random-split training seeds, HarmoGATE used one shared representation
+to produce both DTI and DTA outputs and achieved the numerically highest
+mean AUPR on KIBA among the compared methods, while on Davis the mean
+AUPRs were 0.7388 for SMFF-DTA and 0.6282 for HarmoGATE; matched objective
+controls and Davis component ablations supported the contributions
+of joint supervision, explicit interaction modeling, residual mapping,
+and pair-specific fusion, while positive-pair ranking remained above
+the random baseline in all three Davis drug-disjoint partitions. The
+HarmoGATE framework proposed in this study alleviates the limitations
+that fixed fusion and single-task modeling impose on joint prediction
+and provides a multimodal computational approach to virtual screening
+and candidate prioritization when structural information is incomplete.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Mechanism-Guided
+Recombination of Complementary Phosphotriesterase
+Variants for Dual-Enantiomer Hydrolysis of A234</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c04254/5494834/Mechanism-Guided-Recombination-of-Complementary</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c04254</guid>
+<pubDate>Wed, 16 Dec 2026 04:00:57 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c04254/1/m_ci6c04254_0010.png?Expires=2147483647&amp;amp;Signature=MZutjrgzRyMG5Rp~v9DoX1ROPkAwWMxa-QS7zX8JHUkmihAltorqFhX1OoU-u9ddYiSMj4kw-084B3FJyo4pTQ6bUOipRpEjvalqzx5MpHwNwRX7GrqzRNRTsxO-3AgFXpBOlMermcl9r-hP6KytRU8JAnYwGg~Fuz~SIEOUfA~BXPzXk4OJOc2rmO3tyPheXFG6QUeuZuS~hqiUClaSy4g0Trm--fqQv0vc4pRjouu~rp9u6-YipdYUYut9xL~UKIAJYRx5Zm95qqg5FWg~7A-VZWEvz~W5lYj5Yrblni4zBGLMtjaTiURdu~lYfNjHDshn8bU4iAOY44JSTiuQMA__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Mechanism-Guided
+Recombination of Complementary Phosphotriesterase
+Variants for Dual-Enantiomer Hydrolysis of A234" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;The engineered phosphotriesterases GG1 and GG2 exhibit
+complementary
+activities toward A234, yet the molecular basis of their stereoselectivity
+remains unclear. Here, we combined QM/MM calculations and classical
+molecular dynamics (MD) simulations with complementary computational
+analyses to investigate the stereoselective hydrolysis mechanisms
+of GG1 and GG2 and guide enzyme recombination. Four enzyme−substrate
+complexes were constructed to examine the recognition and hydrolysis
+of (&lt;span style="font-style:italic;"&gt;R&lt;/span&gt;)- and (&lt;span style="font-style:italic;"&gt;S&lt;/span&gt;)-A234. Although all
+four complexes exhibited favorable binding energetics, productive
+reaction pathways depended on substrate coordination and nucleophilic
+attack geometry. GG1 preferentially supported (&lt;span style="font-style:italic;"&gt;S&lt;/span&gt;)-A234
+hydrolysis through a stepwise associative substitution mechanism involving
+a pentacoordinate phosphorus intermediate, with a maximum barrier
+of 16.6 kcal mol&lt;sup&gt;−1&lt;/sup&gt;. In contrast, GG2 favored (&lt;span style="font-style:italic;"&gt;R&lt;/span&gt;)-A234 through a concerted substitution pathway with a
+barrier of 18.4 kcal mol&lt;sup&gt;−1&lt;/sup&gt;. These findings provide
+a molecular explanation for the experimentally observed complementary
+activities. Guided by substrate interaction networks, protein electric
+fields, and dynamic correlations, we designed a recombined variant,
+GGM. Both GGM-S and GGM-R adopted productive equatorial coordination
+and followed stepwise hydrolysis pathways, with maximum energy barriers
+of 16.5 and 20.4 kcal mol&lt;sup&gt;−1&lt;/sup&gt;, respectively. These
+results support GGM as a computational candidate for dual-enantiomer
+hydrolysis and demonstrate how mechanistic insights can guide enzyme
+recombination to accommodate substrates with distinct stereochemical
+configurations.&lt;/span&gt;</description>
+</item>
+<item>
 <title>Comparative Molecular
 Fingerprint Analysis Reveals
 Subtype Divergent Regions at the Transmembrane-Lipid Interface of
@@ -4974,107 +5078,6 @@ the reaction space. The expanded PCCL demonstrates how a community-sourced
 initiative can provide a scalable mechanism to access novel chemical
 space and support early stage drug discovery against challenging and
 underexplored biological targets.&lt;/span&gt;</description>
-</item>
-<item>
-<title>DeepMolVir: Learning Virtual Virus Representations
-for Sequence-Aware Virus–Inhibitor Activity Prediction</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02144/5461665/DeepMolVir-Learning-Virtual-Virus-Representations</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c02144</guid>
-<pubDate>Fri, 30 Oct 2026 16:00:35 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02144/1/ci6c02144_0006.png?Expires=2147483647&amp;amp;Signature=OiN9UYF2ENrIVxTIw48V0lomMu9vSxYA2dDwuWSg9JD0J9IFJyyt5Ro361BZJwkwJ5PzQVEBNbVf8rA39k3jVeBZF5-BblGNJE86zFaAIpCt9mK-vj77ri8-9RalV16cy6uYossyMPmql70IUKYM8mjQ1EKci173FTE~sQPDw2Or-1SDEGHt7Zh~O4FgT-s9mcU8tpImkBFZHn475xnadC8zM0CqyhFTLaUeBJKWqc4LlCAscMDkWW6ph~4AcIgJo5DiS6xN0GCtb-d-VNFZjz1tsEn7kbTOPqo4Gj5tO6zOeMUg8s55pQ7BIrVq38xJSTOrD7p9LVYWQNVrG2aX2Q__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="DeepMolVir: Learning Virtual Virus Representations
-for Sequence-Aware Virus–Inhibitor Activity Prediction" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;The
-growing threat of emerging and drug-resistant viruses demands
-efficient approaches for predicting virus–inhibitor interactions.
-However, most existing computational models treat viruses as categorical
-identifiers and fail to capture sequence-level biological information.
-Here, we assembled a data set of 50,711 compound–virus activity
-pairs spanning 178 viral species and explored protein language models
-as a strategy for viral representation learning. Using embeddings
-generated by ESMC-600M, we introduce a virtual virus representation
-in which viruses are encoded as sequence-derived biological entities
-rather than as taxonomic labels. These viral representations are integrated
-with molecular features to model compound–virus interactions.
-In extensive 5-fold cross-validation, DeepMolVir demonstrated strong
-predictive performance, achieving an AUC of 0.8653 and an RMSE of
-0.9480. Notably, virtual virus representations consistently outperformed
-conventional taxonomy-based encodings, while ablation studies highlighted
-viral sequence information as a key contributor to the model performance.
-Case studies on Nipah virus and hantaviruses further demonstrated
-the ability of DeepMolVir to identify candidate antiviral scaffolds
-and support cross-family drug repurposing. Collectively, our findings
-establish protein-language-model-based viral representation learning
-as an effective strategy for sequence-aware antiviral activity prediction
-and provide a foundation for computational antiviral discovery. Code
-and data are available at GitHub: https://github.com/Sunny-RPX/DeepMolVir.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Predicting CYP450
-Induction and PXR Activation with
-Machine Learning Approaches: Challenges and Opportunities</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03598/5461649/Predicting-CYP450-Induction-and-PXR-Activation</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c03598</guid>
-<pubDate>Fri, 30 Oct 2026 15:00:40 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c03598/1/ci6c03598_0004.png?Expires=2147483647&amp;amp;Signature=pDsz~6xVW3ON5VVXBDMrRoxt2Omp7xXzS1RIO9OCUXKrYuEWUgAMXLcjTRaboRSXXJA6Z496yzi4ZTa9csCEgItId8m25JGgTq3HQiHCUnN~DFNM8Y~Bp7bTQy572c9kAPbeDxYr74v9uC6oppUX96D0RyY3QtpZshgK5KyqcJrkwPwVwCQVZg64VUDhHyfSKCVS8yDwWPJPcOWHiqVQKZsvVYrYHpWlSBkmFT8CGQqdnzFuIDwrziIxCWVJNhOFha71IE4rK30q7gml13qJvTEcsGDYRaN4WoH-4V8UfQ13GIGVjVBs5OrjSIs2tGA0kbo-k-1nWzczEh~XuR7LJQ__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Predicting CYP450
-Induction and PXR Activation with
-Machine Learning Approaches: Challenges and Opportunities" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Many drugs increase the activity of cytochrome P450 (CYP450)
-enzymes,
-an effect known as induction, which is a major cause of harmful drug–drug
-interactions (DDIs). Predicting induction from chemical structure
-would help identify DDI risks early in compound development. Yet,
-unlike many other drug properties, CYP450 induction is rarely modeled,
-because the data needed to train models are scarce and expensive to
-produce. Using an industry-scale data set covering induction of three
-CYP450 enzymes (CYP3A4, CYP2B6, CYP1A2) and PXR activation, we benchmark
-four machine learning models across six molecular representations
-and compare performance against models trained on a curated public
-data set. On the internal data, the best models separated inducers
-from noninducers moderately well (MCC 0.35–0.46) but could
-not predict the magnitude of induction. Almost no model or representation
-performed significantly better than the others, pointing to the data
-rather than the method as the limiting factor. The same pattern was
-observed for public data, where a large public PXR set reached this
-range, whereas a small, heterogeneous public CYP3A4 set failed where
-the data are scarcer and noisier. We then show that the shared biology
-of these end points carries a usable signal. A model trained on one
-end point partly predicted the others, and this transfer followed
-the known regulatory relationships between PXR and the CYP450 enzymes.
-Hence, these biological links can serve as useful inductive biases
-for future models. Finally, we found that the models we trained are
-already reasonably well calibrated, which, combined with their classification
-performance, makes them useful for prioritizing compounds that are
-within the applicability domain of the models.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Reinforcement Learning
-for Aligning Structure-Based
-Molecular Generation toward Make-on-Demand Chemical Spaces</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02532/5461572/Reinforcement-Learning-for-Aligning-Structure</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c02532</guid>
-<pubDate>Fri, 30 Oct 2026 13:00:43 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02532/1/ci6c02532_0004.png?Expires=2147483647&amp;amp;Signature=JWpxhq~P5NKQP4jA-xG73JYkO-sI5-Tq~GuBnFZutgoTEc2gzH9ztxMzwdjjno3fd~xTSehhxvOepV-K4RWz4xLOg4GFRU7m4XpsczAQf14AOSq8RgWphgoQxtF1OwzrB5ls8FnQ61XwCWpXHVDrK6MVszkoEEsJlskQFaP3Vwk7dO5~KIw2V-F94KuMRFX-TF4cnypCuCcgxlT1oz0-NtHqKmY22fB4AaGPy6KyCjx3TosmyP8bVfN9Mqm7FC8065sJdar3-wJNihQ6ySS2~RaJRBOLpKlGEX2Z7ZY06wdxMjSvWEZd-odBKtKKUkho2cuJlbFa1iQ-zlRb-J2h7w__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Reinforcement Learning
-for Aligning Structure-Based
-Molecular Generation toward Make-on-Demand Chemical Spaces" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Generative models for structure-based drug design have
-strong potential
-to accelerate early-stage drug discovery by enabling the conditional
-generation of target-specific molecules. However, a major bottleneck
-is that generated compounds are frequently difficult or impossible
-to synthesize, limiting their direct experimental validation and utility.
-We address this by optimizing for membership in make-on-demand chemical
-libraries, ensuring that generated molecules can be directly purchased
-and tested. To this end, we apply reinforcement learning to a pocket-conditioned
-generative molecular model, steering generated molecules toward two
-large make-on-demand spaces: Enamine REAL and Freedom 4.0. We compare
-an offline, preference-based strategy (direct preference optimization,
-DPO) and an online RL strategy (DiffusionNFT) across single-target
-and multi-target settings. In single-target optimization for KRAS,
-the fraction of unique purchasable candidates rises from 10.0% to
-25.5% for Enamine REAL and from 4.3% to 12.1% for Freedom 4.0, while
-drug-likeness and docking-based affinity proxies are preserved. In
-multi-target optimization, DPO achieves consistent improvements across
-diverse protein targets, including a 23-fold increase for the challenging
-CDK4 pocket. These results demonstrate that RL alignment can substantially
-improve the experimental accessibility of SBDD candidates without
-sacrificing structural or chemical quality.&lt;/span&gt;</description>
 </item>
 </channel>
 </rss>

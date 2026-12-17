@@ -5,6 +5,54 @@
 <link>https://pubs.acs.org/rss/chreay/asap.xml</link>
 <description>Chem.Rev. (mirrored feed)</description>
 <item>
+<title>Semilocal Exchange–Correlation
+Approximations
+in Density Functional Theory</title>
+<link>https://pubs.acs.org/chreay/article/doi/10.1021/acs.chemrev.6c00170/5495668/Semilocal-Exchange-Correlation-Approximations-in</link>
+<guid>http://dx.doi.org/10.1021/acs.chemrev.6c00170</guid>
+<pubDate>Wed, 16 Dec 2026 21:00:48 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/chreay/pap/10.1021_acs.chemrev.6c00170/1/m_cr6c00170_0003.svg?Expires=2147483647&amp;amp;Signature=eCYGKNg08wUlFAOZQQ-q5nKPggmOMEyqCd9HCLvuCmQ1orVxlbtTZT~DxqEwDJ~Ui9FXPECCDb1y2lYbf7BtnMUl1mNVVlt1W3Ke~XQLI~9QB~FKJIETIUDeKHtiaTpSbdA6jIzL9rnTluTXrtSKJbryacEZW2QGTxiqtSbz~tOlL-IOnXFD8tPiAbeY3kdmgDSq199aPFAkDFdkw9Ajc8TYqMhHY6~jxb7IUzMDupPmWBbocdePW3Px~NISlcev660t4r4Hjbg7fO-5Oa~wT7OQQOJVprPcc2nuaQTUnnwV2tM3aLRbQwROoPCD5is0sdGmpvlXBdGM3~fDoYIOyw__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Semilocal Exchange–Correlation
+Approximations
+in Density Functional Theory" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Density functional theory has become the workhorse of
+modern electronic
+structure calculations, with wide-ranging applications in chemistry,
+physics, materials science, biochemistry, and so on. At its heart
+lies the exchange–correlation functional, a quantity that exactly
+encapsulates the many-body effects stemming from the quantum-mechanical
+interactions between the electrons. However, the exact functional
+is unknown, and computationally tractable approximations are necessary
+for practical applications. Over the past six decades, hundreds of
+density functional approximations have been proposed with varying
+degrees of accuracy and computational efficiency. This review surveys
+the theoretical foundations of semilocal functionals, including local-density
+approximations, generalized gradient approximations, and meta-generalized
+gradient approximations. We provide a comprehensive, consistently
+organized discussion that consolidates both historical developments
+and recent advances in this field. Beginning with the essential concepts
+of Kohn–Sham density functional theory, we present the construction
+principles of semilocal exchange–correlation functionals. Special
+attention is given to the physical motivations underlying functional
+development, the mathematical properties that guide their construction,
+and the practical considerations that determine their applicability
+across different chemical and physical systems. For each class of
+functionals, we trace their evolution from early prototypes to modern
+sophisticated forms, highlighting key innovations and the interplay
+between theoretical rigor and empirical fitting. We examine how successive
+rungs of Jacob’s ladder, from the local-density approximation
+through generalized gradient approximations to meta-generalized gradient
+approximations, incorporate additional ingredients to improve accuracy
+while maintaining computational efficiency. This work is intended
+to serve as both an introduction for newcomers to the field and a
+comprehensive reference for practitioners. We consolidate the extensive
+literature on semilocal functionals and provide a unified framework
+for understanding their construction and application. Throughout,
+we align our nomenclature and definitions with those of the Libxc
+library of exchange–correlation functionals. In doing so, we
+aim to facilitate further developments in density functional approximations
+as well as their use in tackling the diverse challenges of modern
+computational chemistry and condensed-matter physics.&lt;/span&gt;</description>
+</item>
+<item>
 <title>Eutectic High-Entropy
 Alloys in the Past Decade: Progress,
 Challenges, and Future Perspectives</title>
