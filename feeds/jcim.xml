@@ -5,6 +5,201 @@
 <link>https://pubs.acs.org/rss/jcisd8/asap.xml</link>
 <description>J.Chem.Inf.Model. (mirrored feed)</description>
 <item>
+<title>LigQ2: a Modular
+Framework for Protein Sequence-Guided
+Ligand Prioritization and Chemical Retrieval</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02746/5496294/LigQ2-a-Modular-Framework-for-Protein-Sequence</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c02746</guid>
+<pubDate>Fri, 18 Dec 2026 03:00:46 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02746/1/m_ci6c02746_0004.png?Expires=2147483647&amp;amp;Signature=2fOESksLPwIQVZGnKaxd4dnTAa5Ir1enk~PI40WIM7P4j35j~E8pASxNm6WbwdMDoVJW98wcMyQ1vycMX0RW5RkxUxBLricxapYCpA009TTbPpnijd9zdne1brNiQmHPvlNRpheDKJR6nUCVRwALGOo~c00FWte7Qq0gj1cJ9tJ2QwJpYwHuz9c0Cpiu4iupOqmC~VDzYJhT2uNHvGv8ibsB-4u7182~XSLfqdC6UIDO2IhuzPGrbdRf~4x99PhNwsDXJMiQNEvRxsBnzZ9fSEFt84hH2PXz9QJ3Ql-YVVcKu3bDXubAz6ky2J5mtldQt7yyY8Lf-xQIu02s8acoJA__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="LigQ2: a Modular
+Framework for Protein Sequence-Guided
+Ligand Prioritization and Chemical Retrieval" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Prioritizing candidate ligands remains challenging for
+protein
+targets with limited direct bioactivity data for which evidence from
+related proteins can provide a valuable starting point. Here, we present
+LigQ2, an open-source, modular, locally executable, and extensible
+framework that builds on the protein-sequence-guided ligand retrieval
+concept introduced by the original LigQ workflow, retrieving curated
+PDB- and ChEMBL-derived ligand evidence from protein FASTA queries
+through sequence-, nearest-neighbor-, and domain-based strategies
+and using it to rank compounds from ZINC or user-defined libraries.
+LigQ2 supports interchangeable RDKit fingerprints, transformer-based
+embeddings, and family specific bioactivity similarity models, together
+with updatable local resources, CPU/GPU execution, cache reuse, command-line
+access, and an optional graphical interface. In publicly available
+target-specific benchmarks with predefined evaluation partitions,
+ECFP4/Tanimoto achieved the strongest early enrichment, evidence transfer
+from up to five neighboring proteins provided a practical balance
+between coverage and specificity, and complementary representations
+increased total active recovery, supporting LigQ2 as a practical and
+reproducible platform for large-scale ligand prioritization and systematic
+method comparison.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Correction to “ In Silico  Isomerization
+Produces Apt Negative Data for VHTS Validation”</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c04783/5496081/Correction-to-In-Silico-Isomerization-Produces-Apt</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c04783</guid>
+<pubDate>Thu, 17 Dec 2026 15:01:19 GMT</pubDate>
+<description>&lt;span class="paragraphSection"&gt;NextGenerationEU10.13039/100031478BG16RFPR002-1.014-0018-C01/2025&lt;/span&gt;</description>
+</item>
+<item>
+<title>PyMNPBEM: GPU-Accelerated
+Boundary Element Simulations
+of Metallic Nanoparticles</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03250/5496056/PyMNPBEM-GPU-Accelerated-Boundary-Element</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c03250</guid>
+<pubDate>Thu, 17 Dec 2026 14:01:07 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c03250/1/m_ci6c03250_0005.png?Expires=2147483647&amp;amp;Signature=MRKqz6ZsxvOPqZvo9T4WbGYWRrWIEUrcaGWBEW8jgsjP40IsTdMdFB09EyCyAC3dHKVwbc0hsvJAlxilbaqhE0Mr2oPZ4cA5c6ZMgnId2nTQO~KCTvh0SzkLIj8JGnTYhOEJHksUb6-G7~PPgg8o9BIn59WASN5ip0t9idBDLP~n~0YCz-UZiBLiRUkQLjQwF4N4xMdaFSNyQwcJQS~Fun7dY5iSDmQOqcmbc49I~5E0MetVOX89y2rd7E3gVcWnkDV79iItE8BQpeYkV-sXlziEtx3unkWMBTucjTugwLOf4A9S9h8Qd40iK3ugS7oRqj7O5Lz4rgGoNdTPm3NnYQ__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="PyMNPBEM: GPU-Accelerated
+Boundary Element Simulations
+of Metallic Nanoparticles" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Here, we present PyMNPBEM, an open-source Python implementation
+for simulating metallic nanoparticles using a boundary element method
+with optional GPU acceleration. The linear algebra at the core of
+the boundary element method can be executed on either CPU or GPU by
+changing the execution backend without algorithmic restructuring.
+PyMNPBEM offers three execution modes for CPU, single-GPU, and multi-GPU
+hardware, with single- or double-precision arithmetic available on
+the GPU. The CPU and double-precision GPU backends match the reference
+MATLAB results to the machine precision. The single-precision GPU
+backend runs around 2 orders of magnitude faster on a single GPU,
+with the speedup increasing with system size and consistent across
+the observables. PyMNPBEM is validated by reproducing the scattering
+spectra of single and coupled gold nanocubes measured by single-particle
+dark-field spectroscopy and resolves the dipolar and gap plasmon modes.
+Accessible through both a scripting interface and a graphical user
+interface, PyMNPBEM enables systematic, large-scale simulations of
+plasmonic nanostructures within an open-source Python environment.&lt;/span&gt;</description>
+</item>
+<item>
+<title>MolScrub: An Open-Source
+Tool to Generate Conformers
+and Protonate Drug-like Molecules</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02799/5495822/MolScrub-An-Open-Source-Tool-to-Generate</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c02799</guid>
+<pubDate>Thu, 17 Dec 2026 09:00:54 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02799/1/m_ci6c02799_0014.png?Expires=2147483647&amp;amp;Signature=ROMNHtZK0jiXb8ntYMf1gl1QEEnNsBCK6r7AQwgMFOKVQdK9mSD6p2rp-VpKG9qPh12ApscrCSffPV6hSpHlprR0cvMpWB7AxgmtbrTuWFfFdoL-UiRJZUZqPHjX7wYUE27RPBWE6zTxxFoj1XZqzQqIRhx5TrpM3kQyLirl7CHGiNBe1LlNYPHFCLWgmlJRaYmdR7cLLUURqbJNXK-N5bKdwL~HB2TeOz3X9tw~KTiuF1gZAMHqncfI43CrBn7ky744chx1ndiJPVmnZVbEe5OxBkk2yJsydvxhq8LltXQE7mJfNmpUq6UerA5CYrpwqbEeEoYbqkWTdBV6rU3Szw__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="MolScrub: An Open-Source
+Tool to Generate Conformers
+and Protonate Drug-like Molecules" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;We introduce MolScrub, an open-source Python-based tool
+to prepare
+drug-like molecules for structure-based simulations. MolScrub takes
+common molecular input specifications like SMILES, predicts the protonation
+states, and generates 3D structures. It is a high-throughput tool,
+having an average runtime of 0.3 to 0.5 s per molecule per CPU core.
+MolScrub returns as few protomers and conformers as is reasonable
+to avoid feeding high-energy states to downstream simulations. Protonation
+state assignment includes both p&lt;span style="font-style:italic;"&gt;K&lt;/span&gt;&lt;sub&gt;a&lt;/sub&gt; prediction
+for acid–base pairs and tautomer enumeration. During 3D-coordinate
+generation, MolScrub enumerates 6-membered ring conformations to ensure
+that the final structure is close to a global minimum. These improved
+input geometries benefit docking programs that do not change the internal
+state of small rings. MolScrub was primarily developed to generate
+high-quality ligand structures to support docking-based virtual screenings,
+but its modules (p&lt;span style="font-style:italic;"&gt;K&lt;/span&gt;&lt;sub&gt;a&lt;/sub&gt; prediction, tautomer
+enumeration, and ring geometry corrections) can be used and configured
+independently to support other applications.&lt;/span&gt;</description>
+</item>
+<item>
+<title>When Bigger Is
+Not Necessarily Better: on Model Complexity
+in Materials Informatics</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03827/5495808/When-Bigger-Is-Not-Necessarily-Better-on-Model</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c03827</guid>
+<pubDate>Thu, 17 Dec 2026 07:00:58 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c03827/1/m_ci6c03827_0001.png?Expires=2147483647&amp;amp;Signature=SpjWEBvLw96VyObKLZlfyOJfqBDF7~YbyQ1KmTbgPzj7X9zhqvbjx-OGEychVP80~hz0ar8gBvmfP6AOn~uQpAHGcMKS65H5w7kcSX9j36YxPMmqYqJJIjeMB60OThqerLsseLjNFRwINSbdC2D1J0eMzEn~oPB2jWvebhKYY2Q9DJEDFk7DXtBvMfUgiU6lE4Q9kZiRukRWq5ZqExF94CrzWWP76r-F9RdbA3zLlBDxpjvM1KC1zJmQWbBDz08zx8S1-mT119qbX8Frirj-wEJ5ZPmptl-476tg6gvxqs5nnGAYtZx3QETJ83TnhR89hiLivPTjD45HnxUnB3q5nQ__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="When Bigger Is
+Not Necessarily Better: on Model Complexity
+in Materials Informatics" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;The recent proliferation of relatively complex neural
+network (NN)
+architectures, with numbers of parameters sometimes reaching hundreds
+of millions, raises questions about whether they are the best solutions
+in all cases in which they tend to be used, especially as leaner alternatives
+exist in many applications. It is desirable to report comparisons
+with smaller and non-NN models. A good methodological choice is one
+that achieves its purpose in the simplest and most economical way,
+from both manpower cost and computational cost perspective.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Benchmarking Universal
+Machine-Learning Interatomic
+Potentials for Temperature-Dependent Elasticity of Binary and High-Entropy
+Refractory Carbides</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03686/5495791/Benchmarking-Universal-Machine-Learning</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c03686</guid>
+<pubDate>Thu, 17 Dec 2026 06:00:53 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c03686/1/m_ci6c03686_0017.png?Expires=2147483647&amp;amp;Signature=bch5MSAR~~fTR98bRM9xppVN9aMvGuGq0lOOL1eTSSJbeNXYgn~rrBmalUN8iiE3EMUTsi~QaFPXT4wekLM0M14BI~5pPPnDEXNj6ARLlXKUveKDJxj9Dvvk3rs0yhhMHU9iObTwbgkyzQYxd9sTuSLXiDOVV5aUGdtCsttSIg68-i3JIUDSBUHY8N3DM77swc5sgxQE7-z3NMl1zVBJXUvMnnYOnMksxXswkv8AYhOJnxObz4atOdzpsghzqva~-n4Itx7JIM~JnNF~50Erc6WkSe7RNrK4YcLnUCmYR8jepbYUooEqtX9d7ScuxNyYLRh0LnNxFBFlE7h-Yn6v2Q__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Benchmarking Universal
+Machine-Learning Interatomic
+Potentials for Temperature-Dependent Elasticity of Binary and High-Entropy
+Refractory Carbides" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Predicting how the stiffness of refractory carbides changes
+with
+temperature is essential for assessing their high-temperature performance,
+yet the computational cost of &lt;span style="font-style:italic;"&gt;ab initio&lt;/span&gt; molecular
+dynamics (AIMD) limits systematic investigations across compositions
+and temperatures. Universal machine-learning interatomic potentials
+(uMLIPs) offer an efficient alternative, but their accuracy for this
+task remains insufficiently established. Here, we benchmark nine uMLIPs
+against consistent AIMD reference data for five binary and two high-entropy
+(HE) carbides between 300 and 1200 K. Elastic constants and the corresponding
+bulk, shear, and Young’s moduli are obtained using stress–strain
+molecular dynamics, explicitly sampling thermal atomic motion and
+anharmonic effects beyond thermal expansion alone. We assess absolute
+elastic properties and thermal softening separately. Relative to AIMD,
+MACE-MH-1 achieves the lowest mean absolute percentage error (MAPE,
+5.7%), and MACE-MH-1 and DPA4 mini reproduce the softening most accurately
+(mean deviations of 2.5 and 2.3 percentage points). Static density
+functional theory calculations show that the general underestimation
+of stiffness mainly reflects too small AIMD volumes caused by their
+low plane-wave cutoff, whereas all uMLIPs reproduce the converged
+lattice parameters within 0.7%. After correcting for this effect,
+MACE-MH-1 performs comparably to five other models (MAPE 7.0–7.9%),
+while SevenNet-Nano and ALIGNN-FF remain the least accurate. Between
+300 and 1200 K, the moduli decrease by 11.1% on average, of which
+9.8% results from the volume expansion and 1.3% from the atomic vibrations. &lt;span style="font-style:italic;"&gt;C&lt;/span&gt;&lt;sub&gt;12&lt;/sub&gt; exhibits the largest model-dependent errors.
+The HE carbides are described with accuracy comparable to that of
+the binary carbides, indicating no apparent accuracy penalty from
+chemical complexity. Accuracy instead varies with transition-metal
+composition, with group-V carbides presenting the greatest challenge,
+particularly TaC relative to AIMD. These results identify promising
+pretrained models for finite-temperature elasticity in carbides and
+show why accurate absolute stiffness and thermal softening must be
+assessed independently.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Assessing Generalization
+in Drug–Target Interaction
+Prediction for Novel Targets and Natural Products</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03292/5495790/Assessing-Generalization-in-Drug-Target</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c03292</guid>
+<pubDate>Thu, 17 Dec 2026 06:00:53 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c03292/1/m_ci6c03292_0007.svg?Expires=2147483647&amp;amp;Signature=SAtc~Wz72VWdsyfZVxBcyoYCTI4ZXJkPCwyi5VCaXPwBLhDe4R4y8PIo~O5YSPQSr8-qj1LTF901AoRip5QIC7EePB9uV27-e215mIaM~7U4dt8hkIWWek4Q2B-HwPPuTVB7zGlFE3L0qkNj6pyORZe9BqyyOBwz-ncs-~yR057-2wXkxsRwKIki7YipDd3vR3wBED6UVL2j7~c-pKp6muLBYwzGvGEiHOGEXFXIee5PB90QItj96TcpaJywn--GPsD02Sv1KW0nOpz4UQbgwXkhdTx~bkOqYyu4e7-zhxh3M1CDa28QK1m34IrfbshWEhN-4aGiTqRyGLJOi4HQJA__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Assessing Generalization
+in Drug–Target Interaction
+Prediction for Novel Targets and Natural Products" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Drug–target interaction (DTI) prediction could
+accelerate
+drug discovery for new targets, yet whether current AI-based models
+generalize beyond familiar chemical and protein space remains unclear.
+Here, we evaluated eight representative DTI models alongside our newly
+developed BioCMB-DTI on three public benchmarks using random, cold-drug,
+and cold-protein splits, complemented by similarity-aware radial partitioning.
+Most models performed well under random splits, with best performance
+by BioCMB-DTI (AUROCs 0.916–0.947). Cold-drug splits caused
+only modest declines, whereas cold-protein splits produced greater
+variability and greater declines, with BioCMB-DTI retaining the best
+performer (AUROC 0.834–0.886). In the radial evaluation, performance
+generally declined in more distant regions of the representation space,
+with recall falling more sharply. To examine these limitations in
+a natural-product domain, we constructed NPSet from matrix-assisted
+pooled screening coupled with thermal proteome profiling (MAPS-TPP),
+comprising 626 weakly labeled positive associations involving 87 natural
+products and 447 proteins. Models retained moderate performance under
+random and cold-protein splits but approached chance under cold-drug
+evaluation. Nevertheless, a simple drug positive-rate baseline closely
+reproduced the random- and cold-protein-split performance on the original
+NPSet, indicating a substantial contribution from drug degree-associated
+label-prevalence bias. These findings indicate that estimates of DTI
+generalization are influenced by data-splitting strategies, the representational
+similarity between training and test entities, and sampling-induced
+label-prevalence bias, highlighting the need for more rigorous evaluation
+of generalization to unseen targets and compounds.&lt;/span&gt;</description>
+</item>
+<item>
 <title>ProtMutMap: Predicting
 Protein Binding Free Energy
 Changes Using Multiple-Mutation Networks</title>
@@ -4867,217 +5062,6 @@ Novel Top-5% docking scores for all five targets while maintaining
 strong novelty and chemical validity. These results establish embedding-space-guided
 fragment selection as an effective and traceable strategy for property-optimized
 molecular generation.&lt;/span&gt;</description>
-</item>
-<item>
-<title>An Integrated Ligand-
-and Structure-Based Virtual
-Screening and Experimental Strategy for the Prediction of Chemically
-Diverse GLP-1R Agonists</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c01453/5462344/An-Integrated-Ligand-and-Structure-Based-Virtual</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c01453</guid>
-<pubDate>Mon, 02 Nov 2026 13:00:43 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c01453/1/m_ci6c01453_0012.png?Expires=2147483647&amp;amp;Signature=xHKPQ89MVZzFVxXcbEusgNxTm0x6yjMs9CKhkDSdEMLHkcCy7Q9cUht~ZrlnZivsntwaDxiF2sfgsngxJYHgVjgathECP~QGOz0bNyrtUb0dJ1foFBNy6IM3IQJxe5260AkCV~Rjq0oxQaWa-BOruXVZqrwkjwS0UZ8WGeP6mzbMabpHafHQ1HP1Y6wHJjbdxdOMP1iVEvEo08FKo4Yyt2nnDMgCnZdZxJanYvsVT3b1RmiTXoDcG~SRK082tfy5cUzRlGgRzeFkKXynY1DGcUTYY1Kf-Dxj1sFd0Drd48y~gYKbhD39zcht8PspqFXBzgUwMQWpYg94juiPabcTLg__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="An Integrated Ligand-
-and Structure-Based Virtual
-Screening and Experimental Strategy for the Prediction of Chemically
-Diverse GLP-1R Agonists" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;The glucagon-like peptide-1 receptor (GLP-1R) plays a
-central role
-in metabolic regulation and is a major therapeutic target for obesity
-and diabetes. Peptide agonists, like semaglutide, targeting GLP-1R,
-remain among the most effective regulators of glucose metabolism and
-appetite. Nonetheless, recent reports of weight regain after treatment
-discontinuation sustain the interest in expanding the chemical diversity
-of GLP-1R ligands through drug discovery strategies. However, the
-structural complexity and conformational plasticity of class B1 G
-protein-coupled receptors (GPCRs) make conventional single-method
-virtual screening approaches prone to bias and limited chemotype recovery.
-Using an integrated ligand- and structure-based virtual screening
-pipeline, combining complementary ligand-based descriptors, multifingerprint
-similarity, electrostatic similarity, pharmacophore modeling, and
-multiconformation docking under a consensus-driven selection strategy,
-we identified three chemically distinct GLP-1R agonists comprising
-one nonpeptidic molecule (GQB47810), and two peptides (neuromedin
-C and DPDPE). Among them, DPDPE showed the greatest effectiveness,
-reaching nearly 100% of the maximal GLP-1 response, although with
-lower potency (EC&lt;sub&gt;50&lt;/sub&gt; = 4.3 μM). Further in vitro characterization
-confirmed that DPDPE behaved as a full agonist and exhibited dual
-agonistic activity at GLP-1R and at the glucose-dependent insulinotropic
-polypeptide receptor (GIPR, EC&lt;sub&gt;50&lt;/sub&gt; = 4.3 μM). Site-directed
-mutagenesis of the predicted binding site, with cell-surface expression
-measured for every mutant, and whole-cell competition binding against &lt;sup&gt;125&lt;/sup&gt;I-GLP-1 are consistent with direct engagement of the receptor.
-These findings establish a consensus-driven computational framework
-for chemotype-diverse agonist discovery at conformationally flexible
-GPCR targets and reveal a pentapeptide with GLP-1-like efficacy as
-a promising lead for next-generation small peptide therapeutics.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Virtual Screening, Hit Expansion, and Resynthesis:
-A Case Study in EphA2 Hit Validation</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03141/5461946/Virtual-Screening-Hit-Expansion-and-Resynthesis-A</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c03141</guid>
-<pubDate>Sun, 01 Nov 2026 20:00:32 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c03141/1/m_ci6c03141_0007.png?Expires=2147483647&amp;amp;Signature=L3mMLIfYCXpSMzHiSQl0ggdtwxM28IQpHF8YN0CgoBiN5q8cPTV4Wb95-6dNvItuSINnhgSoDhb5P5tgoKIM0gCsUQMgqj0tAcS19WxeMYy9C1OMELZPtEnUTb6~VgXxTjdKV7nRUn~iLQrcoyUpY79DGhVuxSP6r6giEt6QbgUNjoYnVm2Ioi~E~aS3mcFOxlVYBxeL-Ha99oLi3hXfZrJfIhd0t6hPD9PhM3EQJCevTlMuQwJlp1RluwCXTpj9zckxJlCQia5KZ~9ZX6EVgQHLa1Beh03WQnybX14GIc6F-d2T1k5zm4UBo19uXymbvRwtMktNkHXRtt8x7iIqCQ__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Virtual Screening, Hit Expansion, and Resynthesis:
-A Case Study in EphA2 Hit Validation" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;A virtual screening
-campaign based on the pharmacophoric features
-of the reference EphA2 antagonist UniPR1331 was performed against
-a library of commercially available compounds focused on protein–protein
-interaction modulators. Among 40 candidates selected for experimental
-testing, 5-(4-phenylpiperazin-1-yl)-2-(phenylsulfonamido)benzoic acids
-emerged as putative EphA2 antagonists. However, resynthesis of two
-representative compounds failed to reproduce the activity of the commercial
-samples. This case shows the importance of confirming chemical identity,
-purity, and biological activity using resynthesized material before
-resources are committed to SAR expansion, mechanistic studies, or
-lead optimization.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Efficiently Finding Activity Cliffs with BitBIRCH</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c00380/5461940/Efficiently-Finding-Activity-Cliffs-with-BitBIRCH</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c00380</guid>
-<pubDate>Sun, 01 Nov 2026 15:00:36 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c00380/1/m_ci6c00380_0011.png?Expires=2147483647&amp;amp;Signature=Ov3ZjE-RlPBQZ2HkIfcMoB-BZeVBOCC2H~ZAJ-IKKGgwYubkcEHW6sUTyL4XnbLiFRtJrRhd9fT5NmV9~LDJL0rcUljm7kPsGNXzwXAhFe~up6TOZwjXaReBSdnchOYMgvlPvDYNd1FrEf-bv055oqD3pDKTySoFEsIYKkO56FNKZa5wQs46umLvhRblTF6jjEmaRCT9bx50EszQp13yK49sI-rRx2LAStLVnB2FqUwRzZ6e4tzyzVK-Kw-CqZBZHjxVhy8tVlOCt8n~yKLoGN3cwrJSE6C6A8-qI~79wSGkMOgxL7gQhamcthdDHQ~3iSYt9N-GfD0pHlGrTxNs7A__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Efficiently Finding Activity Cliffs with BitBIRCH" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Activity cliffs remain
-a key challenge in computational drug design,
-defying even modern machine learning approaches. Here, we present
-a dual approach that allows either navigating a structure–activity
-landscape to quickly identify activity cliffs or avoiding them and
-identifying maximally smooth sectors of chemical space. Both methods
-are built upon the BitBIRCH clustering algorithm, so they are ideally
-suited to analyze very large compound libraries. The code is freely
-available at https://github.com/mqcomplab/BitBIRCH_AC.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Deciphering the Filamentous Organization of Human
-Liver Phosphofructokinase-1 through Highly-Coarse-Grained Modeling</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02577/5461857/Deciphering-the-Filamentous-Organization-of-Human</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c02577</guid>
-<pubDate>Sat, 31 Oct 2026 14:00:48 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02577/1/m_ci6c02577_0008.png?Expires=2147483647&amp;amp;Signature=cg5dHHTcpIY4w8KpbdxDATxVZ-EAHvldIupblfrLPf86DSmV4nu~RRc8XhoOPFMMRaqMMkRN-pP7wF4Vpoyu53JLT7pxLEEdGmf8gsJH1RVhuixdGOnH2ap9PaDgfQAeJBtiK4cw34ebIEGmE4Zf19HfLw9DJbbJvV6fvQpumw8277uGZSu-i-lTnNblp2ZLKqyTMfKEY~F8gfaK3duZi2FdrMqvqWLX9SU4JFeknhx3TnuWatr50uwarS78E7TTJ216skPayq2PETzjUj3U9qVA7ygR7lWT0MSh8lM9fetTmIkarBhOsxqsbmY1GYHAsZpjqIcrzHw3k3HGFQuLwg__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Deciphering the Filamentous Organization of Human
-Liver Phosphofructokinase-1 through Highly-Coarse-Grained Modeling" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Enzyme filamentation
-is an increasingly recognized mode of metabolic
-regulation and spatial organization, yet the relationship between
-filament-forming interactions, assembly morphology, and potential
-function remains insufficiently understood. Phosphofructokinase-1
-(PFK1), a key glycolytic enzyme, provides a prominent example: its
-liver isoform, PFKL, forms higher-order filamentous assemblies with
-distinct experimentally resolved interaction modes. Here, we develop
-a shape-based rigid-body model of human PFKL tetramers with explicit
-interaction sites derived from these filament-forming interfaces.
-The model preserves the overall tetramer geometry while remaining
-sufficiently coarse-grained to simulate the collective assembly and
-organization of many PFKL tetramers. We use this framework to determine
-how the relative strengths of the Interface 1–Interface 1 and
-Interface 1–Interface 2 interaction modes influence filament
-formation and emergent assembly morphology. We further examine how
-an attractive membrane-like surface alters PFKL organization and how
-filament formation affects the spatial colocalization of generic client
-proteins representing potential components of glycolytic assemblies.
-The simulations reveal how protein shape, interface specificity, surface
-association, client size, and interaction strength influence higher-order
-organization. Together, these results establish a structure-informed
-framework for connecting experimentally defined enzyme interfaces
-to mesoscale assembly. This framework provides a computationally tractable
-approach for investigating enzyme filament formation and membrane-associated
-protein organization.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Spatially Resolved
-Transcriptomic Correlation Improves
-the Prediction of Anticancer Drug Candidates</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02416/5461771/Spatially-Resolved-Transcriptomic-Correlation</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c02416</guid>
-<pubDate>Fri, 30 Oct 2026 22:00:33 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02416/1/ci6c02416_0006.png?Expires=2147483647&amp;amp;Signature=Q2vMFX71venm3rJfjR9pvss7DDotzX~36RpXA-SCOVL6E7oLUDc5osLgUKxO-X-b8f7dMCndF-7oA9mJtbuOG943VIkkLCe8SzEXGXj9B~tjaorvDH~OipquRikw4n7FE09npKndnd5BttM4CPgzcoWFFlBJkRQRRMUamgil8LqmaClNSgCY-~Bv1SAR~~dKMjtw9bgKYAvuDypazKEzf~r1Lx~Lsnkbpd0FBrnEgqZl8Ax8TE-l-dFvnEnEizVyCd7BuQTcAmsL7rHhkTx2NfiP6Dxt89OgNHvuJLhhSb9Q7s6KPJPypDuLyQo1ocCJMoj6oeOxj95M8uQPVKqa2g__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Spatially Resolved
-Transcriptomic Correlation Improves
-the Prediction of Anticancer Drug Candidates" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Predicting the anticancer effects of compounds is critical
-for
-computational drug evaluation. However, traditional transcriptomics-based
-virtual screening relies on bulk RNA profiling, causing intratumoral
-spatial heterogeneity to be averaged across the entire tissue and
-thereby limiting predictive accuracy. This limitation is particularly
-consequential for triple-negative breast cancer, which lacks receptor-guided
-treatment options and exhibits pronounced spatial heterogeneity that
-can obscure region-specific therapeutic vulnerabilities when assessed
-by bulk analysis alone. To address this limitation, we developed a
-spatially resolved computational framework that integrates spatial
-transcriptomics to improve the prediction of anticancer drugs. Using
-a data set of 1291 diverse compounds, we compared the predictive performance
-of conventional disease-specific bulk signatures with that of localized
-spatial gene expression signatures. Whereas bulk signatures yielded
-insufficient predictive performance, incorporating spatial information
-improved prediction accuracy. Analysis of the predicted drug rankings
-further demonstrated that the spatial layer substantially improved
-the prioritization of known anticancer drugs while also identifying
-unclassified and nononcology compounds with potential anticancer effects.
-These findings indicate that the predicted therapeutic relevance of
-a compound depends on localized transcriptomic states rather than
-representing a static property across an entire heterogeneous tumor
-section. Ultimately, the proposed method provides a robust, region-aware
-computational framework for accurately characterizing the anticancer
-properties of compounds and offers a more nuanced paradigm for transcriptomics-based
-drug evaluation.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Large Language
-Model-Driven Knowledge Graph Construction
-for Photoresist Materials</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02548/5461742/Large-Language-Model-Driven-Knowledge-Graph</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c02548</guid>
-<pubDate>Fri, 30 Oct 2026 20:00:38 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02548/1/ci6c02548_0007.png?Expires=2147483647&amp;amp;Signature=Qc-xwKUagumrcEp1i5QO0aiRJ1SMFZpviA3es8LaKPMIj4~6KJFi~RagqHGR28ecrtcdXkyjVLU-SePVSurlvE4BO2MEM3YMYMgILTChWolBIZRxkNk4Lhr5Cznw3Vd61dqC~jgbex8cuQ3miwXCY0~jaN0c-Cb8wyOZcf1Q2yEVMXunDs43DKVj~Y9w2nbB2krkPhQ9kElYHIqvpCN4WW4N0~XFZ~V-Nxa0GV-cRMJUtUhzNOs6azw1nG-prbbd2v3gis7Tm44R59Eym7a0u5qgu1vI8TstPl1TidF-k5OhU92fWClIysZe7AjVWCZWPbQpz3JFpL8voKQk8Qqr1w__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Large Language
-Model-Driven Knowledge Graph Construction
-for Photoresist Materials" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Vast knowledge dispersed across the unstructured literature
-remains
-an indispensable complement to photoresist development. However, the
-intricate relationships among formulation, processing, and performance
-are not only scattered throughout publications but also complicated
-by semantic heterogeneity and contextual ambiguity, hindering knowledge
-management that extends beyond simple retrieval. To address these
-issues, we employed large language models (LLMs) to construct a photoresist
-material knowledge graph (KG) covering synthesis, properties, and
-applications. From nearly 12,000 full-text documents, we extracted
-320,000 entities, 178,000 relationships, and 1,172,000 attribute entries.
-By integrating this KG with an LLM via a dual-path retrieval-augmented
-generation (RAG) strategy, we achieved 95.33% accuracy on a domain-specific
-question-answering task, substantially outperforming the standalone
-LLM (76.67%). This work offers a reference framework for knowledge
-management and intelligent reasoning in the photoresist field.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Enabling Computational
-Exploration of an Expanding
-Academic Chemistry Space</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02522/5461673/Enabling-Computational-Exploration-of-an-Expanding</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c02522</guid>
-<pubDate>Fri, 30 Oct 2026 16:00:35 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02522/1/ci6c02522_0006.png?Expires=2147483647&amp;amp;Signature=GCTZuRl77ED6zjRrnSYkhmwu1kVqskXAFx1U~Ip3Kol4io8B0qmJV2p7VVBVuoVvgRWXAdpQZelsMYAuAohHP2OUc9khqj9v9JL41vM3cLk3jc-RDIeriFgnMqhwresIQc7JqwYyWll~Wnc~vVu~9gryJUKzvBCYxaX~umz4sMv25df3-et91rvOcyNisksLAjOx-~mVaEtecOA5szOqcF~YY9CAc2vFUOqMBI4tCdCJ97NzL8mJ-bj70h2FZroA7k-5SgdNVptgDtW7VHlt6WsbUNToxLNUIBX3WlrNC4TQ6-TW-1D6LF5KEwLBm48sV89Dj0gpRMpC34A7MUu0Ig__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Enabling Computational
-Exploration of an Expanding
-Academic Chemistry Space" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Ultralarge
-virtual libraries have become a cornerstone
-of modern
-early stage drug discovery, enabling the rapid exploration of billions
-of compounds. The chemical space accessible to most screening campaigns,
-however, remains constrained not by the availability of building blocks,
-which are broadly shared across vendor catalogs, but by the narrow
-set of well-established reaction chemistries used to combine them.
-To address this limitation, we present the continued development of
-the Pan-Canadian Chemical Library (PCCL), a community-driven effort
-to expand the accessible chemical space beyond commercial libraries
-by incorporating synthetic reactions developed across academic laboratories
-in Canada. The current release of the PCCL is contributed by seven
-Canadian academic groups. Using broadly available commercial building
-blocks, the resulting reaction space spans on the order of 10&lt;sup&gt;17&lt;/sup&gt; theoretically reachable drug-like compounds. Moreover, using
-cheap building blocks from ChemSpace (≤\$100/100 mg), an explicitly
-enumerated and experimentally actionable sublibrary of approximately
-77 M compounds suitable for high-throughput virtual screening was
-generated. Comparison with the Enamine REAL library reveals that PCCL
-occupies a largely orthogonal chemical space, with fewer than 0.1%
-Bemis–Murcko scaffolds shared between the two libraries. Rather
-than explicitly enumerating the full 10&lt;sup&gt;17&lt;/sup&gt; compound space,
-we introduce a PostgreSQL/RDKit-backed hit-expansion framework that
-enables targeted enumeration and analog retrieval directly within
-the reaction space. The expanded PCCL demonstrates how a community-sourced
-initiative can provide a scalable mechanism to access novel chemical
-space and support early stage drug discovery against challenging and
-underexplored biological targets.&lt;/span&gt;</description>
 </item>
 </channel>
 </rss>
