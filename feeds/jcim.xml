@@ -5,6 +5,95 @@
 <link>https://pubs.acs.org/rss/jcisd8/asap.xml</link>
 <description>J.Chem.Inf.Model. (mirrored feed)</description>
 <item>
+<title>CryoLigATE: Enhancing
+the Resolvability of Cryo-EM
+Maps in Protein–Ligand Complexes Using Deep Learning</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03034/5496511/CryoLigATE-Enhancing-the-Resolvability-of-Cryo-EM</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c03034</guid>
+<pubDate>Fri, 18 Dec 2026 12:00:43 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c03034/1/ci6c03034_0007.svg?Expires=2147483647&amp;amp;Signature=uCh-jYE6gyIiRHkZ4LBiKxo4OdZ-oVHOOR5SuxxDEf9TGl0DeQkX45WaGrUSUY4alddt9fP~uZxesCW~QW3Lr79bxandSbq6RFXfIen1t3sJEGRCRVzld2oz-TGpJl6eYo~VW1GPcqbK9zNlug~u-eLownZrn4gxQ11YbjT1GYQ4g-W-zxHize6zEbBbHB6SiTFWgXubJYua6miQYm7liLQGd~EHnSzMIAMR5P-jQ8wKFuUf40CnQNWyimT3UgcS-yurvqK-E3bY4t6DXYl3Sq7QxgAumQ7-w3jjBBR0exHNe-GDgaRXpvbZc1e5uvP5N70uh2PpRV9Frkz7OrizJw__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="CryoLigATE: Enhancing
+the Resolvability of Cryo-EM
+Maps in Protein–Ligand Complexes Using Deep Learning" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Cryo-electron microscopy (cryo-EM) has become a central
+tool for
+structure-based drug discovery, yet ligand-binding sites often remain
+substantially less well resolved than the surrounding protein, limiting
+reliable atomic interpretation. Although deep-learning methods have
+substantially improved overall cryo-EM map quality, their predominantly
+protein-focused training limits their ability to recover ligand density.
+Here we present CryoLigATE, a deep learning framework specifically
+designed to enhance densities associated with protein-bound ligands
+in cryo-EM maps. We curate a chemically and structurally diverse data
+set of more than 6000 protein–ligand complexes from the EMDB
+and PDB, encompassing drug-like molecules, lipids, steroids, carbohydrates,
+and other ligand classes, and trained a hybrid convolutional-transformer
+network to enhance local density around binding pockets. During inference,
+CryoLigATE automatically extracts the target region from a preliminary
+atomic model, requiring no manual map preparation and completing localized
+refinement in seconds on a desktop GPU. Evaluation on an independent
+test set of 649 complexes demonstrates substantial improvements in
+ligand resolvability, particularly for maps with poorly resolved binding
+sites, while preserving high-quality experimental densities. The enhanced
+maps recover chemically meaningful features, including ligand functional
+groups and topological continuity, enabling more confident atomic
+modeling. Because the network can also produce ligand-like density
+from learned priors where the experimental signal is weak or absent,
+we provide an omit control that identifies the density supported by
+the data and recommend that CryoLigATE maps be interpreted together
+with the original map rather than as independent evidence for a ligand.
+By learning the structural diversity of ligand features, CryoLigATE
+addresses a longstanding limitation of cryo-EM map enhancement and
+provides a useful framework for improving structural interpretation
+and structure-guided drug discovery.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Cross-LLM and Cross-Judge
+Validation of Retrieval-Augmented
+Generation for Materials Science: A Benchmark on NASICON-Type Solid
+Electrolytes</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02900/5496508/Cross-LLM-and-Cross-Judge-Validation-of-Retrieval</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c02900</guid>
+<pubDate>Fri, 18 Dec 2026 12:00:43 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02900/1/ci6c02900_0007.png?Expires=2147483647&amp;amp;Signature=R4Ls9bDwTBdqdjB0lBGxCF-0I2zeHDGY0YxYHJoQl4pquQZv3Pxd2AQgVFo~e2F5t3eRCAG7ENHouGV34D7GOynMYwp2Skol5RfacOw9vvG53~Pk0KJ9NSkRLQzs5Xsj08rcMOmz1HZwx6f-bFKwf9INGBn2XyfXt3B3vq4Wn7MhmRFscXnSz8Dw37q1wx~dZlmaQas7viuJsDn0SBncnLN5d-KrX~6vxPzLp~lEl1ZixAgO0lJPGpf6mry5QBW2fusvZRLrQN6xOBEM3gVLbn4Bcq8sjW~KEG-Owb6lMsjBnGft~GHQyzuUD1rsEfvh7qiwXi38jP5N5LL~ZsnRqw__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Cross-LLM and Cross-Judge
+Validation of Retrieval-Augmented
+Generation for Materials Science: A Benchmark on NASICON-Type Solid
+Electrolytes" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Retrieval-augmented generation (RAG) with large language
+models
+(LLMs) is increasingly used to extract knowledge from the materials
+science literature, yet the robustness of its automated evaluation
+by LLM judges remains largely unvalidated. We present a benchmark
+on NASICON-type sodium solid electrolytes (typified by Na&lt;sub&gt;1+x&lt;/sub&gt;Zr&lt;sub&gt;2&lt;/sub&gt;Si&lt;sub&gt;&lt;span style="font-style:italic;"&gt;x&lt;/span&gt;&lt;/sub&gt;P&lt;sub&gt;3-x&lt;/sub&gt;O&lt;sub&gt;12&lt;/sub&gt;) probing both RAG generation performance and the reliability
+of its automated evaluation: 12 LLM generators were scored on 48 curated
+questions over 1982 literature-derived records by three commercial
+LLM judges, with two open-weight judges and two human experts included
+for calibration. Three findings are central. First, answer correctness
+anchored to gold references is robust: per-question scores agree closely
+across judges (&lt;span style="font-style:italic;"&gt;r&lt;/span&gt; = 0.845–0.989) and with human
+experts (&lt;span style="font-style:italic;"&gt;r&lt;/span&gt; = 0.83–0.94). Second, the reference-free
+faithfulness metric is sensitive to both the choice of judge and the
+scoring configuration (i.e., prompt operationalization and judge output
+token budgets). Under a uniform operationalization with audited judge
+responses, own-family scoring effects are largely absent, with a single
+residual signature (one judge scores its own flagship-tier generations
+at exactly 1.0); valid bias claims require nonresponse audits and
+disclosure of the full scoring configuration. Third, with matched
+output budgets, three independent runs per configuration, and token-log-verified
+manipulations, increasing reasoning intensity produced no measurable
+improvement in correctness; all three within-family comparisons meet
+the prespecified ±0.10 equivalence criterion on the three-judge
+mean. Furthermore, the top generator group shows no statistically
+detectable correctness differences under the benchmark’s scoring
+rule; aggregate separation largely reflects abstention policy rather
+than the quality of attempted answers, cost and quality are largely
+decoupled among non-Google model families, and open-weight judges
+require calibration before adoption. We distill these findings into
+a practical protocol for materials-science RAG evaluation─prioritizing
+reference-anchored metrics, employing multiple judges, incorporating
+negative controls, performing human expert calibration, reporting
+reproducibility metadata, and auditing nonresponses─and release
+the database, evaluation suite, result JSONs, and analysis scripts
+as a reproducible foundation.&lt;/span&gt;</description>
+</item>
+<item>
 <title>LigQ2: a Modular
 Framework for Protein Sequence-Guided
 Ligand Prioritization and Chemical Retrieval</title>
@@ -4997,71 +5086,6 @@ was consistent with the findings of the previous research. This paper
 suggests that the obtained embeddings, which combine the structural
 information and annotations of compounds, are useful descriptors for
 classifying the chemical roles of the compounds.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Benchmarking Machine
-Learning Models for Viral Nanobody
-Epitope Prediction</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02430/5462537/Benchmarking-Machine-Learning-Models-for-Viral</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c02430</guid>
-<pubDate>Tue, 03 Nov 2026 01:00:38 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02430/1/m_ci6c02430_0010.png?Expires=2147483647&amp;amp;Signature=qX1SJ7-Pt0EBcD78-hLDh2UxCPkheIoosbetSBcAzbHgbN0T9T6Mn9vhzRQpQytObTR-XSY7bpUApcn6p9GjNbmaXk7CI6xIGq4OU-W31sI5Z33axVD~Dzvrf74KYSqbWCOxxSEvQ25a0nJK0b8Qpwt1Plcji7fzWEC636Ty-99PjFZDbFYG9bQ8QSaE3DfabeFgDMLVn-u5W7dvbWrHFfzP5akx~8NVBJmkVk1lvsXkK8tKZOLHRRJhm4g-lQFhPdTdVrki2xGhL6s57Zg2QRLVTuLrdBJN1Y33QPH~HQ02pOnrzlvRxKwWBYZ-lk~uJFU7ZutgmpSnoZc7NYFBiA__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Benchmarking Machine
-Learning Models for Viral Nanobody
-Epitope Prediction" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Rapid development of therapeutics against emerging viral
-pathogens
-increasingly depends on machine learning (ML), both to generate candidate
-binders and for structural validation. Nanobodies (Nbs), or single-domain
-antibodies, are promising antiviral therapeutics, but accurate &lt;span style="font-style:italic;"&gt;in silico&lt;/span&gt; prediction of viral epitopes remains challenging.
-Here we benchmark three ML-based structure prediction models, Boltz-2,
-Chai-1 and AlphaFold3 (AF3), against a curated data set of viral antigen-nanobody
-complexes deposited after the AF3 training cutoff. AF3 outperformed
-the other models: success (interface DockQ &amp;gt; 0.23) rose from 33%
-with
-a single seed to 50% and 65% with 10 and 100 seeds-per-target, respectively,
-compared with 18% for Boltz-2 and 30% for Chai-1. Using an expanded
-data set, we evaluated confidence metrics and found that a strict
-ipTM cutoff of 0.8, or a combination of ipTM ≥ 0.6 with a CDR3
-loop pLDDT ≥ 60, reliably excluded incorrect predictions while
-retaining most successful ones. We further establish best practices
-for two AF3-specific capabilities, the choice of antigen multimeric
-state and the inclusion of &lt;span style="font-style:italic;"&gt;N&lt;/span&gt;-glycosylation, both
-of which can be decisive for epitope success depending on the target.
-Finally, we apply these guidelines to two design problems: ranking
-a library of VEEV-neutralizing nanobodies and mapping the epitope
-of the broadly neutralizing nanobody CC3 across homologous alphavirus
-antigens. These results provide a practical framework for ML-based
-viral nanobody epitope prediction and design.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Aligning Molecules
-and Fragments in a Shared Embedding
-Space for Property-Aware Fragment Selection</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c01840/5462429/Aligning-Molecules-and-Fragments-in-a-Shared</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c01840</guid>
-<pubDate>Mon, 02 Nov 2026 16:00:37 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c01840/1/m_ci6c01840_0016.svg?Expires=2147483647&amp;amp;Signature=QlhpBUJYanT3RdinF~PVutYoePHpbFBF~3tP-KJoWKo3Xs9hFgODnHKhJhJz9VOwAnedqLaQ8OWnk4sAWR3~4FatgvAdfh-J6cIkZ5E3N1fy8fC9jfVkPW9oRBmnHsGMkC2mSmyExhCTeWq1rOmzXI7wxuydf7o5PpL5QhMx6mLEFD1hidQNOhdVIM7vDHeezWGWZa-avamAlZ~LcE3h7hGIYqCD-b088baQBlgZgWje7Nqm5wTTcabrwqe7D-~dUBpzHwQc9flaxy4~5of4UBN1mDDI-4INGXm75ccAut3iGysqi-Ro7AiKgYiXkg78hiXJdDgUFiuSwYFgsIfIUA__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Aligning Molecules
-and Fragments in a Shared Embedding
-Space for Property-Aware Fragment Selection" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Fragment-based molecular design offers a chemically grounded
-strategy
-for exploring drug-like chemical space, yet identifying fragments
-that are both chemically feasible and relevant to a target property
-remains challenging. Fragment-level attribution is inherently ambiguous
-because each molecule contains multiple fragments and the same fragment
-can occur in molecular contexts with different property values. We
-introduce Molecule–Fragment Representation Alignment for Generation
-(M-FRAG), a property-aware framework that aligns molecules and fragments
-in a shared embedding space. M-FRAG organizes fragments according
-to their local relationships with parent molecules and their global
-distribution across molecular properties. Candidate fragments are
-then prioritized by their distance and distributional proximity to
-property-relevant molecular regions and used to guide reinforcement-learning-based
-molecular assembly. Across five docking-based multiobjective optimization
-tasks, M-FRAG improves the novel hit ratio by up to 58.00% over the
-strongest locally evaluated primary baseline and achieves the best
-Novel Top-5% docking scores for all five targets while maintaining
-strong novelty and chemical validity. These results establish embedding-space-guided
-fragment selection as an effective and traceable strategy for property-optimized
-molecular generation.&lt;/span&gt;</description>
 </item>
 </channel>
 </rss>
