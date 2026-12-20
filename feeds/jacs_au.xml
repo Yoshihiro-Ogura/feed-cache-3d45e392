@@ -5,6 +5,13 @@
 <link>https://pubs.acs.org/rss/jaaucr/asap.xml</link>
 <description>J.Am.Chem.Soc. Au (mirrored feed)</description>
 <item>
+<title>Heterospectral Machine Learning for Cross-Spectroscopic Prediction: From Resource-Efficient Measurements to High-Resolution Solid-State NMR</title>
+<link>https://pubs.acs.org/jaaucr/article/doi/10.1021/jacsau.6c01628/5497229/Heterospectral-Machine-Learning-for-Cross</link>
+<guid>http://dx.doi.org/10.1021/jacsau.6c01628</guid>
+<pubDate>Sat, 19 Dec 2026 12:00:39 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jaaucr/pap/10.1021_jacsau.6c01628/1/m_au6c01628_abs.png?Expires=2147483647&amp;amp;Signature=qsyecfOjQYIgmsv7rUmTi9H0Bo9p8AYP4y0H2GaiewxuNBt47mNeBFhOpbvZyo2M~ozj4M1XxogY5Xxr-effgtYM-3AnVWW~x8pC~3kY-4EEz0jKdYRevW71u6TEie--Lpohbnw-bsuG6D~i3cZ3ucKvhvbgyHWz~~AAufzf-K2gLGNEyfplXtVMtnK37wS8Z90om~TbQtA-VdXnY-IkZA~cH8Ck5iMHfuglRoqFQRIk0QYuyTDYchruStMaB9BawCmA-O0T8GLWWGo-JM0X8ThtaNpbkLhrhEi-FgR3n0CkV~ON5WxqBscHt7GFR~tBT7~FdXmi~U6oLp0cxbLNOA__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Heterospectral Machine Learning for Cross-Spectroscopic Prediction: From Resource-Efficient Measurements to High-Resolution Solid-State NMR" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Obtaining structurally rich information from measurements that are fast, selective, or experimentally accessible remains a central challenge in the analysis of complex molecular and materials systems. Different spectroscopic techniques provide complementary representations of the same underlying structural variability, but these representations are rarely connected at the level of complete spectra. Here we introduce heterospectral machine learning as both a practical analytical concept and a broader strategy for domain-calibrated cross-spectroscopic prediction. By combining factor analysis with reduced-rank regression, experimentally accessible predictor spectra are linked to structurally richer solid-state NMR responses through explicit low-dimensional transformations. The same framework is demonstrated across three chemically distinct systems: &lt;sup&gt;27&lt;/sup&gt;Al → &lt;sup&gt;29&lt;/sup&gt;Si MAS NMR prediction in aluminosilicate geopolymers, &lt;sup&gt;19&lt;/sup&gt;F/FTIR → &lt;sup&gt;13&lt;/sup&gt;C prediction in polymorphic atorvastatin, and &lt;sup&gt;23&lt;/sup&gt;Na/FTIR → &lt;sup&gt;13&lt;/sup&gt;C prediction in alginate−pectin networks. Cross-validation and external testing demonstrate the feasibility of accurate spectral prediction for samples adequately represented within the calibrated structural domain, while also revealing limitations when this domain is insufficiently covered. The core transformation matrix &lt;span style="font-style:italic;"&gt;C&lt;/span&gt; and prediction matrix &lt;span style="font-style:italic;"&gt;M&lt;/span&gt; provide explicit, inspectable representations of the learned empirical cross-spectroscopic relationships in latent and original spectral coordinates, respectively. These results support heterospectral prediction as a domain-aware approach for using resource-efficient measurements to predict structurally resolved spectroscopic readouts. Integration of this framework with automated synthesis and property-oriented modeling offers a prospective pathway toward accelerated, closed-loop structural screening, while exploratory prediction for paramagnetically broadened systems highlights both the potential and current limits of the approach.&lt;/span&gt;</description>
+</item>
+<item>
 <title>Total Syntheses of Deoxyasperolide A, Asperolide A and Its Enhancement of HRAS-SOS1 Binding</title>
 <link>https://pubs.acs.org/jaaucr/article/doi/10.1021/jacsau.6c01819/5497012/Total-Syntheses-of-Deoxyasperolide-A-Asperolide-A</link>
 <guid>http://dx.doi.org/10.1021/jacsau.6c01819</guid>
@@ -2721,35 +2728,6 @@ this work contributes to the advancement of photoactive complexes
 based on abundant first-row transition metals and identifies new opportunities
 for photophysics and photochemistry compared to well-established noble
 metal-based coordination compounds.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Electrochemical Platform
-for Automated Design-of-Experiment
-Optimization of Ni-Catalyzed Cross-Electrophile Coupling Reactions</title>
-<link>https://pubs.acs.org/jaaucr/article/doi/10.1021/jacsau.6c01220/5434835/Electrochemical-Platform-for-Automated-Design-of</link>
-<guid>http://dx.doi.org/10.1021/jacsau.6c01220</guid>
-<pubDate>Tue, 22 Sep 2026 05:00:53 GMT</pubDate>
-<description>&lt;p&gt;&lt;a href="https://pubs.acs.org/jaaucr/article/doi/10.1021/jacsau.6c01220/5434835/Electrochemical-Platform-for-Automated-Design-of"&gt;&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jaaucr/pap/10.1021_jacsau.6c01220/1/m_au6c01220_0006.svg" alt="Graphical abstract" style="max-width:100%;height:auto;" /&gt;&lt;/a&gt;&lt;/p&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Electrosynthetic
-organic reactions have advanced significantly
-in recent years, but their adoption for large-scale applications remains
-limited. Here, we report an automated experimental platform designed
-to facilitate translation of small-scale chemical and electrochemical
-redox reactions into robust larger-scale electrochemical processes.
-This platform, which integrates a commercial chemical synthesis workstation,
-peristaltic pumps, and a potentiostat, is equipped to conduct an automated
-sequence of batch experiments to optimize standard variables, such
-as stir rate and temperature, in addition to variables unique to electrosynthesis,
-such as applied current and total charge passed. Analysis of these
-variables using a design-of-experiment (DoE) approach accelerates
-identification of optimal reaction conditions and translation of mg-to-multigram
-operations. To evaluate the DoE optimization protocol and experimental
-platform, four Ni-catalyzed C(&lt;span style="font-style:italic;"&gt;sp&lt;/span&gt;&lt;sup&gt;2&lt;/sup&gt;)–C(&lt;span style="font-style:italic;"&gt;sp&lt;/span&gt;&lt;sup&gt;3&lt;/sup&gt;) cross-electrophile coupling reactions were
-selected from the literature that were originally conducted on a 0.2–0.4
-mmol scale with chemical or electrochemical reduction methods. Each
-reaction was successfully scaled by a factor of 30–250, delivering
-up to 20 g (100 mmol) of isolated product. These results show how
-small-scale redox reactions may be rapidly translated to scalable
-electrosynthetic processes.&lt;/span&gt;</description>
 </item>
 </channel>
 </rss>
