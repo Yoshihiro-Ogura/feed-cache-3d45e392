@@ -5,6 +5,27 @@
 <link>https://pubs.acs.org/rss/acbcct/asap.xml</link>
 <description>ACS Chemical Biology (mirrored feed)</description>
 <item>
+<title>Chemoproteomic Mapping of Polyphosphate-Sensitive Lysines in Human Cell Proteomes</title>
+<link>https://pubs.acs.org/acbcct/article/doi/10.1021/acschembio.6c00817/5497872/Chemoproteomic-Mapping-of-Polyphosphate-Sensitive</link>
+<guid>http://dx.doi.org/10.1021/acschembio.6c00817</guid>
+<pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/acbcct/pap/10.1021_acschembio.6c00817/1/m_cb-2026-008178_0005.png?Expires=2147483647&amp;amp;Signature=0ozb0EqrZLxYyTsIbgSNRzpP11JPHmJwSgppUlekmyee8fw0mY0847NGQePZJq5BkxYlXcj3SLEIgpuX3TfAOZqFUNY-rjCQIqB11qAJby8E~Th0BoH~seN~fav0DUjszxe~Kur9-tOp6pMjyOc6HYp76JGpQZCTkfBalAec2aScAlsSkbN6nRGwI3PtQ9i5fFqwec9xydCl1TNfpz3AtTi0wWORk-erVFZTdmXr~h7TNZRO-xUFLyG02SU3ZRpOC5rG9e-TJirijXlYckOVLZI6NQNdUmHt5L44aBHyCSVNKAuDejIQFswmoMLQEdA2sgeraNKd~xlBREHA0Sc7cg__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Chemoproteomic Mapping of Polyphosphate-Sensitive Lysines in Human Cell Proteomes" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Protein association with inorganic polyphosphate (polyP), including lysine polyphosphorylation, is an unusual regulatory mode, yet systematic residue-resolved approaches in mammalian proteomes are limited. We developed a competitive chemoproteomic strategy using a lysine-reactive probe, TMT-based quantification, and protein-abundance normalization to identify lysines whose reactivity changes upon polyP exposure in complex cell lysates. This identified 163 stringent polyP-sensitive sites across 106 proteins from HEK293T, HeLa, and HCT116. The proteins were enriched in nucleolar, RNA-associated, and chromatin processes. Sequence analysis revealed that polyP-sensitive lysine sites lack a consensus motif and show no simple relationship with global lysine content or net charge. However, polyP-sensitive sites were significantly enriched in local lysine density (23.31% vs 13.82%, &lt;span style="font-style:italic;"&gt;p&lt;/span&gt; = 0.0018) and local lysine count independently predicted polyP sensitivity. Biochemical validation of candidates, including histone H1.4, confirmed the dataset's utility. This study establishes a residue-centric chemoproteomic framework and provides a site-resolved resource that expands the candidate landscape beyond previous sequence- and protein-level screening.&lt;/span&gt;</description>
+</item>
+<item>
+<title>AlphaFold-Based Optimization of a Single-Domain Antibody Targeting Aβ42</title>
+<link>https://pubs.acs.org/acbcct/article/doi/10.1021/acschembio.6c00672/5497741/AlphaFold-Based-Optimization-of-a-Single-Domain</link>
+<guid>http://dx.doi.org/10.1021/acschembio.6c00672</guid>
+<pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/acbcct/pap/10.1021_acschembio.6c00672/1/m_cb-2026-00672k_0006.png?Expires=2147483647&amp;amp;Signature=cDTyTXN3SvtjNFFvehsIgB6EMAJ4-MfWcG-8NThLk~l6pKaP-43JIs47uYkC0k-W5IpXxurF2c0EyRwa4VnapDMwtYeqij-N7SsK8WFcBIWllBn4VRPUgyTC3K7B-ehFJIbN9Bp8AFmV-tYhqB4fCopeFwfqPXPOX6LWb957Gnw-NInKmyEcLnzfy8xRuzgjTAmmGxCpLUwqSjoJg4Mos2YApB1LehxYa7T8NREp4OkLxKj7m1ir1CYAfkiV~2gO9zMYm-E-bvQVy4NwfKefORFd9aqDcT0LBlAwQ8Fs2D4BzJvn9HlFjjef4VeQx8C8uvYWkq9DnxzoKEy9GErpKg__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="AlphaFold-Based Optimization of a Single-Domain Antibody Targeting Aβ42" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Antibodies can now be designed de novo to recognize predefined epitopes on folded proteins. For short, disordered epitopes, however, predicting the antibody–antigen interface with sufficient accuracy to guide functional optimization remains challenging. Here, we present an AlphaFold-guided strategy for optimizing single-domain antibodies that inhibit the aggregation of amyloid-β42 (Aβ42), a peptide implicated in Alzheimer’s disease. We recast paratope-epitope recognition as a folding problem by grafting candidate CDR3 and target epitope sequences onto a stable β-hairpin scaffold. The mean predicted local distance difference test score over the grafted residues (sub-pLDDT) was then used as a computational screening metric. Starting from previously characterized antibodies, we generated and screened candidate CDR3 sequences and selected four designs for experimental evaluation. All four designed antibodies retained the β-sheet-rich fold of the framework and delayed Aβ42 amyloid fibril formation in vitro. These results support the use of AlphaFold-derived confidence scores to guide the functional optimization of single-domain antibodies that modulate Aβ42 aggregation.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Bacterial Membrane Vesicles as Versatile Elicitors for Accessing Structurally Unprecedented Natural Products</title>
+<link>https://pubs.acs.org/acbcct/article/doi/10.1021/acschembio.6c00626/5497576/Bacterial-Membrane-Vesicles-as-Versatile-Elicitors</link>
+<guid>http://dx.doi.org/10.1021/acschembio.6c00626</guid>
+<pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/acbcct/pap/10.1021_acschembio.6c00626/1/m_cb-2026-00626q_0005.png?Expires=2147483647&amp;amp;Signature=FJYjFW5Oz~56a9pKTowGJ6Y1eNBjR6ABFtHMHgDh0dCqLamVgF8SYx9boNr8dDTUBJ76oVNkeoIrEBSssCUaqM6DH0W9zVV9Tn3MX~hOTBGWed178axRKET0E8cVJ1WhHGH2A7hLRGobA6ByHkLmIAecmNa7mZMs~0aLmBzN-DwlrNEaeb9vqbl~B4Jmwu5JIlRxv2MRwec6n3~npmeg0pTgQpptYh4-d3W2wBOhGgGXt1XwEIpFe1tCfVS9NLUASrWzsXVdelTNOKfxDXd0eQWlys24lr7nSsiskFQzimbruEyb7XIHRlnK0iN5zG~meAhafGIYT-LzOEPx1kNfhQ__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Bacterial Membrane Vesicles as Versatile Elicitors for Accessing Structurally Unprecedented Natural Products" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Bacteria produce diverse natural products encoded by biosynthetic gene clusters (BGCs), yet many BGCs remain silent under standard laboratory conditions, limiting access to chemically unique natural products. Although elicitor-based strategies offer a promising solution, the diversity and general applicability of effective elicitors have not been systematically explored. Here, we employed bacterial membrane vesicles (MVs) as naturally occurring stimuli capable of activating cryptic metabolite production across phylogenetically diverse bacteria. We isolated MVs with distinguishable biochemical characteristics from eight bacterial strains. Comprehensive metabolomics revealed that all tested MVs induced diverse metabolites in taxonomically distant bacteria, while each MVs elicited distinct metabolic profiles, indicating intrinsic elicitor specificity. Notably, we discovered two unprecedented natural products featuring a symmetric dispirocyclic scaffold, whose structures were determined by microcrystal electron diffraction (microED). These findings establish MVs as versatile elicitors for expanding natural product chemical space and reveal their unrecognized role in broadly regulating secondary metabolism.&lt;/span&gt;</description>
+</item>
+<item>
 <title>Beyond the Thiol: Empowering Phage Display through Chemical, Enzymatic, and Genetic Alterations of Diverse Functional Groups</title>
 <link>https://pubs.acs.org/acbcct/article/doi/10.1021/acschembio.6c00892/5496179/Beyond-the-Thiol-Empowering-Phage-Display-through</link>
 <guid>http://dx.doi.org/10.1021/acschembio.6c00892</guid>
@@ -1032,27 +1053,6 @@
 <guid>http://dx.doi.org/10.1021/acschembio.6c00257</guid>
 <pubDate>Thu, 02 Jul 2026 02:42:25 PDT</pubDate>
 <description>&lt;p&gt;&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/acbcct/21/7/10.1021_acschembio.6c00257/1/m_cb6c00257_0010.png" alt="TOC Graphic" /&gt;&lt;/p&gt;&lt;div&gt;&lt;cite&gt;ACS Chemical Biology&lt;/cite&gt;&lt;/div&gt;&lt;div&gt;DOI: 10.1021/acschembio.6c00257&lt;/div&gt;</description>
-</item>
-<item>
-<title>[ASAP] Spectroelectrochemical Insight into Reaction Mechanisms of Cell-Penetrating Peptides on Charged Membrane Surfaces</title>
-<link>http://dx.doi.org/10.1021/acschembio.6c00242</link>
-<guid>http://dx.doi.org/10.1021/acschembio.6c00242</guid>
-<pubDate>Tue, 30 Jun 2026 12:00:00 PDT</pubDate>
-<description>&lt;p&gt;&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/acbcct/21/7/10.1021_acschembio.6c00242/1/m_cb6c00242_0005.png" alt="TOC Graphic" /&gt;&lt;/p&gt;&lt;div&gt;&lt;cite&gt;ACS Chemical Biology&lt;/cite&gt;&lt;/div&gt;&lt;div&gt;DOI: 10.1021/acschembio.6c00242&lt;/div&gt;</description>
-</item>
-<item>
-<title>[ASAP] Development of Next-Generation Fluoroacetamidine-Containing Activity-Based Probes for the Selective Labeling of the Protein Arginine Deiminases (PADs)</title>
-<link>http://dx.doi.org/10.1021/acschembio.6c00314</link>
-<guid>http://dx.doi.org/10.1021/acschembio.6c00314</guid>
-<pubDate>Tue, 30 Jun 2026 11:47:27 PDT</pubDate>
-<description>&lt;p&gt;&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/acbcct/21/7/10.1021_acschembio.6c00314/1/m_cb6c00314_0008.png" alt="TOC Graphic" /&gt;&lt;/p&gt;&lt;div&gt;&lt;cite&gt;ACS Chemical Biology&lt;/cite&gt;&lt;/div&gt;&lt;div&gt;DOI: 10.1021/acschembio.6c00314&lt;/div&gt;</description>
-</item>
-<item>
-<title>[ASAP] Intracellular Delivery of Peptides and Proteins with an Engineered Membrane Translocation Domain</title>
-<link>http://dx.doi.org/10.1021/acschembio.6c00383</link>
-<guid>http://dx.doi.org/10.1021/acschembio.6c00383</guid>
-<pubDate>Tue, 30 Jun 2026 10:19:21 PDT</pubDate>
-<description>&lt;p&gt;&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/acbcct/21/7/10.1021_acschembio.6c00383/2/m_cb6c00383_0008.png" alt="TOC Graphic" /&gt;&lt;/p&gt;&lt;div&gt;&lt;cite&gt;ACS Chemical Biology&lt;/cite&gt;&lt;/div&gt;&lt;div&gt;DOI: 10.1021/acschembio.6c00383&lt;/div&gt;</description>
 </item>
 </channel>
 </rss>

@@ -5,6 +5,63 @@
 <link>https://pubs.acs.org/rss/chreay/asap.xml</link>
 <description>Chem.Rev. (mirrored feed)</description>
 <item>
+<title>Polyhalide Reservoir
+Control in Aqueous Halide Flow
+Batteries</title>
+<link>https://pubs.acs.org/chreay/article/doi/10.1021/acs.chemrev.6c00721/5497837/Polyhalide-Reservoir-Control-in-Aqueous-Halide</link>
+<guid>http://dx.doi.org/10.1021/acs.chemrev.6c00721</guid>
+<pubDate>Mon, 21 Dec 2026 21:00:37 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/chreay/pap/10.1021_acs.chemrev.6c00721/1/m_cr6c00721_0022.png?Expires=2147483647&amp;amp;Signature=E8sHPlBuzMM7-nNWl9cf59xh5imcTtQlzhrKWtD~dbOV6U-~6pQ0Vw8da7pxfVtJQEekCsvTOC4TFSmJC9N0rZCsU0AOOqkd4maHvpIFf1J1d3F1NqVnWV4Rj3ElWiHAl9hTKzhJ8WUeJaQZaNj7P4PZ2BSAETL~kVYqyws8x88joXSzbAdI21lMp~cyEMHdGys8vLWsB9DBRfVBteQH6pcO~NMl~UT87JscL5esYFFdvyw4D0LsglWQXitasVzBt7vy7BOCKF7eF9bqBJfuFUMbg6TYAhtoUIDwXq0SVcMTykjDodus-vh~OeFcoE5vMvklQLts32ozgcAjzROdvw__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Polyhalide Reservoir
+Control in Aqueous Halide Flow
+Batteries" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Halide catholytes offer high redox-equivalent density,
+abundant
+feedstocks, and rapid interfacial kinetics, but their charged electrolytes
+are not single X&lt;sub&gt;2&lt;/sub&gt;/X&lt;sup&gt;–&lt;/sup&gt; couples. They are
+condition-dependent distributions of molecular halogen, trihalides,
+high-order polyhalides, mixed-halide species, ion pairs, and phase-
+or host-localized states whose chemical potentials and exchange rates
+vary with composition, state of charge, temperature, and device location.
+Most prior reviews organize this field by cell chemistry, halogen,
+component, or material family. Here, we instead examine how molecular
+complexants, phase-forming agents, hosts, membranes, and interfaces
+convert total oxidized-halogen inventory into usable current. We connect
+four measurable quantities: reactive-halogen activity, reservoir-exchange
+time, halogen-equivalent transport flux, and rate-dependent accessible
+capacity. Stronger binding or greater uptake is not intrinsically
+beneficial. Useful control suppresses volatility, corrosion, and crossover
+while preserving rapid release, low resistance, and reversible electrode
+access. We conclude with an evidence hierarchy, normalized reporting
+requirements, and design rules for matching reservoir chemistry to
+the membrane, electrode, and operating window.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Machine Learning
+Interatomic Potentials for Accurate,
+Large-Scale Simulations of Materials</title>
+<link>https://pubs.acs.org/chreay/article/doi/10.1021/acs.chemrev.6c00401/5497835/Machine-Learning-Interatomic-Potentials-for</link>
+<guid>http://dx.doi.org/10.1021/acs.chemrev.6c00401</guid>
+<pubDate>Mon, 21 Dec 2026 21:00:37 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/chreay/pap/10.1021_acs.chemrev.6c00401/1/m_cr6c00401_0011.png?Expires=2147483647&amp;amp;Signature=3U5Gpyou-E64XE8JxSmAe1hYk~B15wjvFny~nsXlrCjYtY5MrvQQuLEMZyy~vrQgNjmIlEkwTulKjzK83RXfWe4uFWwyADIqrMtAqHZ86dig0H4heXPur~m6ETplNeptMpR1Ql7oarTErbvdP73kLQ875gL3ZMtXv7b21h5CBmiy-M6qp9DifO091Zf4TtS0C7cxWB-~GO8g4FXiBxVNscDIQOb1z6FY3CEzCDtMN9GtOAHoRirUu1x2QRHKb3phIAaWubYkGau69BPsFXP1OCWO7fVY5ZfBJM1C-kQWtP5xgk1TUcx2S9MhfjDXV6EC0PcohX8O6Fzx4j6N6BSFXw__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Machine Learning
+Interatomic Potentials for Accurate,
+Large-Scale Simulations of Materials" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Machine learning interatomic potentials (MLIPs) have
+matured from
+narrow, system-specific models into general-purpose tools that combine
+near–ab initio accuracy with the scalability of classical IPs,
+enabling atomistic simulations of diverse materials at length and
+time scales previously inaccessible to electronic-structure methods.
+This review provides a comprehensive, practitioner-oriented survey
+of MLIPs, with an emphasis on architectures, data and training, benchmarking,
+and application in materials science. We trace the evolution of MLIP
+architectures from local-environment descriptors and complete basis
+expansions through graph neural networks to the graph atomic cluster
+expansion framework that unifies many of these developments. We review
+extensions that incorporate long-range electrostatics, many-body dispersion,
+and magnetism. We critically examine the construction of large-scale
+reference data sets and benchmarks. We conclude by identifying open
+challenges and outline emerging opportunities for MLIPs in materials
+design and discovery.&lt;/span&gt;</description>
+</item>
+<item>
 <title>Surface Passivation
 for Efficient and Stable Perovskite
 Photovoltaics</title>
