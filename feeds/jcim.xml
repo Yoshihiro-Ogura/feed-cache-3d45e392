@@ -5,6 +5,120 @@
 <link>https://pubs.acs.org/rss/jcisd8/asap.xml</link>
 <description>J.Chem.Inf.Model. (mirrored feed)</description>
 <item>
+<title>Predicting Collision
+Cross Sections with GRACE: Geometric
+Residual Adduct Conditioning via Early fusion</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03555/5498635/Predicting-Collision-Cross-Sections-with-GRACE</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c03555</guid>
+<pubDate>Tue, 22 Dec 2026 15:00:41 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c03555/1/m_ci6c03555_0009.svg?Expires=2147483647&amp;amp;Signature=R3Pfj9z8BFi2LrkxTHZVNgj-NaAYvhU3g-JG5XxhAUQM7zCnn5Q-Ij5QeyIxCxEb5Jt8Q1331NVqVMIEG7i1BTMNEReb2MxAPyQJIHvHiZO1P79GLdiQwNH-1M4A6OvFkCmK2V4g0HWfCb2D9yP4aULlIHkJNT1pGAmZU~pCmQq4QnGOCMGt9Bkjd3eAvv852Eq4eC86vyQhL56paCJAAb0raSOPoGkwOiv79hxnBg84kOta8gJoMO2S6lgNREb5gtQFt267Fyabpl8-YwomjxOmQxN7R3~ictqMBQaXg2ZTHkXGKHF2Fp1ehITHbTNIYnoekQTV2WNbCTlyavSY2Q__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Predicting Collision
+Cross Sections with GRACE: Geometric
+Residual Adduct Conditioning via Early fusion" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Predicting collision cross section (CCS), a property
+derived from
+ion mobility mass spectrometry, is challenging for machine learning
+models because it reflects the size, shape, and ionization state of
+a gas-phase molecular ion. We present GRACE (Geometric Residual Adduct
+Conditioning via Early fusion), a 3D CCS predictor that combines two
+inductive biases: a residual objective relative to an adduct-aware
+physical descriptor baseline and adduct conditioning within the encoder
+via a learned adduct token and low-rank attention adapters. We evaluate
+the model on a curated set of over 9,000 experimental molecule–adduct
+CCS records with splits designed to separate interpolation, scaffold
+generalization, and adduct-driven generalization and find that GRACE
+achieves the best mean percent difference among the evaluated learned
+models. It also attains the lowest mean percent difference when compared
+with four previously reported physics-based workflows. These results
+support residual learning and encoder-level adduct conditioning as
+practical inductive biases for fast, accurate CCS prediction.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Accurate Modeling
+of Acid Dissociation: Collective
+Variables, Hybrid Exchange-Correlation Functionals, and Long-Range
+Machine Learning Potentials</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03756/5498197/Accurate-Modeling-of-Acid-Dissociation-Collective</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c03756</guid>
+<pubDate>Tue, 22 Dec 2026 12:00:41 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c03756/1/m_ci6c03756_0009.png?Expires=2147483647&amp;amp;Signature=VhSsGpwGLeuzdZxHpS4Ln8tjkks6LYko2uonhnNxysNJaJee-XPk71O71wtyLWd-gW8~enqBCFK3s~Wuy69WYBovt4OFAmfwElyDNZF2nAt~W6G8qKYRsn4yyiKH45Jq15iVinKNN7QpJv9eyovcqtNJ1NBZZj5~4MZqYWZFisr0mRX8fqQHkQn1kWh8yQ5neKorTgQCjcFDtquhYJmwA~W-MxbxMZftbcvAe-rXAzzCsI8INYcI76StbW4L7Qv8Yhq7uMsPhDXSp54BJXOQBEJ8TLK3MnNnBOWHlCrFq5H8kTIfpmMzNlIpjJOFR90dEdzvCZeZnZYWdCLpA~fFpw__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Accurate Modeling
+of Acid Dissociation: Collective
+Variables, Hybrid Exchange-Correlation Functionals, and Long-Range
+Machine Learning Potentials" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Accurate and widely applicable computational predictions
+of acid
+dissociation constants (p&lt;span style="font-style:italic;"&gt;K&lt;/span&gt;&lt;sub&gt;a&lt;/sub&gt;) remain challenging.
+To confirm the accuracy and wide applicability, we employed state-of-the-art
+machine learning interatomic potentials (MLIP) to examine the significance
+of selecting collective variables (CV), the performance of hybrid
+exchange-correlation (XC) functionals (r&lt;sup&gt;2&lt;/sup&gt;SCAN0), and the
+impact of incorporating long-range electrostatic corrections on the
+MLIP for p&lt;span style="font-style:italic;"&gt;K&lt;/span&gt;&lt;sub&gt;a&lt;/sub&gt; predictions. Our results
+demonstrate that relying solely on the coordination number as the
+CV, utilizing the meta-GGA functional (r&lt;sup&gt;2&lt;/sup&gt;SCAN), and omitting
+explicit long-range electrostatic corrections results in the underestimation
+of the p&lt;span style="font-style:italic;"&gt;K&lt;/span&gt;&lt;sub&gt;a&lt;/sub&gt; values, thereby decreasing
+the accuracy. By addressing these limitations, the p&lt;span style="font-style:italic;"&gt;K&lt;/span&gt;&lt;sub&gt;a&lt;/sub&gt; values calculated in this study exhibit close alignment
+with the experimental p&lt;span style="font-style:italic;"&gt;K&lt;/span&gt;&lt;sub&gt;a&lt;/sub&gt; values across
+molecules spanning a p&lt;span style="font-style:italic;"&gt;K&lt;/span&gt;&lt;sub&gt;a&lt;/sub&gt; range of 2–14
+and at different temperatures, leading to a mean absolute deviation
+of 0.64 p&lt;span style="font-style:italic;"&gt;K&lt;/span&gt;&lt;sub&gt;a&lt;/sub&gt; units.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Staged Enhanced
+Sampling of W417 Side-Chain Gating
+in TH301-Bound Cryptochrome-2</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02629/5498048/Staged-Enhanced-Sampling-of-W417-Side-Chain-Gating</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c02629</guid>
+<pubDate>Tue, 22 Dec 2026 10:00:42 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02629/1/m_ci6c02629_0008.png?Expires=2147483647&amp;amp;Signature=402RKZWrbC0qa0Qf5HZcE9tKaXN3lkkrH4U5uGujyeNIDdRl5rah-57rLgI027H3snMP2rhWRkDikAknxyfh2BAYOm-Hx7tCZY27JBPA6naWI4Koh0Bww9WEPVD2v8H1M6tn-8NTNwQDtDqbHOm6kQC-~t315v~-CzvfgktCgGXSaewjwB3hj68XX16DgmDHFz7ed8loKu4yaYqY-ly6FneGXz-8vk~nsHI1HqtJvxBUDV-PqtafgGzXqgqae8840Penc1l-QbYmhVfadWoqvrHWhyFQuv1AbzJj9U-ZwG2LWPiY9Vjm9elOl1l-h-25th2Vhl9hAKeHM3Czs4uhDA__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Staged Enhanced
+Sampling of W417 Side-Chain Gating
+in TH301-Bound Cryptochrome-2" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;We examined the gatekeeper tryptophan W417 of cryptochrome
+2 (CRY2)
+using staged steered preparation followed by well-tempered metadynamics
+(WT-MetaD). We simulated apo CRY2 and the CRY2 complex. Moving harmonic
+restraints generated starting structures in different torsional regions.
+The restraints were removed before production. All six apo CRY2 free-energy
+surfaces contained local minima for both the out-form and in-form,
+including the three runs started without staged preparation. Within
+the apo out-form, mean W417–F423 ring-center distances ranged
+from 5.81 to 12.47 Å across runs. In the three primary CRY2 complex
+runs, the ligand frequently contacted W415 and W417 and formed intermittent
+hydrogen bonds with S414. Relative-population estimates for apo CRY2
+and the CRY2 complex varied across runs and state definitions. They
+did not resolve which form is more populated at equilibrium. All six
+CRY1–TH301 runs gave higher estimated populations for the in-form
+of the homologous residue W399. These differences in W417–F423
+spacing motivate testing multiple out-form receptors in virtual screening.&lt;/span&gt;</description>
+</item>
+<item>
+<title>KinSPEC: Explainable
+Prediction of Compound–Kinase
+Interactions Using Structure-Informed, KLIFS-Aligned Pocket Sequences</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02755/5497984/KinSPEC-Explainable-Prediction-of-Compound-Kinase</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c02755</guid>
+<pubDate>Tue, 22 Dec 2026 05:00:39 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02755/1/m_ci6c02755_0009.png?Expires=2147483647&amp;amp;Signature=KxzN171SKqWTzarmGUYra~lFIJ15CMb7SVJPsHLRlOtMGQ1ovyzB1J9FAAtrc9ApdFbrx0rfm2vdy9pTJsIjZAVZKzVWEL6i85Li3FztK4LNzAJxLUMjPCTwiFb2DzqMLLS90Fovbx4xOvGFsmHi-9zb9flOv~SoxUfLMcCIMLifpncPh8jDiJU42iMK-a5uVIWODmih8olJqPem-zGJwNfE~tEG1ENfxdT6FhXJbljTM2Uxn79DQgYgSaAkPLjunsrgsUciPOaSQ6DpZbM9hxJknG13iD5VGNShvKLeJXQN7TnDez7kVPsuZcbz~KxcHMNTzlw1LK3cC1-paw8KMw__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="KinSPEC: Explainable
+Prediction of Compound–Kinase
+Interactions Using Structure-Informed, KLIFS-Aligned Pocket Sequences" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;To relate predicted inhibitor selectivity to ligand structure
+and
+kinase-pocket variation, KinSPEC uses multiple correspondence analysis
+(MCA) to encode residue properties in a structure-informed, KLIFS-aligned
+pocket sequence and requires no three-dimensional coordinates for
+prediction once the 85 positions have been assigned. We traced signed
+Shapley values from XGBoost to local ligand environments through the
+encoder of a linear sparse autoencoder (LSAE) trained on Morgan fingerprints
+and to aligned kinase residue properties through the MCA projection.
+Across 13 literature-annotated compound–kinase training pairs,
+an average of 3.7 of the five highest-ranked ligand environments per
+pair contained a complete literature-defined pharmacophore or scaffold
+feature, compared with 1.1 expected under random selection. KinSPEC
+showed competitive early enrichment on VSDS-VD and KIBA, and its compact
+LSAE representation gave per-kinase early enrichment comparable to
+raw Morgan fingerprints across the six VSDS-VD similarity bands. Across
+the 38 Karaman compounds, KinSPEC achieved a median per-compound AUROC
+of 0.797 and outperformed each of the four baselines in AUROC, BEDROC,
+precision@10, and recall@10 in paired comparisons after Holm correction
+within each metric.&lt;/span&gt;</description>
+</item>
+<item>
 <title>Calculation of
 Absolute Free Energies of Hydration
 Using MM and ML/MM Schemes: A Comparison of Intrasolute Potentials
@@ -4922,155 +5036,6 @@ found that a combination of scoring and prediction metrics enriches
 for hit compounds across library sizes. In all, this work presents
 a method to leverage structural and experimental data to aid drug
 discovery for a challenging protein target.&lt;/span&gt;</description>
-</item>
-<item>
-<title>A Three-Level Noise
-Floor for Cyclodextrin Binding
-Constants and What It Permits for Descriptor-Based Prediction</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02933/5465272/A-Three-Level-Noise-Floor-for-Cyclodextrin-Binding</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c02933</guid>
-<pubDate>Thu, 05 Nov 2026 20:00:32 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02933/1/m_ci6c02933_0008.png?Expires=2147483647&amp;amp;Signature=IkWiOiFWr2wo24Idmc4fZ0VA2tYYdK6l03kg~kQqqVV6Jvb4I0HuAjOc~TKprVRI2vl8uwg72puuQ62s8jj0U2-x7v4iDbDkAdgyzvhJkhisA9KGpQRIiUB9V8bqSa4ISZgQqmvaQH3nSoJHVq1LDM8o8PUdmRqYf6oFQXEI~vXHclKJYewSOZDvgjjLD2l9ocneeDxXezO~Kv8ebIFKBknBKJdyOOkOOXO97FLLExibJdZnZ-P~UvieMb99d0GLKs37mit9aLlDVftV6hgTRgzOLEk5aWRlwAOfeWov4I9wseE1ugk0~Pxli-drwcJUMTmbeB6H5B5pAfgKF7Dbuw__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="A Three-Level Noise
-Floor for Cyclodextrin Binding
-Constants and What It Permits for Descriptor-Based Prediction" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Regression and machine-learning models for cyclodextrin
-inclusion
-constants are often reported with cross-validated &lt;span style="font-style:italic;"&gt;Q&lt;/span&gt;&lt;sup&gt;2&lt;/sup&gt; near 0.9, yet the reproducibility of the compiled data
-on which they are trained has not been quantified. This work quantifies
-it at three levels, each defined by the uncertainty it captures. The
-within-experiment fitting precision of a single calorimetric study,
-0.008 log units, is a lower bound on repeatability; head-to-head comparisons
-between laboratories and methods give 0.115 log units (95% CI: 0.079–0.210);
-and 128 replicated host–guest pairs in a verified extraction
-of the standard thermodynamic compilation give 0.157 log units (95%
-CI: 0.115–0.220, from a pair-level bootstrap), with a heavy
-tail in which 7.3% of pairwise comparisons, and an estimated 3–5%
-of single determinations, deviate by more than 1 log unit. Propagated
-through the replication structure of a 44-pair modeling set under
-three error models, this noise implies an out-of-sample &lt;span style="font-style:italic;"&gt;R&lt;/span&gt;&lt;sup&gt;2&lt;/sup&gt; ceiling of about 0.70–0.78, and response noise
-accounts for roughly two-thirds to nine-tenths of the leave-one-out
-error of the adopted model, an error statistically compatible with
-a model limited by the data alone. Against this bound, a size descriptor
-derived from measured limiting diffusion coefficients through the
-Edward-corrected Stokes–Einstein relation was compared with
-McGowan volume, each paired with log &lt;span style="font-style:italic;"&gt;P&lt;/span&gt;. The two are
-statistically indistinguishable (95% CI of the difference in mean
-squared error, −0.024 to +0.042) under leave-one-out and leave-one-guest-out
-validation, and both lose accuracy when whole chemical families are
-withheld. No packing optimum is detectable, and normalizing guest
-size by cavity volume degrades performance by aliasing the size term
-onto the host intercepts. The durable result is the bound, which should
-accompany any accuracy reported on compiled data.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Multiscale Molecular
-Simulations Reveal the Structural
-Pathway of Histatin 1 Self-Association</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02345/5464881/Multiscale-Molecular-Simulations-Reveal-the</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c02345</guid>
-<pubDate>Thu, 05 Nov 2026 10:00:32 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02345/1/m_ci6c02345_0012.png?Expires=2147483647&amp;amp;Signature=X15-tqyPZ6LHsmMrU8QIKrvnDBaCoLxdIMeY~qkLDwNctVhKnq69oBKLIbhfz80UNECzOdLzYp7GeVc5EXvMRJrkbfba4~MvEzx8Yiey6~43qn538Iugrzj~exb6hrvIvjJWd5GUkEizBkqJLbuAvGCixSWMpJ9FObKX8~YRasip7yknix36-ANEHhV3AqCovq6Q~U~sOzD~nmKRyN9xyJNu2WR590~hS-CmEhurnfIWHrSKHiqJt563lEFJCoO-hs7bpmVZ3eiAy3zlSKTA-Klj502qwoAqxRdQnzNcg-w0mZUsGNWoJpWZbToWNZbVmifaCzZBkqevJsd-yduRqA__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Multiscale Molecular
-Simulations Reveal the Structural
-Pathway of Histatin 1 Self-Association" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Histatins are a family
-of human saliva peptides; the
-three main
-members consist of Histatin 1 (Hst1), Histatin 3 (Hst3), and Histatin
-5 (Hst5). Despite their high primary-structure similarity, the peptides
-display varied functions and behaviors. Experimental evidence supports
-concentration-dependent self-association of Hst1, but the molecular
-mechanisms remain poorly understood. This property is of interest
-because it is not observed in  Hst5. Here, we combine atomistic and
-coarse-grained molecular dynamics simulations with a decomposition-based
-trajectory analysis to investigate the structural origins of Hst1
-self-association across multiple length and time scales. Atomistic
-simulations reveal dimers that remain associated over the simulated
-time scales, together with transient higher-order oligomers. Analysis
-of intermolecular residue contacts highlights aromatic residues as
-prominent contributors to peptide association, consistent with a multivalent
-interaction network. Coarse-grained simulations extend these observations
-to larger systems and longer time scales, demonstrating a progressive
-assembly into dynamic peptide clusters. By discretizing the resulting
-conformational landscape, we extracted representative structures to
-reconstruct the self-association pathway from dispersed monomers to
-higher-order assemblies. The simulations provide a multiscale description
-of Hst1 self-association and support a model in which weak, multivalent
-peptide–peptide contacts contribute to the formation of dynamic
-peptide-rich assemblies. Although the present work does not directly
-demonstrate liquid–liquid phase separation, it identifies molecular
-features associated with biomolecular assembly.&lt;/span&gt;</description>
-</item>
-<item>
-<title>XTQSPRKinetic:
-A Mixture-of-Experts Framework for
-Reaction-Space Clustering and Property Learning from SMILES</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02298/5464836/XTQSPRKinetic-A-Mixture-of-Experts-Framework-for</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c02298</guid>
-<pubDate>Thu, 05 Nov 2026 07:00:55 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02298/1/m_ci6c02298_0010.png?Expires=2147483647&amp;amp;Signature=24aiLuXqzxycbidN3EREJ9MfodppMFHTEDNqG9K80L~mBDMFLGwdlFKBJpO4QZPtDN~rO1r7PSk6Bs9EGMst8VIJFlw3~ghrGMpB~I4L1APVBM6ED-bd3y0-53XvscRD766Gfbh-Be8ucMoNOJTeXSGnf~Qn~XoxTu~8zmPgQBWDS4-SVIGmoZTDY8VLo1ZPWLmbawyBtUuV3Qvd9JMkt2XjjRgI4UKqZmUJgf332W2KX8ZFK9ImYS2T7w8OHjC5PUuTdfh4SqpKVrVs-veJSgBEvEWSVepmIosH~DCqffA0QitNdMWx-wbAvw5lQLp7dm4HHj-u7DWVto6aQjky-g__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="XTQSPRKinetic:
-A Mixture-of-Experts Framework for
-Reaction-Space Clustering and Property Learning from SMILES" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Chemical heterogeneity can limit the ability of a single
-global
-structure–property model to represent modified Arrhenius parameters
-across a reaction network. XTQSPRKinetic combines learned reaction
-grouping with specialist regression in a configurable mixture-of-experts
-(MoE) architecture evaluated on a Reaction Mechanism Generator (RMG)-derived &lt;span style="font-style:italic;"&gt;n&lt;/span&gt;-hexane pyrolysis/steam-cracking network containing 1215
-elementary reactions. Using 23 Boruta-confirmed descriptors, a seven-family
-gate combining Latent Dirichlet Allocation with fuzzy C-means clustering
-and hard routing to Extreme Gradient Boosting (XGBoost) specialists
-yielded fitted-network root-mean-square errors (RMSEs) of 7.904, 0.985,
-and 4.855 for ln &lt;span style="font-style:italic;"&gt;A&lt;/span&gt;, &lt;span style="font-style:italic;"&gt;n&lt;/span&gt;, and &lt;span style="font-style:italic;"&gt;E&lt;/span&gt;&lt;sub&gt;a&lt;/sub&gt; (kcal mol&lt;sup&gt;–1&lt;/sup&gt;), respectively.
-Under the same descriptor basis, the learned-family configuration
-achieved lower reconstruction errors than both the unpartitioned global
-baseline (corresponding RMSEs of 14.394, 1.819, and 8.946) and size-matched
-random partitions (mean RMSEs of 10.746, 1.329, and 5.932). RMG-label
-specialists achieved still lower RMSEs of 5.629, 0.681, and 3.935.
-This comparison uses 15 RMG classes versus seven learned groups and
-differs in class composition, partition resolution, and specialist
-support; the performance gap cannot therefore be attributed to label
-semantics alone. Learned grouping provides a complementary organization
-without requiring RMG labels for gate fitting or routing. Residual
-diagnostics identified rare 1,3-sigmatropic rearrangements among the
-largest errors, while SHapley Additive exPlanations (SHAP) revealed
-family dependent use of the shared descriptors. These metrics characterize
-fitted-network reconstruction; predictive performance on unseen reactions
-requires separate held-out evaluation.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Long-Timescale
-Molecular Dynamics Reveal a Coordination-Biased
-Conformational Selection Mechanism for Sorcin Activation</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02340/5464055/Long-Timescale-Molecular-Dynamics-Reveal-a</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c02340</guid>
-<pubDate>Wed, 04 Nov 2026 19:00:44 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02340/1/m_ci6c02340_0009.png?Expires=2147483647&amp;amp;Signature=s2h-m13Zbx3pxchveWe33QVu9jMM3XhM~QvjZMe1OB7cSEAijCLiN63JhDgUTimBCCU-98lYYBpsVtt6QP4qHy-~e6H2IQlm7GMhQZkdwjTYbAxz9yQwWPX4DQDDjsgS4kVcA2z6VjZrEfnVScW4ffmIA9~4WbKRoqWNCD91FNt1YLQgtrbXBkbceSaLEA~Eg8iUD8~nwLgJz0sS3wAGP2l1ohGgayPh0lJ9iZdb8VD00NBmRt3P6sQ870y~ECMbVXUV~k-sLqeIJGXuWUaviL3UolC7BDx1NvkW7P3Z~yZF9c8xGkjVakhONVEC-sZvAqt0EVqlyg13z68oMI728w__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Long-Timescale
-Molecular Dynamics Reveal a Coordination-Biased
-Conformational Selection Mechanism for Sorcin Activation" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Sorcin is a dimeric penta-EF-hand Ca&lt;sup&gt;2+&lt;/sup&gt;-binding
-protein
-that regulates intracellular Ca&lt;sup&gt;2+&lt;/sup&gt; homeostasis through Ca&lt;sup&gt;2+&lt;/sup&gt;-dependent conformational activation and target recognition,
-and it has also been implicated in multidrug resistance in cancer.
-Although crystal structures have defined the apo inactive and Ca&lt;sup&gt;2+&lt;/sup&gt;-bound active states of Sorcin, the transition pathways connecting
-these states and the conformational ensembles populated under each
-condition remain poorly understood. Here, we performed nine 10-μs
-all-atom molecular dynamics simulations (∼90 μs in total)
-on the special-purpose supercomputer Anton 3 to define the Ca&lt;sup&gt;2+&lt;/sup&gt;-coupled conformational dynamics of dimeric human Sorcin.
-Starting from the Ca&lt;sup&gt;2+&lt;/sup&gt;-bound structure, we directly observed
-the transition from the active to the inactive state following Ca&lt;sup&gt;2+&lt;/sup&gt; removal, indicating that loss of Ca&lt;sup&gt;2+&lt;/sup&gt; coordination
-is sufficient to drive inactivation on the microsecond timescale.
-Simulations initiated from the Ca&lt;sup&gt;2+&lt;/sup&gt;-bound crystal structure
-with retained ions revealed ultrafast Ca&lt;sup&gt;2+&lt;/sup&gt; dissociation
-and rebinding at all EF-hand sites, indicating weak intrinsic Ca&lt;sup&gt;2+&lt;/sup&gt; affinity and highly dynamic ion exchange. In complementary
-simulations initiated from the apo structure, Sorcin spontaneously
-sampled active-like conformations even in the absence of stable Ca&lt;sup&gt;2+&lt;/sup&gt; binding, supporting a conformational selection mechanism
-in which Ca&lt;sup&gt;2+&lt;/sup&gt; shifts the population toward preexisting
-active states rather than inducing the transition de novo. Across
-all conditions, we observed pronounced and persistent structural asymmetry
-between the two protomers, revealing that the Sorcin homodimer is
-dynamically heterogeneous. Together, these results support a coordination–biased
-conformational selection model for Sorcin activation, in which weak
-and rapidly exchanging Ca&lt;sup&gt;2+&lt;/sup&gt; binding stabilizes, rather
-than induces, the active state. This work provides a dynamic framework
-for understanding Sorcin function as a fast Ca&lt;sup&gt;2+&lt;/sup&gt; sensor
-and offers broader mechanistic insight into activation principles
-of EF-hand Ca&lt;sup&gt;2+&lt;/sup&gt;-binding proteins.&lt;/span&gt;</description>
 </item>
 </channel>
 </rss>
