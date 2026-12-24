@@ -5,6 +5,200 @@
 <link>https://pubs.acs.org/rss/jcisd8/asap.xml</link>
 <description>J.Chem.Inf.Model. (mirrored feed)</description>
 <item>
+<title>Benchmarking Antibody-Agnostic
+Conformational B-Cell
+Epitope Prediction Methods</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c04415/5499651/Benchmarking-Antibody-Agnostic-Conformational-B</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c04415</guid>
+<pubDate>Thu, 24 Dec 2026 01:00:41 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c04415/1/m_ci6c04415_0005.png?Expires=2147483647&amp;amp;Signature=MreLcGl9b1mTIVEI3NbJpK3WM~Cem4YuHiYAa~yRnl4YS2W6rDJgOihsM3pcGSX8CIX8buKFBfgP-I8NP3NAUgiQJyr1aFl042I7c3jHZ24SAD3hyJn3d2WVVquojIORCn0FUioqZYeTc76rARsAII9YRj9N7q7xO5kxFov8~v0AVmWUvs6CNX~rdLQW0vnqkIZ-q3paU7~ECuhuhWSmJGgNPTxzPBT9dmFDOgbKReE0Vcqhoa0hNtFJiZq-FeBYpPS3iWaKqURsLl0yx6~oHrCc~CN1SpeRFtg0LU-pQva9n9tl0I6t7pm4jdiW3JZVI8rAIZX06sBXQZnKhJ~TvA__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Benchmarking Antibody-Agnostic
+Conformational B-Cell
+Epitope Prediction Methods" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;B-cell epitopes are key determinants of antibody recognition,
+with
+applications in vaccine design and immunodiagnostics. Most experimentally
+validated B-cell epitopes are conformational, comprising residues
+distant in sequence but proximal in folded structures. Although numerous
+computational methods exist, consistent evaluation remains challenging
+because of differences in data sets, protocols, and tool coverage.
+Here, we benchmark 13 antibody-agnostic conformational B-cell epitope
+prediction methods, which use antigen information without antibody-specific
+input. We derived two benchmarks, BENCH53 (53 complexes) and BENCH30
+(30 complexes), from a larger nonredundant data set of 416 antibody–antigen
+complexes (GEN416). BENCH53 and BENCH30 exclude antigens clustering
+with known training sequences at 99% and 70% sequence identity, respectively.
+These data sets support head-to-head comparisons, while GEN416 enables
+assessment of generalization and potential training-data bias. On
+BENCH53, DiscoTope-3, GraphBepi, and SEMA-3D performed best, with
+Matthews correlation coefficient (MCC) values of 0.20, 0.18, and 0.16
+and F1 scores (the harmonic mean of precision and recall) of 0.27,
+0.25, and 0.21, respectively. Nevertheless, even the best-performing
+methods achieved only modest predictive performance, while the mean
+performance across all evaluated methods remained low (MCC = 0.10;
+F1 = 0.19). Performance changes on BENCH30 varied across methods,
+while differences between training-overlapping and unseen subsets
+on GEN416 suggested limited generalization and potential training-data
+effects.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Consensus, Similarity
+Baselines, and the Limits of
+Repeated Scaffold Holdout</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c04293/5499609/Consensus-Similarity-Baselines-and-the-Limits-of</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c04293</guid>
+<pubDate>Wed, 23 Dec 2026 20:00:40 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c04293/1/m_ci6c04293_0006.svg?Expires=2147483647&amp;amp;Signature=4t4YEnLm9LiJ16R9TUJ0DcixAeBeTeQ-L7L3TblHlb0pkWElKcp3I58lZiirVFA2ryrC-y21nT8HVJd8yo5xA8DMu5XjVWZYx2yIZ0FDaENV76CuunEdiNz1oDFwOs9xH2lK9W5L2T9dvTObe8iYOF9NR7hZuSm5wHlBLAS79J4oIYDQE5sRi5kYIsnfSPvTcRSjZ4twrM5rAKnjW6DXh4K1RD~~X~qI28wPiF9v~6HeimJfeHSCzeK4upyKibCMXtLIRagWyNqRUnOTaQS475rJpUTYD8l-1ayXYmceLR13rAqMTSept-FR0YjnWhSOHbPlooXuvXJOhlKfYz6VQQ__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Consensus, Similarity
+Baselines, and the Limits of
+Repeated Scaffold Holdout" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;A prespecified protocol was applied without retuning
+to three ChEMBL
+targets differing in active prevalence (0.83, 0.56, and 0.22) and
+in scaffold density, comparing a three-model Morgan fingerprint consensus,
+each of its components alone, and a 1-nearest-neighbor Tanimoto baseline
+across ten Bemis–Murcko scaffold partitions, with representation,
+hyperparameters, applicability rule, equivalence margins, and outcome
+states declared before any result was computed. The consensus did
+not outperform any individual component by a relevant amount in either
+additional target, every corrected interval for the paired difference
+in Cohen’s κ lying inside the declared margin of 0.05
+against LightGBM, the comparison declared in advance, and against
+HistGradientBoosting and XGBoost, registered as secondary comparisons
+before being run, which establishes equivalence within the margin
+rather than a failure to detect, while against the similarity baseline
+neither superiority nor equivalence was established. Performance depended
+strongly on structural proximity to the training set, κ inside
+the supported region exceeding κ outside it by 0.35–0.45,
+and under a temporal split of the dipeptidyl peptidase 4 data, with
+88.7% of test scaffolds absent from training, κ fell from 0.796
+to 0.554 and the area under the curve from 0.960 to 0.795. Whether
+ten partitions resolve a difference of 0.05 in κ is specific
+to the comparison, since it depends on the dispersion of the paired
+differences, the design sufficing against the components, whose predictions
+the consensus averages so that their errors move together, and not
+against the baseline; attainable precision has a floor, the corrected
+variance being dominated by a term that does not decrease with repetitions,
+so comparisons reported without a paired test, without correction
+for dependence between partitions, and without a declared margin cannot
+distinguish a relevant difference from none.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Ligand–Protein
+Specificity Predictions Using
+Physics-Based Ligand Docking Scoring Features in a Graph Neural Network</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03124/5499537/Ligand-Protein-Specificity-Predictions-Using</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c03124</guid>
+<pubDate>Wed, 23 Dec 2026 17:00:41 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c03124/1/m_ci6c03124_0006.png?Expires=2147483647&amp;amp;Signature=CY26a4NIbwqU1CGBDjdxNxFLmW72cUAPFvAjkv64z-28r0Okv9vhEkggQTrv3Ge7OCrPQhojeuNjyT1Wb9~KXGYx00baaPu~Enr9mjuvbudT3xChOOmQ9viEjKpvRev6-2psVxNNhUrZxCHWfm3VFeOUtrlNNb3lqHvZJPVDx0LmSqLCbn32K7YCWFFxHyc2qvQooPihKUMVBHtqXIaAc6P491Crge5Hh3mgeveCY0O5JmlAppTJgRCCQLB-E74Ai8T~HieQCjUC5DlAmLhaRQiz2tSTHMYq9ZfPNEJ02Q3egiZ7c~DSUBvOKtt6zmwOx2em15GP778NounVkaf4uw__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Ligand–Protein
+Specificity Predictions Using
+Physics-Based Ligand Docking Scoring Features in a Graph Neural Network" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;The site identification by ligand competitive saturation
+(SILCS)
+method combines explicit-solvent molecular dynamics and grand canonical
+Monte Carlo simulations of a target macromolecule in the presence
+of chemically diverse solutes to estimate the binding free energies
+associated with different functional groups. These interactions are
+represented as three-dimensional grid free energy (GFE) maps, which
+can subsequently be applied in downstream computer-aided drug design
+(CADD) workflows, such as SILCS-Monte Carlo docking. In such applications,
+ligand grid free energies (LGFE) are obtained by summing the GFE contributions
+of ligand functional groups to estimate ligand binding affinity. Although
+SILCS and LGFE-based scoring have been validated in numerous successful
+studies, the LGFE formalism implicitly assumes equal weighting of
+all functional group contributions, an approximation that may not
+accurately capture target-specific interactions. To overcome this
+limitation, previous studies have incorporated Bayesian machine learning
+approaches with LGFE when experimental binding data are available,
+resulting in improved predictive performance for individual targets.
+In the current work, we utilized deep learning, specifically graph-structured
+models, to investigate whether machine learning (ML) can more effectively
+learn how GFE contributions should be combined to produce a generalized,
+transferable binding affinity predictor. To this end, we developed
+a graph convolutional network (GCN)-enriched scoring function that
+operates on molecular graphs based on SILCS functional group types
+annotated with GFE contributions. The resulting physics-based ML scoring
+function extends the conventional LGFE formalism by learning target-dependent
+relationships among functional group contributions. While the resulting
+GCN model showed improved predictability of relative and absolute
+binding affinities on the training set, its ability to predict relative
+binding affinities on the three test protein systems distinct from
+the training set remained limited. However, the model showed promising,
+although variable, performance in predicting ligand selectivity across
+the evaluated protein pairs, indicating its utility for the prediction
+of ligand specificity, highlighting the potential of this model as
+a more reliable tool for ligand design focusing on protein selectivity
+optimization.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Large Language
+Model-Assisted Systematic Study of
+Anomalous Adsorption Phenomena</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03695/5498911/Large-Language-Model-Assisted-Systematic-Study-of</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c03695</guid>
+<pubDate>Wed, 23 Dec 2026 04:00:37 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c03695/1/m_ci6c03695_0006.svg?Expires=2147483647&amp;amp;Signature=3YTU-J4wHzLCaJRvH57OYB-EbQoNclIsbRJmNf31J5E6dpr4widwgiB2SRQDKpXVS6qzXa8EiQVbzPJnpORBYyxjuETnq4GTCI0xhtzv4v~nW4~7a1NiT7UB27rNm50ggzW2IUa7EbMVX~9BbLVVxECmSxJjfbn-9UDy08nmaLg8Ll2oUKNFusFaBhdJ3lYZ-WgHKGt4JP23kkWbKNM2vbBZoUOHbT3VtUjG~4OLPnlU0PAlTHy8usCiIjSzN0DCkBOrnsEKhXWbb7CCQCF7HnrKgWUzXHAB3JuDmhqpRN6dUPOPm-Km-PLeF6jipAqx04kS3c244SpbS8GsTTYi9Q__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Large Language
+Model-Assisted Systematic Study of
+Anomalous Adsorption Phenomena" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Soft porous crystals can undergo guest-induced structural
+transitions
+producing unconventional adsorption isotherms, which are valuable
+for gas separation and storage applications. However, the evidence
+for these transitions is scattered across the literature in narrative
+form and has not been aggregated. Here, we use a large language model
+pipeline to mine the literature for anomalous adsorption, extracting
+phase-transition events together with material, adsorbate, temperature,
+and pressure metadata and classifying each into an established behavioral
+class. Benchmarked against human annotation, the extraction stage
+attains an &lt;span style="font-style:italic;"&gt;F&lt;/span&gt;&lt;sub&gt;1&lt;/sub&gt; score of 0.96. When applied
+at scale, the pipeline yields a curated corpus of 547 transitions
+across 240 distinct materials, drawn from 200 of 4252 screened publications,
+which we further link to crystallographic structures. Analysis of
+this database shows that the principal behavioral classes, gate-opening
+and breathing, are distinguished by their functional response. Gate-opening
+frameworks transform at a significantly lower pressure than breathing
+frameworks (&lt;span style="font-style:italic;"&gt;p&lt;/span&gt; = 2.9 × 10&lt;sup&gt;–3&lt;/sup&gt;). Compared at the same temperature, the difference holds near ambient
+temperature but is not detected near 195 K. In contrast, no difference
+in pore size, void fraction, linker chemistry, or metal identity was
+detected between the classes. Our findings suggest that responsive
+porous materials may be better distinguished by their functional response
+than by static structural descriptors. They also highlight the need
+for a community database that records the guest, temperature, and
+pressure of every reported transition of these materials.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Electrostatic Gap
+Fields Guide the Design of Polyampholyte
+Peptides That Partition into and Promote Biomolecular Condensates</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02675/5498871/Electrostatic-Gap-Fields-Guide-the-Design-of</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c02675</guid>
+<pubDate>Wed, 23 Dec 2026 04:00:37 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02675/1/m_ci6c02675_0012.png?Expires=2147483647&amp;amp;Signature=t46J-rwAinxkdvixYOIT4eMMsU~JPqxxAQmxJla1Scu7w42jhN9W1ZAGVbL3EOfzbMypR6Axoui99pWm3ltCczVR2QAw81yKXdnIxGSypiTz5iJDUTiAII49aP3y--Ugqle-n~R58qy4Tbwx~0Ononk42t-bphSt4mkU988so7lo~Wi7iAm9AwBfqOgD-e~ajvgt-auCZlxamDHCXUT8U1gFBQG5FxnK4u~hTHkItHqxtPLrQ7R5bUwhL-mNodCkR1tiXZ1tsA6ss-MnaZPVTt5061BGPRXK6hpYFcFQH0sw-dCT6gAjUx~TO1VTGh4k5275--v0aJKDt1FxV5AY8w__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Electrostatic Gap
+Fields Guide the Design of Polyampholyte
+Peptides That Partition into and Promote Biomolecular Condensates" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Biomolecular condensates formed by proteins containing
+intrinsically
+disordered regions (IDRs) organize cellular processes and are implicated
+in disease, yet the rational design of molecules that partition into
+and modulate them remains difficult. We present a computational framework
+that derives condensate-partitioning peptides directly from coarse-grained
+simulations. From Langevin dynamics of seven IDR-containing proteins
+with RNA and free &lt;span style="text-transform:lowercase;font-variant:small-caps;"&gt;l&lt;/span&gt;-arginine we construct an electrostatic
+charge-density gap field, Δ&lt;span style="font-style:italic;"&gt;φ&lt;/span&gt;, defined
+as the difference between the averaged coarse-grained charge densities
+of condensed and noncondensed systems. Gradient-based optimization
+of a charge pattern whose induced field reproduces this target, followed
+by discretization to physical residues, returns a 64-residue net-neutral
+polyampholyte, p64, with intermediate charge patterning (κ =
+0.615). Designs built from label-shuffled or spatially permuted fields
+resemble p64 less than the sequence the framework returns when given
+no field at all, indicating that the spatial information in Δ&lt;span style="font-style:italic;"&gt;φ&lt;/span&gt; is necessary rather than incidental. The sign pattern
+of Δ&lt;span style="font-style:italic;"&gt;φ&lt;/span&gt; governs where a peptide goes:
+p64 is enriched 26-fold in the dense phase, its charge-inverted counterpart
+is 2-fold less, and an Arg-free charge-inverted variant is excluded.
+Charge patterning also sets the size of the condensation effect; p64
+extends the coexistence region of the FUS low-complexity domain from
+three of six temperature rungs to six and raises the dense-to-dilute
+density ratio 1.68-fold (95% CI, 1.57–1.79) over a degenerate
+block-polyampholyte control of matched composition. The approach offers
+a transferable framework from phase-behavior trajectories to sequences
+that target the condensed phase, especially where electrostatics drive
+liquid–liquid phase separation.&lt;/span&gt;</description>
+</item>
+<item>
 <title>Predicting Collision
 Cross Sections with GRACE: Geometric
 Residual Adduct Conditioning via Early fusion</title>
@@ -4867,175 +5061,6 @@ interactions play the pivotal role in driving the coaggregation of
 TTR and TDP. These findings may provide a deeper understanding of
 the pathogenesis of related amyloid diseases and prove the development
 of novel therapeutic strategies.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Membrane Lipid
-Composition and Asymmetry Modulate
-Translocation Versus Leakage of the Model Amphipathic Peptide MAP</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c01742/5466826/Membrane-Lipid-Composition-and-Asymmetry-Modulate</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c01742</guid>
-<pubDate>Mon, 09 Nov 2026 14:00:33 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c01742/1/m_ci6c01742_0006.png?Expires=2147483647&amp;amp;Signature=HaqrMXC9iMqAY67ZKKSgTownEYn~TiaLRzAF2hJkke-nEnSImR0lnmaJlgqtcUptPxPRkxWWRRK6BdRB5xJM4ZjbSQnRzdZ2C0cccfxzeRRcQBYVOvvksLTH0y6XT0RzRIsL3APaElZ9kySbJjaqpj2i8mVGaI0LXp32-McxhQTz~DfEjseODozx~bAw9qes18m7YwiUrYLTRlh~xvWbwN8qY1quW66bEhcvBQP7UKukM2oVx0a0JcOa7HbojZMvTX-xjSkSul4YY7zWed07lA3iSRFzrwNzHlb-ChkwO-LHQLmnTym00XXDzI2GuV3KNt1PnZ1ItNWXOEc5scQ-~A__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Membrane Lipid
-Composition and Asymmetry Modulate
-Translocation Versus Leakage of the Model Amphipathic Peptide MAP" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Cell-penetrating peptides (CPPs) can enable intracellular
-access
-while avoiding cytotoxicity, yet their behavior is highly sensitive
-to membrane composition. Here we show that lipid composition and leaflet
-asymmetry act as a switch that determines whether the amphipathic
-CPP MAP undergoes nondisruptive translocation or stabilizes membrane
-pores that drive leakage. Using high-field computational electrophysiology
-(CompEL) simulations in membranes of increasing physiological relevance,
-we show that electrically induced membrane defects allow the insertion
-of MAP peptides. We find symmetric anionic bilayers favor MAP insertion
-coupled to transmembrane pore stabilization in POPC/POPG membranes,
-reproducing progressive dye release in liposome leakage assays. Incorporation
-of cholesterol reduces the number of inserted peptides and conducts
-to faster leakage kinetics in cholesterol-containing vesicles. In
-contrast, a minimal asymmetric membrane model (POPC extracellular
-leaflet; POPC/POPS intracellular leaflet) supports MAP translocation
-without sustained membrane disruption. This delivery-relevant mechanism
-is supported by efficient MAP internalization in HEK293 cells while
-maintaining high viability. Polarized ATR–FTIR provides structural
-context, indicating predominantly membrane-associated α-helical
-conformations across lipid compositions. Together, these results establish
-lipid asymmetry and composition as actionable biointerface parameters
-that tune CPP function between translocation and leakage and demonstrate
-an experimentally benchmarked framework for predicting membrane outcomes
-across complex lipid environments.&lt;/span&gt;</description>
-</item>
-<item>
-<title>An Antisymmetric
-Framework with Cross-Modal Information
-Decoupling for Predicting Missense Mutation-Induced Changes in Protein–Ligand
-Binding Affinity</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02822/5466437/An-Antisymmetric-Framework-with-Cross-Modal</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c02822</guid>
-<pubDate>Mon, 09 Nov 2026 10:00:34 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02822/1/m_ci6c02822_0008.png?Expires=2147483647&amp;amp;Signature=RCUc9iVdxRHDtBbuf5QtzxerpTPs424uOEnafRI3~INBHaSt~FV9cTD0ZD0TXppLhhu5Mu4jy~H30qzEn1dJj0eOwD~aS6w483Ae6Zy~X1VJR1sTqey9hi5OI1bhh-FkN5UaHJkao6HPvVcUZjxAhujWx-unkj1zPrFOH9AREsUWk7Z0h7wg2NhLzEDD5ggh-4MytbAtBYdeV9-gpy1infDR3Ix~lNwRgiOSyV01BQI7321~SxSAd0fmu81Qa0HRXEO7mvxxfgrsFclUl020UZU-3b9OO4c3dU9WnptnexK8W2E~IO0Y9KB0L8L07Goj0sOq4qtlbW6-5Ey6TOnhEQ__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="An Antisymmetric
-Framework with Cross-Modal Information
-Decoupling for Predicting Missense Mutation-Induced Changes in Protein–Ligand
-Binding Affinity" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Accurately predicting changes in protein–ligand
-binding
-affinity induced by missense mutations is important for understanding
-disease mechanisms, identifying drug resistance mutations, and supporting
-precision medicine. However, existing computational methods often
-directly integrate protein sequence and structure information, which
-may introduce background information, structural uncertainty, and
-redundant cross-modal information, limiting the identification of
-transferable mutation-related features. In addition, most existing
-approaches do not explicitly enforce the thermodynamic consistency
-of binding free energy changes upon mutation reversal. Here, we present
-MutBindPred, a cross-modal deep learning framework for predicting
-missense mutation-induced changes in protein–ligand binding
-affinity. MutBindPred jointly models wild-type and mutant protein–ligand
-complexes and introduces a cross-modal information decoupling module
-to separate modality-shared background information from modality-specific
-mutation-related signals. The framework further captures directional
-differences between wild-type and mutant states and incorporates an
-antisymmetric constraint to improve the thermodynamic consistency
-of predicted ΔΔ&lt;span style="font-style:italic;"&gt;G&lt;/span&gt; values. Under rigorous
-protein and ligand cold-start settings, MutBindPred achieves improved
-generalization performance compared with existing baseline methods.
-Further analyses show that sequence-derived heterogeneous representations
-provide the strongest transferable predictive signals. Structural
-representations show limited standalone predictive utility but contribute
-as an auxiliary modality for guiding cross-modal representation learning.
-Overall, MutBindPred provides a thermodynamically consistent and generalizable
-framework for predicting missense mutation-induced changes in protein–ligand
-binding affinity.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Property-Defining Feature Extraction in Porous Crystalline
-Materials Using Attention-Guided Cooperative Game Theory</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02337/5466282/Property-Defining-Feature-Extraction-in-Porous</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c02337</guid>
-<pubDate>Sun, 08 Nov 2026 14:00:32 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02337/1/m_ci6c02337_0010.png?Expires=2147483647&amp;amp;Signature=H1n0TwPzE2GRjM3uEiPEhRNoK~njzrFqF1jVi1kaDVpnEP2HTvzQluD4jdUNZvtGm207gc5logv8~G7sJxTGS7ZwYZDvLJw9c17cSz~wWj1E7athvoHFgE4szQHwKpoB-nsHNjFwquQVzpfE5daGhPzGrkRAAmfh~OJZ~26H87cOjlmoZ099HEd03vwlVU8sLPNEbJzmBKRwCdffbEIZ9Y8IZCkwykKaBNDQNHlEZaFSsU5PI-Ud5NIDO4QsSe-3gfaaDNzmPAIQBp3NbEuHyNuMv2naEmByEbn7ig4xZNPCs36SD~vIaaY0z30XGGw2vO7a~cJ79mof7IsdhZj7pA__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Property-Defining Feature Extraction in Porous Crystalline
-Materials Using Attention-Guided Cooperative Game Theory" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Porous crystalline
-materials assembled from molecular building
-blocks offer vast potential across applications such as gas storage,
-separation, and catalysis, yet their structural tunability creates
-an expansive design space that demands the systematic identification
-of their property-defining features. To help researchers identify
-these features rapidly and inform next generation design, we introduce
-the Explainable Crystal Transformer (ExCT); an attention-guided cooperative
-game-theoretic workflow for extracting property-defining structural
-features in porous crystalline materials by combining attention-based
-representation learning, Shapley-style attribution, and local surrogate-fidelity
-screening. Designed for broader use across reticular frameworks, ExCT
-is demonstrated here with metal–organic frameworks (MOFs) as
-a representative case study of H&lt;sub&gt;2&lt;/sub&gt;, CH&lt;sub&gt;4&lt;/sub&gt;, and
-CO&lt;sub&gt;2&lt;/sub&gt; adsorption: cooperative game-theoretic attributions
-highlight chemically plausible local regions in selected hypothetical
-MOFs and qualitatively correspond to reported adsorption environments
-in experimentally studied cases, whereas attention identifies broader
-property-associated regions. Strict held-out surrogate-fidelity screening
-retains only a subset of high-fidelity explanations, more frequently
-for H&lt;sub&gt;2&lt;/sub&gt; than CH&lt;sub&gt;4&lt;/sub&gt; and less frequently for CO&lt;sub&gt;2&lt;/sub&gt;.&lt;/span&gt;</description>
-</item>
-<item>
-<title>MERIT: Mechanism-Driven
-Model Predicts Drug Outcomes
-and Nominates Indications for Failed Drugs</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02891/5466182/MERIT-Mechanism-Driven-Model-Predicts-Drug</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c02891</guid>
-<pubDate>Sat, 07 Nov 2026 14:00:50 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02891/1/m_ci6c02891_0005.png?Expires=2147483647&amp;amp;Signature=iftnRaU~jjJ26l4yPk4SdQX6Mfh8GhHGqKYThrAQN8DWyAcpFeair86vuRe-Ot7jgVIGhRJYaZ9eyO8kZ6Slh4NYzduEZdmeTL5NMNpJB7kaPx~ti9GjvsM18VI-mY9alyDx9-wjXhNaPdNDS0yLbwwIywPfCO0mHgP8M5yCQrOeN~Hb3jXdQT~fs8YNdrQ2qRXHBb2D3TYk1B2y0d7gOMBPyBSitrDbUeoMDh9D9NuVihWE1EmqLtGytPWKU2igFnfJEP9CGkYAtU71ZAKM7H6qsjJnUWjYYI7U-Mn2PWMDoR5l8jhGufVsUNqItRbTNX3XHbpzf9swUkRT4sy~tQ__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="MERIT: Mechanism-Driven
-Model Predicts Drug Outcomes
-and Nominates Indications for Failed Drugs" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Drug development depends on efficacy
-and safety, but many trial-outcome
-prediction models incorporate trial design, prior development history,
-or compound identity, enabling compound memorization and inflating
-apparent performance. We developed MEchanism-Resolved Inference of
-Trial outcomes (MERIT), a model that predicts trial outcomes from
-molecular and disease features without using information on similar-compound
-success. MERIT integrates the disease and drug of interest with large-scale
-drug–protein, protein–metabolite, and immune interaction
-maps to link a drug’s intended and potential off-target effects
-to tissue-specific efficacy and safety. Across 753 small-molecule
-drugs and 3,133 trials, MERIT achieved an overall AUROC of 0.770 (0.765
-for efficacy and 0.784 for safety) under structure-holdout evaluation,
-outperforming two published methods retrained on the same trials and
-folds. Scored by a mechanism-fit profiling, MERIT ranked the approved
-indication above the failed one for 83% (50 of 60) of a preselected
-set of 60 cohort compounds that failed one indication but are approved
-for another. Finally, we registered locked, outcome-blind predictions
-for 55 drug-indication pairs in ongoing phase III trials for prospective
-evaluation.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Computational Compound
-Prioritization Strategy Incorporating
-Docking Variability and Interaction Energies Identifies Putative LRH-1
-Binders</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02790/5466124/Computational-Compound-Prioritization-Strategy</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c02790</guid>
-<pubDate>Sat, 07 Nov 2026 01:00:47 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02790/1/m_ci6c02790_0007.png?Expires=2147483647&amp;amp;Signature=Kc27JTJpi2~zuaQw~s2xjkeyEJavesepglevmkRLkuCR12msUScl1qbNj-FekCoZ1HGkvPnjp0RVdgEwmRJstWUoeh3PZJMgmrJhXwper7FIOoeNHgqu31zer1c-Lmd-YDBJuguhNMgcCgBhHSMXvrTfNaGpH~Wyo6yiArE-nCCVb1aXrXoEZLDlF5ds46ts~u0AO7DrNx59rZvi4tiJ7CrcJ7bIZVDh6v~ld8zKAsa-1AE4Ftz34LOmIsRU8bMZVVnTLA7-seyF~ylPYh0bDzSOIhIzuCjB5LK5YVWImR0ZvmDjd~fa97Oo3Bxtt44q5pYzqN~KaZM~TN5hFiY-bw__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Computational Compound
-Prioritization Strategy Incorporating
-Docking Variability and Interaction Energies Identifies Putative LRH-1
-Binders" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Compound ranking in structure-based computer-aided drug
-discovery
-notoriously yields highly ranked false positives due to sampling and,
-more frequently, scoring errors. We developed a compound prioritization
-strategy that utilizes sampled docked poses from complementary docking
-approaches, i.e., targeted physics-based docking and blind docking
-with a generative model, into multiple conformations of the target
-protein to train two multilayer perceptron (MLP) models. The MLPs
-predict binders or activators at the orthosteric ligand-binding pocket
-of the nuclear receptor Liver Receptor Homologue-1 (LRH-1, NR5A2).
-Our approach circumvents the reliance on a single docked pose for
-scoring compounds or individual scoring metrics for compound ranking.
-In an out-of-distribution compound set, we observed that the MLPs
-identified compounds that are chemically dissimilar from those in
-the training set and are sensitive to single scaffold modifications,
-making the MLPs potential tools for lead optimization. We applied
-the MLPs on a pilot study prospective drug discovery campaign, which
-resulted in the identification of four putative LRH-1 binders. We
-found that a combination of scoring and prediction metrics enriches
-for hit compounds across library sizes. In all, this work presents
-a method to leverage structural and experimental data to aid drug
-discovery for a challenging protein target.&lt;/span&gt;</description>
 </item>
 </channel>
 </rss>
