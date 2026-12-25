@@ -5,6 +5,13 @@
 <link>https://github.com/Yoshihiro-Ogura/feed-cache-3d45e392</link>
 <description>ACS Bridge Error (mirrored feed)</description>
 <item>
+<title>[2026-12-25 16:02 UTC] 10件の問題 / 10 issue(s)</title>
+<link>https://github.com/Yoshihiro-Ogura/feed-cache-3d45e392</link>
+<guid>acs-bridge-error-2026-12-25T16:02:31.500262+00:00</guid>
+<pubDate>Fri, 25 Dec 2026 16:02:31 +0000</pubDate>
+<description>[scraper] Nature: FAIL: &lt;HTTPError 503: 'Backend is unhealthy'&gt;&lt;br&gt;[scraper] Nature Chemical Biology: FAIL: &lt;HTTPError 503: 'Backend is unhealthy'&gt;&lt;br&gt;[scraper] Nature Chemistry: FAIL: &lt;HTTPError 503: 'Backend is unhealthy'&gt;&lt;br&gt;[scraper] Nature Communications: FAIL: &lt;HTTPError 503: 'Backend is unhealthy'&gt;&lt;br&gt;[scraper] Nature Immunology: FAIL: &lt;HTTPError 503: 'Backend is unhealthy'&gt;&lt;br&gt;[scraper] Nature Reviews Chemistry: FAIL: &lt;HTTPError 503: 'Backend is unhealthy'&gt;&lt;br&gt;[scraper] Nature Reviews Drug Discovery: FAIL: &lt;HTTPError 503: 'Backend is unhealthy'&gt;&lt;br&gt;[scraper] Nature Reviews Immunology: FAIL: &lt;HTTPError 503: 'Backend is unhealthy'&gt;&lt;br&gt;[scraper] Scientific Reports: FAIL: &lt;HTTPError 503: 'Backend is unhealthy'&gt;&lt;br&gt;[scraper] Med.Chem. (Nature): FAIL: &lt;HTTPError 503: 'Backend is unhealthy'&gt;</description>
+</item>
+<item>
 <title>[2026-12-24 22:03 UTC] 10件の問題 / 10 issue(s)</title>
 <link>https://github.com/Yoshihiro-Ogura/feed-cache-3d45e392</link>
 <guid>acs-bridge-error-2026-12-24T22:03:31.661372+00:00</guid>
@@ -346,13 +353,6 @@
 <guid>acs-bridge-error-2026-08-15T21:02:21.345639+00:00</guid>
 <pubDate>Sat, 15 Aug 2026 21:02:21 +0000</pubDate>
 <description>[scraper] ACS Catalysis: FAIL: ValueError("取得結果がRSS/Atomと認識できない / response doesn't look like RSS/Atom")&lt;br&gt;[scraper] ACS Central Science: FAIL: &lt;HTTPError 404: 'Not Found'&gt;&lt;br&gt;[scraper] ACS Medicinal Chemistry Letters: FAIL: &lt;HTTPError 404: 'Not Found'&gt;&lt;br&gt;[scraper] Chem.Rev.: FAIL: &lt;HTTPError 404: 'Not Found'&gt;&lt;br&gt;[scraper] J.Med.Chem.: FAIL: &lt;HTTPError 404: 'Not Found'&gt;&lt;br&gt;[scraper] J.Am.Chem.Soc: FAIL: &lt;HTTPError 404: 'Not Found'&gt;&lt;br&gt;[scraper] Org.Lett.: FAIL: &lt;HTTPError 404: 'Not Found'&gt;&lt;br&gt;[scraper] OPR&amp;D: FAIL: &lt;HTTPError 404: 'Not Found'&gt;&lt;br&gt;[scraper] J.Chem.Inf.Model.: FAIL: &lt;HTTPError 404: 'Not Found'&gt;&lt;br&gt;[scraper] J.Am.Chem.Soc. Au: FAIL: &lt;HTTPError 404: 'Not Found'&gt;&lt;br&gt;[scraper] ACS Bio &amp; Med Chem Au: FAIL: &lt;HTTPError 404: 'Not Found'&gt;&lt;br&gt;[scraper] ACS Chemical Biology: FAIL: &lt;HTTPError 404: 'Not Found'&gt;&lt;br&gt;[scraper] ACS Omega: FAIL: &lt;HTTPError 404: 'Not Found'&gt;</description>
-</item>
-<item>
-<title>[2026-08-15 15:02 UTC] 13件の問題 / 13 issue(s)</title>
-<link>https://github.com/Yoshihiro-Ogura/feed-cache-3d45e392</link>
-<guid>acs-bridge-error-2026-08-15T15:02:27.971013+00:00</guid>
-<pubDate>Sat, 15 Aug 2026 15:02:27 +0000</pubDate>
-<description>[scraper] ACS Catalysis: FAIL: ValueError("取得結果がRSS/Atomと認識できない / response doesn't look like RSS/Atom")&lt;br&gt;[scraper] ACS Central Science: FAIL: &lt;HTTPError 403: 'Forbidden'&gt;&lt;br&gt;[scraper] ACS Medicinal Chemistry Letters: FAIL: &lt;HTTPError 403: 'Forbidden'&gt;&lt;br&gt;[scraper] Chem.Rev.: FAIL: &lt;HTTPError 403: 'Forbidden'&gt;&lt;br&gt;[scraper] J.Med.Chem.: FAIL: &lt;HTTPError 403: 'Forbidden'&gt;&lt;br&gt;[scraper] J.Am.Chem.Soc: FAIL: &lt;HTTPError 403: 'Forbidden'&gt;&lt;br&gt;[scraper] Org.Lett.: FAIL: &lt;HTTPError 403: 'Forbidden'&gt;&lt;br&gt;[scraper] OPR&amp;D: FAIL: &lt;HTTPError 403: 'Forbidden'&gt;&lt;br&gt;[scraper] J.Chem.Inf.Model.: FAIL: &lt;HTTPError 403: 'Forbidden'&gt;&lt;br&gt;[scraper] J.Am.Chem.Soc. Au: FAIL: &lt;HTTPError 403: 'Forbidden'&gt;&lt;br&gt;[scraper] ACS Bio &amp; Med Chem Au: FAIL: &lt;HTTPError 403: 'Forbidden'&gt;&lt;br&gt;[scraper] ACS Chemical Biology: FAIL: &lt;HTTPError 403: 'Forbidden'&gt;&lt;br&gt;[scraper] ACS Omega: FAIL: &lt;HTTPError 403: 'Forbidden'&gt;</description>
 </item>
 </channel>
 </rss>

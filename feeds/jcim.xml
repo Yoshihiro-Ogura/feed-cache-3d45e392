@@ -5,6 +5,101 @@
 <link>https://pubs.acs.org/rss/jcisd8/asap.xml</link>
 <description>J.Chem.Inf.Model. (mirrored feed)</description>
 <item>
+<title>SpecMol: Spectroscopy-Grounded
+Molecular Modeling
+and Evaluation via Large Language Models</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02724/5500164/SpecMol-Spectroscopy-Grounded-Molecular-Modeling</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c02724</guid>
+<pubDate>Thu, 24 Dec 2026 20:00:35 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02724/1/ci6c02724_0005.svg?Expires=2147483647&amp;amp;Signature=z4cIeccRLYNqT~7~fD-zagblRDTRA7k6Sl6uG86VLZD0E1elNlTVC8295hS3JGbJiSRDN5ntZv5pazgh10JYLRT1GewZoWzwghElzORrr0WVnsYkAGc5j9ymGzWb8wM8X2Nn27q4jEPQgJWH~KSEVfqt4b4Mi-5rpUmJlFTDAuakU00KmKylJgW3oBogPjxVyMzqGHP5B2tDeOP0IVz0X4~UNkTem5C7Qmgo8gppaaIvR61bBU41An48Yd3L28FWNMdd1au7Muep~r6AqBiXb5254wBpXRrZmQyeukrYLAM0HzDb5b6B78QVGPXMau-FjN~pitYPr0UnLSlTOCLw8A__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="SpecMol: Spectroscopy-Grounded
+Molecular Modeling
+and Evaluation via Large Language Models" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Large language models are increasingly used in molecular
+science,
+but spectroscopy-centered workflows still lack a shared textual interface
+and consistent cross-task evaluation. We present SpecMol, a 7B-parameter
+reference molecular language model that serializes spectra, molecular
+strings, and Cartesian coordinates as tagged fixed-point text, and
+SpecMol-Bench, an evaluation suite that scores spectra-to-structure
+elucidation, structure-to-spectra generation, name conversion, molecule
+question answering, and molecular-string-to-3D generation under one
+serialization and one set of scoring rules. In deterministic spectra-to-SMILES
+evaluation, SpecMol reaches 27.0% canonical exact match; in a separate
+multicandidate evaluation, exact recovery increases from 24.5% for
+the first stored candidate to 33.5% within the first 20. Selected
+three-shot prompting improves some generalist baselines but not others,
+showing that both task adaptation and format familiarity affect the
+comparison. Specialist results are mixed: ICEBerg is stronger on a
+matched forward-MS subset (0.755 versus 0.503 cosine similarity),
+and dedicated conformer generators attain 99–100% output validity,
+whereas SpecMol has lower validity (82.2%) but lower valid-only conformer
+MAT (0.459 Å and 0.430 Å at 10 and 20 candidates). We therefore
+position SpecMol as a practical cross-modal interface and reference
+model, not as a replacement for task-specific systems; because specialist
+outputs can be written in the same tagged format, a natural role for
+such a model is to orchestrate specialist tools and consolidate their
+predictions, which we discuss but do not test here.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Toward Controllable
+Catalyst Inverse Design via Large-Scale
+Autoregressive Pretraining</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03121/5500148/Toward-Controllable-Catalyst-Inverse-Design-via</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c03121</guid>
+<pubDate>Thu, 24 Dec 2026 19:05:56 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c03121/1/ci6c03121_0005.svg?Expires=2147483647&amp;amp;Signature=LGxmBBpeVWQrZV3nQJsY3SVTSzD5b3nGUrW6O51t9vEFZsIxh0sU4E~eqyR~P-1dD6JoPTZ5mkYujHoE-GsQ0ZsY3nGWams~0OcveAIJzvXEa35xkpzqDQg6smzMa3kpxYbSn~UsnAjNnLbylEltJ5F0IMWtV3H4BJFDwaOcyyej4cYA53hbklysSvnJg4lemzozUgv1uqlBdLii8WkVCsWqv0RCmZAjnBF077VjqhJvRYLg8hwUiNPC2e4oF-wIRCqHvfj8AqbmWlP3FsZ-PUXf8Co8lIw~pECeuTk9Yw5Kzh75hRWH3HnOK9ebp3CmhL0gmE7E9fCfcra3FOqJCA__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Toward Controllable
+Catalyst Inverse Design via Large-Scale
+Autoregressive Pretraining" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Inverse design of heterogeneous catalysts requires navigating
+diverse
+surface–adsorbate configurations across a vast chemical space.
+Although machine learning-based high-throughput screening has accelerated
+catalyst discovery, identifying candidates with desired properties
+and validating promising structures through high-fidelity calculations
+remain challenging. This motivates generative approaches that conditionally
+produce candidates within target property regions. Here, we present
+a conditional catalyst generative model based on the Generative Pretrained
+Transformer architecture with a numerical embedding layer that enables
+the generation of catalyst structures conditioned on both categorical
+and continuous properties within a single autoregressive framework.
+The model was pretrained on 133 million catalyst structures and subsequently
+fine-tuned on approximately 460,000 optimized structures with associated
+categorical properties and binding energies for conditional generation.
+The resulting model achieved 98% structural validity, 95% optimization
+validity, and high categorical condition fidelity, with a 93% joint
+match rate for adsorbate type and composition. For binding energy
+(Δ&lt;span style="font-style:italic;"&gt;E&lt;/span&gt;) conditioning, the match rate of approximately
+20% represents a 4-fold improvement over the unconditioned generation
+baseline, and joint conditioning on adsorbate identity and Δ&lt;span style="font-style:italic;"&gt;E&lt;/span&gt; shifted the generated catalyst distributions toward the
+requested chemical and energetic regimes, increasing reaction-targeted
+hit rates by approximately 1.5- to 4-fold relative to adsorbate-only
+generation without additional fine-tuning. Furthermore, targeted fine-tuning
+on out-of-distribution catalyst domains, including oxide surfaces,
+demonstrated the capability of adapting pretrained generative models
+with limited domain data, although structural validity and categorical
+fidelity varied across model configurations and target domains. These
+results show that large-scale autoregressive pretraining, combined
+with explicit property conditioning, provides a practical route toward
+controllable catalyst generation and accelerated catalyst discovery.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Can AI Help Chemists
+Solve NMR?</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c04098/5500112/Can-AI-Help-Chemists-Solve-NMR</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c04098</guid>
+<pubDate>Thu, 24 Dec 2026 17:00:38 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c04098/1/ci6c04098_0008.png?Expires=2147483647&amp;amp;Signature=kVpHe-dWM4KYqQGlx1cgbUHEcGfCPQ5U6PNRgOMiqCjMZiI6K4kRzZMqsDtl4b2dnTkJTrpurPHrFRV15vNmPDt58iEfsbt-I65LzH1uiGOnrLkL4k9cDpyPf97Z4r8ZxMzPl4c69EICMCc6u5bSnaddIL3Rzju0cMpWSwj~FbQb~tjf-j1E3fcovOeMkllIlua4s-EeCUML9~j~BywE73BKst6EcmCoylwrqKwYvnDWQXnb4fzj~xTMM3Rp-CAFQtp-74QbKWoPN3JRdhJ6Nia~bZN9A1LNQgGdtyd76q9pCO~Qk~wCUsI0xVdLtyAHbjJx-PHs0O~6jNOGkLskJQ__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Can AI Help Chemists
+Solve NMR?" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;We tested six frontier LLMs (Claude Opus 4.8, DeepSeek-V4-Pro,
+Gemini 3.1 Pro, GPT-5.5, Grok 4.3, and Qwen3.7-Max) and four specialized
+solvers (BLIND, NMRMind, NMRPeak, and NMR-Solver) on the structure
+elucidation of 105 molecules, balanced by molecular complexity and
+compound classes, from their &lt;sup&gt;1&lt;/sup&gt;H and &lt;sup&gt;13&lt;/sup&gt;C NMR
+spectra. The best LLM (Gemini) solved 28% of structures, while the
+best specialized models (BLIND and NMRPeak) solved 51% and 54% of
+them. On a separate set of 1015 molecules absent from the training
+data of both systems, BLIND and NMRPeak solved 39% and 46%, respectively.
+LLMs drift toward smaller molecules, and all models tend to drop NMR-silent
+groups like halogens.&lt;/span&gt;</description>
+</item>
+<item>
 <title>Benchmarking Antibody-Agnostic
 Conformational B-Cell
 Epitope Prediction Methods</title>
@@ -4961,106 +5056,6 @@ that surrogate models, especially coupled with fine-tuning, provide
 a practically valuable approach for ADME prediction, supporting model
 development from consistently generated data and bringing new opportunities
 for ML models for property prediction.&lt;/span&gt;</description>
-</item>
-<item>
-<title>In Silico  Design of Dimerization
-Interfaces in  Drosophila melanogaster  Glutathione Transferase</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c01706/5466855/In-Silico-Design-of-Dimerization-Interfaces-in</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c01706</guid>
-<pubDate>Mon, 09 Nov 2026 15:00:33 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c01706/1/m_ci6c01706_0008.png?Expires=2147483647&amp;amp;Signature=xDEEG5rkSJNqJZS3d0bi-21zfW5iP3B6dqU1srmVNP4wAIoxS6K0W8qz1GfIgcaWF~dTaDFl1I2pS~EvubYwO2cwOxvTno2cFkNN9GRNe32o8YqNiNbUiNTfK-AqFVAbx7icJPrOnG46OBAncYoeNFAgTem1xUW2Db31TDGGmgtPsKUdZa6jRWpCj5J8Jo3UpxDWjqWx7adFSIwny8DSsIvH4vkUNXcvSGSzWjto2znM6ysyEi4NDgmr1JGCOyQ88qNl5VXhuP0DwI3USIf3b9HTw5rbojE0oNlvW4JYE608Tq23yhboMKmnqgMZ2nYTWJMALM6TZg83bgNqMqzTsg__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt=" In Silico  Design of Dimerization
-Interfaces in  Drosophila melanogaster  Glutathione Transferase" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Understanding
-the molecular determinants of protein–protein
-interface stability remains a central challenge for the rational engineering
-of oligomeric enzymes. Here, the glutathione transferase GSTE3 from &lt;span style="font-style:italic;"&gt;Drosophila melanogaster&lt;/span&gt; is used as a model system
-to decipher the factors governing dimer stability through an integrated
-structural, computational, and experimental approach. The X–ray
-crystal structure reveals a canonical homodimeric organization with
-a conserved Epsilon-class dimerization motif at the subunit interface.
-Molecular dynamics simulations combined with inter-residue contact
-network analysis provide a quantitative description of the interface,
-identifying persistent and transient interactions that contribute
-to dimer stability. Building on this framework, sequence-space exploration
-by Monte Carlo simulations is employed to design the dimerization
-interface and enhance stability. Distinct modeling strategies, differing
-in mutation schemes and energy evaluation methods, yield multiple
-classes of variants with diverse interfacial properties. Their stability
-and interaction patterns are further assessed using molecular dynamics
-simulations, enabling comparative analysis of structural robustness
-and contact network organization. Selected variants are subsequently
-produced &lt;span style="font-style:italic;"&gt;in vitro&lt;/span&gt; to evaluate their experimental
-feasibility. Altogether, this study establishes a multiscale framework
-for the rational engineering of protein–protein interfaces
-and highlights both the potential and limitations of sequence–based
-optimization strategies for stabilizing enzyme dimers.&lt;/span&gt;</description>
-</item>
-<item>
-<title>BFEE3: An AI-Assisted,
-Feature-Rich, and Streamlined
-Platform for Absolute Binding Free Energy Calculations</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02494/5466854/BFEE3-An-AI-Assisted-Feature-Rich-and-Streamlined</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c02494</guid>
-<pubDate>Mon, 09 Nov 2026 15:00:33 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02494/1/m_ci6c02494_0004.png?Expires=2147483647&amp;amp;Signature=lUnm8RM0hZHbILNLcE6srkyIBd-2wS4QQaCI~3Tq3de~~WVGkFq6uLLsG6KCynkyk8aF1FZ0D14hvtiHEeFVp-dhW-VIbRry8fzyzvCDK7CK3IKVXx1SnW~EANyW01NAGBMGpvnrRKPFCUWDzlK38EYRsH3zjujo96NYhPwuhUZU~5JlnLbVZVl4srSEgyHRfX85-VEVlSgW8UaCuwS3WM3SKlxK6wpYHeF46xtrFif~JdB~gidLg2C7gUoIEDIxY-sEQjhgw6GBOijUvBdgzKXrfNrmh2-RE6XUJgBvXc4gbUIn3HIMM0oVbmdERZ60Fyzwz~YYDfp9f2VzZ5szhw__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="BFEE3: An AI-Assisted,
-Feature-Rich, and Streamlined
-Platform for Absolute Binding Free Energy Calculations" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Absolute binding free energy (ABFE) calculations for
-protein–ligand
-and protein–protein complexes, based on molecular simulations,
-are now established as essential tools in drug design and protein
-engineering. Nevertheless, both geometrical and alchemical routes
-require multistage simulation campaigns involving input preparation,
-postprocessing, and bookkeeping. These complex procedures can introduce
-preventable errors and limit accessibility for nonexpert practitioners.
-Therefore, there is a clear need for user-friendly and automated software
-environments to address these challenges. The Binding Free Energy
-Estimator (BFEE) is one such tool that has been widely adopted for
-estimating binding free energies. In this work, we present BFEE3,
-a release that delivers two major advances. First, it integrates an
-artificial intelligence (AI) assistant that enables the configuration
-of binding free energy protocols through natural language and provides
-on-demand explanations of methodological differences and the roles
-of individual options. Second, it incorporates recently developed
-protein–ligand ABFE protocols based on the double-decoupling
-method (DDM), including lucid DDM (LDDM) and well-tempered metadynamics-λ
-adaptive biasing force-accelerated DDM (WTM-λABF-DDM). Additional
-enhancements include support for protein–protein ABFE calculations,
-GROMACS compatibility for geometrical protein–ligand workflows,
-one-click simulation setup, and other usability improvements. We demonstrate
-the main advances of BFEE3 on three representative protein–ligand
-systems, focusing on natural-language-driven setup, automated input
-generation, postprocessing, and convergence analysis. We anticipate
-the use of BFEE3 by both expert and nonexpert users across physical
-chemistry, biochemistry, and medicinal chemistry.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Structural Insights
-into the Coaggregation Mechanism
-of TTR and TDP</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02386/5466853/Structural-Insights-into-the-Coaggregation</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c02386</guid>
-<pubDate>Mon, 09 Nov 2026 15:00:33 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02386/1/m_ci6c02386_0008.png?Expires=2147483647&amp;amp;Signature=I84lfmesSNGp2PjGXHEtKInCtN1F-~atsu4kS4gjO5Mxu2yDrgLev3wj3dCzsgXHorYiI5h4SlR7Fa-xVjqxo7adU6x5ipBYVOoB3w-Xn6Eq8CQpk4M6VilUYn0nmW5UHDdoJJHk5RAtD-si1ax4Td0SHvfUoAorxeOkNBSPCdsPvuwEyQI~hsAWiPW-ByftsBN7EblVjT0lCA5gAI7RJllmQzt0iEj~1Eaz-rG9E5-xm1kA7fk1UfDWrNsXGtY5QwTPh0LQgdYd4XyXNopNDOR-IpE17QeXVOd0gYv5PG2EiSSMgL9wV~g4nhgTAZLrjFQIdicdLpK0zeWlWqaISQ__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Structural Insights
-into the Coaggregation Mechanism
-of TTR and TDP" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;The self-aggregation of TTR and TDP proteins is closely
-associated
-with the treatment of TDP-43 proteinopathies. Recent experimental
-evidence suggests that TTR and TDP-43 can coaggregate in the cytoplasm
-of Amyotrophic lateral sclerosis (ALS) patients and disease models.
-However, their coaggregation molecular mechanisms are unknown. Herein,
-we investigated the conformational ensembles of TTR, TDP, and TTR-TDP
-systems, respectively, employing all-atom replica exchange molecular
-dynamics (REMD), molecular dynamics (MD), and coarse grain (CG) MD
-simulation methods. Analyses reveal that TTR-TDP heterohexamer can
-assemble into closed/open β-barrel structures, but TTR/TDP homohexamer
-can form bilayer structures, implying the distinct coaggregation property
-of the TTR-TDP heterohexamer. Compared to TTR/TDP systems, the TTR-TDP
-system has a higher β-sheet content, longer β-strands
-and larger β-sheets, suggesting the stronger coaggregation ability
-of the TTR-TDP heterohexamer. Further analyses reveal that the hydrophobic
-interactions play the pivotal role in driving the coaggregation of
-TTR and TDP. These findings may provide a deeper understanding of
-the pathogenesis of related amyloid diseases and prove the development
-of novel therapeutic strategies.&lt;/span&gt;</description>
 </item>
 </channel>
 </rss>
