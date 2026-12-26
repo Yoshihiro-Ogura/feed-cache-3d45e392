@@ -5,6 +5,44 @@
 <link>https://pubs.acs.org/rss/jcisd8/asap.xml</link>
 <description>J.Chem.Inf.Model. (mirrored feed)</description>
 <item>
+<title>DynaAllo: Allosteric
+Site Prediction Using Protein
+Language Model and Dynamics-Enhanced Graph Learning</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02299/5500854/DynaAllo-Allosteric-Site-Prediction-Using-Protein</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c02299</guid>
+<pubDate>Sat, 26 Dec 2026 03:00:44 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02299/1/ci6c02299_0012.png?Expires=2147483647&amp;amp;Signature=Ps-9wCOcx8tYBNQevtKpFj2Sq2H-ZnsCSNaC35CJ-ipbrf1VxOuhBKOxwMhngjJEfClAg5EF-XQMrluhnqdYgjvRDEzc6U6LyZoo137F4K4KqNZaYy8yskgMi7Gy4PvEITNalRwAq32J9WtmTU5V4xj4CD7UpKxRn7ovUBUQ8jHlA6Ipu3zgcP-Jd43wnmMgI9tTXs0m-F-Q8z2Umz4qhziQuRAd2AJ27Yxsn7-jzNtSVJ~ZyUPCqsbjgLI3ZGVJB85NLDsLWrqO8uo-tZ~h3TLXz-u4d0mbtXkcHnPfhcmjwPuZDDUMH~3iYlRWC5V--N6CH81tWGqOsWMd~J5wjQ__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="DynaAllo: Allosteric
+Site Prediction Using Protein
+Language Model and Dynamics-Enhanced Graph Learning" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Allosteric sites are key protein regions that mediate
+long-range
+functional regulation and serve as important targets for allosteric
+drug discovery. Accurate identification of these sites is important
+for understanding protein conformational changes and signaling mechanisms,
+and for guiding the discovery of potential allosteric modulators.
+However, many existing computational methods rely on static structures
+or predefined geometric pockets. This reliance can underuse protein
+dynamics and limit the detection of transient, cryptic, or atypical
+allosteric sites. Here, we present DynaAllo, a dynamics-enhanced graph
+learning framework for residue-level allosteric-site prediction. For
+each candidate residue, DynaAllo constructs a residue-centered local
+graph that combines sequence-derived representations from a low-rank
+adaptation (LoRA)-adapted pretrained language model, local structural
+context, and multilevel dynamic coupling features from normal-mode
+analysis (NMA). A Graph Attention Network v2 (GATv2) architecture
+then classifies each candidate residue as allosteric or nonallosteric.
+Ablation experiments show that combining sequence, structural, and
+dynamic information improves predictive performance. On the D24 independent
+test set, DynaAllo outperforms representative baseline methods across
+most core metrics, achieving a sensitivity (SEN) of 0.682, an &lt;span style="font-style:italic;"&gt;F&lt;/span&gt;&lt;sub&gt;1&lt;/sub&gt;-score of 0.528, and a Matthews correlation
+coefficient (MCC) of 0.513. Distance-to-center (DCC) analysis also
+shows strong spatial localization performance. These results suggest
+that DynaAllo reduces reliance on predefined geometric pockets and
+can identify cryptic or transient allosteric regions that lack prominent
+static cavities. DynaAllo therefore provides a scalable multimodal
+tool for analyzing allosteric mechanisms and screening allosteric
+drug targets.&lt;/span&gt;</description>
+</item>
+<item>
 <title>SpecMol: Spectroscopy-Grounded
 Molecular Modeling
 and Evaluation via Large Language Models</title>
@@ -5017,45 +5055,6 @@ a held-out expert and the majority of their peers. Together, these
 results show that large-scale proxy supervision can provide scalable
 route prioritization, while limited expert supervision substantially
 improves alignment with chemical feasibility.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Surrogate Machine
-Learning Models for ADME Prediction:
-From Synthetic Labels to Experimental Data</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02049/5466989/Surrogate-Machine-Learning-Models-for-ADME</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c02049</guid>
-<pubDate>Tue, 10 Nov 2026 05:00:32 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02049/1/m_ci6c02049_0007.png?Expires=2147483647&amp;amp;Signature=WhGz62c~OcFonlzmwFwnok~C03fWHACjKYKhfsyeu8kYF7Fj28mrWMoQMsUcV6~dWiK1Ey-s2gsWp9QHgFo~q5-o1oNYXvi~SCO7IQ4i92Z2AcPhR--4E8CHUFL~WaOMAoEoMMCOphMd5vgQo5p6BU~iIr8sgDoectfU5wR88GI6ZaZEkHQYEelU80eFEHmHFlCDa1k4gh57WHx23DypItLXTOILY9y05w2n6PX8k31gTdjCXxasD-pDCQC17d~J9Wvh7XGO9G8Ba7X0INSNT7CaVBuXHB1Aj7fKMCJoPap0GxDyI-p5yPtOlwE391mdAYs1Q5XzqZ4qJ3VrEwulzQ__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Surrogate Machine
-Learning Models for ADME Prediction:
-From Synthetic Labels to Experimental Data" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Optimization of absorption,
-distribution, metabolism,
-and excretion
-(ADME) properties is central to small-molecule drug discovery, yet
-is often constrained by limited access to large and consistent experimental
-data sets. The performance and generalizability of machine learning
-(ML) models for ADME property prediction rely on the composition of
-the training data. Surrogate data sets comprise compounds annotated
-with synthetic ADME labels (predictions) generated by ML models trained
-on experimental data. This can offer a consistent data augmentation
-or sharing strategy without requiring access to proprietary data sets;
-ML models trained on these data can be referred to as surrogate models.
-However, systematic strategies for developing, evaluating, and applying
-surrogate models remain underexplored, particularly in the context
-of transfer learning and validation on new experimental data. In this
-work, surrogate modeling strategies were investigated for ADME prediction
-using a data set of over 270,000 compounds with synthetic labels across
-25 endpoints. ML models were built on such surrogate data set and
-evaluated on prospective in-house and public experimental ADME data.
-Surrogate models based on multitask graph neural networks were predictive
-under prospective in-house validation and across multiple properties
-on external data. Uncertainty estimates were informative and actionable,
-identifying predictions associated with higher or lower prediction
-errors. Moreover, fine-tuning on experimental data further improved
-performance for most property data sets. Overall, these results show
-that surrogate models, especially coupled with fine-tuning, provide
-a practically valuable approach for ADME prediction, supporting model
-development from consistently generated data and bringing new opportunities
-for ML models for property prediction.&lt;/span&gt;</description>
 </item>
 </channel>
 </rss>
