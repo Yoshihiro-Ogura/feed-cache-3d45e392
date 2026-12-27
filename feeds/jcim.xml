@@ -5,6 +5,45 @@
 <link>https://pubs.acs.org/rss/jcisd8/asap.xml</link>
 <description>J.Chem.Inf.Model. (mirrored feed)</description>
 <item>
+<title>CrystalStacker:
+Automated Generation of Two-Dimensional
+Layer Stackings in Covalent Organic Frameworks</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03592/5501042/CrystalStacker-Automated-Generation-of-Two</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c03592</guid>
+<pubDate>Sat, 26 Dec 2026 17:00:41 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c03592/1/m_ci6c03592_0004.png?Expires=2147483647&amp;amp;Signature=UJZ1fi7Ll18EW0k0CeoW5JMhfYpSxauGrj0~OrVM19e~g0VneolePhrldDjRY~SiPUPiye2QQ-2Ek2sDdSkwn5M1XPfg7nbky5um21pl-2r9dw7pjB8UJjLUh-WkAjk2Ys5MJA3KwX2aDjQ0Ngnxc7KvQOFCorPclk5lKxwfdoDWsg7pupbTsSYzO9Y-U5qnZEWS5As~JQz~cSDVVKPFlXUQ81O5XtXhianQS6cjk3oiAYVZw88jVrBk6aMLkQPd9HVMrJCg1tike6tGa6XjCfPJhxrn5zmTl7qYWEMQ0iiSh7qNZujIxAETZ8rrvNqUj3gtfg5U3S4rwOp69D8PlQ__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="CrystalStacker:
+Automated Generation of Two-Dimensional
+Layer Stackings in Covalent Organic Frameworks" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Two-dimensional (2D) layered framework materials, in
+particular
+covalent organic frameworks (COFs), commonly adopt diverse in-plane
+stacking arrangements─eclipsed AA, serrated AA, inclined AA,
+and staggered AB─that critically determine pore geometry, interlayer
+electronic coupling, and mass-transport properties. Here, we present
+CrystalStacker, an open-source workflow that automatically generates
+and geometrically validates 2D layer-stacked structures from crystallographic
+information files (CIFs). The stacking direction is identified from
+the covalent-bond topology rather than assumed, and a cell whose layers
+stack along a or b is relabeled onto c before construction; the AA
+and AB offsets are applied as explicit rules whose provenance─a
+recognized reference cell, a lattice rule, or a rule that could not
+be confirmed for the input─is reported for every structure,
+because rules induced from a benchmark set do not transfer universally
+and an offset that cannot be confirmed is flagged rather than presented
+as a prediction. Applied to 8003 deposited CIFs, the workflow handles
+what a database entry actually looks like─12% multilayer inputs
+are reduced to their sheet, 2.2% non-c stacking axes relabeled, and
+8.2% of applied offsets flagged as unverified rather than passed silently─tasks
+that existing stacking tools either refuse or execute incorrectly.
+Every construction places the input sheet rigidly and preserves its
+intralayer geometry exactly, verified by three-dimensional periodic
+distance analysis; on four DFT-relaxed reference frameworks, the generated
+structures reproduce the measured in-plane offsets to within 0.027
+Å and deviate from the reference layers by 0.003–0.35
+Å RMSD, the larger values arising from the relaxation of the
+corrugated reference sheets rather than from the construction; the
+same workflow processes one structure in a median of 0.13 s.&lt;/span&gt;</description>
+</item>
+<item>
 <title>DynaAllo: Allosteric
 Site Prediction Using Protein
 Language Model and Dynamics-Enhanced Graph Learning</title>
@@ -5023,38 +5062,6 @@ metabolic properties was identified for further experimental validation.
 The hdADMET model offered an alternative way to prioritize leading
 compounds for clinical translation through HN embeddings and deep
 learning.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Expert-Augmented
-Deep Learning Approach for Synthesis
-Route Evaluation</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03207/5467072/Expert-Augmented-Deep-Learning-Approach-for</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c03207</guid>
-<pubDate>Tue, 10 Nov 2026 07:00:45 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c03207/1/m_ci6c03207_0011.svg?Expires=2147483647&amp;amp;Signature=b7rT7OS8WVxDpE-w56tcdosEoXJ5YQiUY8IK4N2jw8~wDrBh59n0eJZA~rb9j06tPUJ~~oiLrVR7Q0RCpjStYRVD8r1kf1MTb9b9NoYEpCog3QL1BHFM1lXJcNgyrsLlj1k4giMYzJLtVDB6ViDWRBbbpR2Y81GU9mf3NgHsGxd5Wxyr2N616zHRIZM2tbfid7a2MGISU1L8MbjdgISEI3eFbBVMbCCtpDM10TlZ9wJ9UsxntPZcIpGW7sqLEk9CmEQP9Mwi-wCWL08GDiSd5WJvx8s~frwXrgrKoWeRCeSI6khb8hNbmYaZwypP3GpU6LPRjia3QgC-NWUgnWtT6A__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Expert-Augmented
-Deep Learning Approach for Synthesis
-Route Evaluation" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Selecting multistep synthetic routes remains a major
-bottleneck
-in computer-aided synthesis planning: high-quality negative data are
-scarce, and individual reported routes provide incomplete benchmarks
-for route quality. We introduce an expert-augmented framework that
-combines large-scale reference-based learning with expert-defined
-chemical feasibility assessment. Large-scale pretraining on literature-derived
-reference routes achieves 60.3% top 1 reference-route recovery on
-held-out targets. In expert assessment, the model’s top-ranked
-route is feasible in 88.4% of assessed cases, either matching a reference
-route or representing an alternative endorsed by experts. Among alternative
-top-ranked proposals, 75.4% are judged feasible, demonstrating that
-divergence from a literature reference does not necessarily indicate
-chemical infeasibility. The pretrained model captures a measurable
-expert-feasibility signal (Spearman |ρ| = 0.46), which increases
-to 0.78 ± 0.05 after expert fine-tuning. On an independent multi-expert
-dataset, agreement with the expert majority increases from 48.0% to
-64.0% after fine-tuning, comparable to the 64.8% agreement between
-a held-out expert and the majority of their peers. Together, these
-results show that large-scale proxy supervision can provide scalable
-route prioritization, while limited expert supervision substantially
-improves alignment with chemical feasibility.&lt;/span&gt;</description>
 </item>
 </channel>
 </rss>
