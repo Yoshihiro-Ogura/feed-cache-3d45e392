@@ -5,6 +5,33 @@
 <link>https://pubs.acs.org/rss/acsodf/asap.xml</link>
 <description>ACS Omega (mirrored feed)</description>
 <item>
+<title>A General Large-Signal
+Compact Model for Two-Dimensional
+Semiconductor–Insulator–Metal Heterostructures Applied
+to Tellurium-Based RF Rectifiers</title>
+<link>https://pubs.acs.org/acsodf/article/doi/10.1021/acsomega.6c10465/5501070/A-General-Large-Signal-Compact-Model-for-Two</link>
+<guid>http://dx.doi.org/10.1021/acsomega.6c10465</guid>
+<pubDate>Sun, 27 Dec 2026 20:00:43 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/pap/10.1021_acsomega.6c10465/1/ao6c10465_0012.png?Expires=2147483647&amp;amp;Signature=fmMRxmHu-qoWbDoCiq5bJozY9tmfyy-cF63v5J9EYpVuxZzrSVX6sKSsa4GLpJYnLOaUxAbUCaerIJU4cLxQ3438CgYnCsuyZFa4sdkFsZF5ez5QVzLqo4XsbC9WfnvCHV6zxGbJI2hS6S6Rk92E22VM3h8vkg4p281MmhtTd2eg1exQnaeIOWMNfAIdEFZPnCjHBINSSlyLEjB5X0k1XnIQzqQGz~oCI7qTB501xOq6XT61KubzCnJ2QHgQeWrOg8lOpE5VYn9SXVX-6bivv8qnwPLoNQKUXPvKMC3yEi2ZKDSJINwAPwTtqteBRyK0iVl60y-SoH8NtgeiLBbm4A__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="A General Large-Signal
+Compact Model for Two-Dimensional
+Semiconductor–Insulator–Metal Heterostructures Applied
+to Tellurium-Based RF Rectifiers" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;We present a physics-based large-signal model for two-dimensional
+(2D) semiconductor–insulator–metal heterostructures.
+The model incorporates a voltage-dependent intrinsic capacitance in
+parallel with a voltage-dependent current source, the latter capturing
+vertical electron transport to and from the 2D semiconductor channel
+plane. This transport mechanism is described using Dirac-thermionic
+electron transport theory across the insulator barrier. The model
+is implemented in Verilog-A for seamless integration with standard
+circuit simulators. Its accuracy is validated against DC and S-parameter
+measurements of fabricated Tellurium-Insulator–Metal (TIM)
+structures. Furthermore, the model is benchmarked against experimental
+TIM device operating as mixer in the gigahertz regime and is applied
+to evaluate the projected performance of TIM diodes as power detectors,
+demonstrating its predictive capability and suitability for radio
+frequency circuit design.&lt;/span&gt;</description>
+</item>
+<item>
 <title>Unraveling the
 Hydrolysis of the Pesticide Diazinon:
 pH-Dependent Mechanistic Shifts</title>
@@ -5334,54 +5361,6 @@ disorder. Consequently, the figure of merit (&lt;span style="font-style:italic;"
 maximizes to 0.037 for the sample grown at 800 °C, highlighting
 the trade-off between electronic and thermal transport. These results
 elucidate the role of growth temperature in InAlGaN-based TE materials.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Evolution Characteristics
-of the Filling and Occurrence
-of Small-Molecular Compounds in Coal</title>
-<link>https://pubs.acs.org/acsodf/article/doi/10.1021/acsomega.6c11005/5496557/Evolution-Characteristics-of-the-Filling-and</link>
-<guid>http://dx.doi.org/10.1021/acsomega.6c11005</guid>
-<pubDate>Fri, 18 Dec 2026 12:00:43 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/pap/10.1021_acsomega.6c11005/1/ao6c11005_0011.png?Expires=2147483647&amp;amp;Signature=OvThlPYI5AMOTFjx--ka98LC-YUysh2-6YhEP5V6GMhkx5OMQWMHq8rogb-IQJBFxvEx4bdrPUtpr~nr5WEWMUhmMB6daSKqjW-jhM2GKi-Ts9VE10WKML73Fr365EyOSkqwjZNO1WsFRe5Eyofhl7B55x~iqhRbdfyJe3tykwoeBtvaO5OEmn7s-OTEg2FY8I7SUrYUy0dMcNnCu47pHizllU3~~r4f0lmVzugtmQgCzkfsjglFPyKHJ5k4FZJ5JTBizzMfC8--ReawfCzJatr32tXZ7QCfyYZ5ZC-KxKnwyLOjQbC4GvA3tnFZHsKzEpV4KGypR4cfyhI8J2cTCA__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Evolution Characteristics
-of the Filling and Occurrence
-of Small-Molecular Compounds in Coal" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Coal contains a mobile small-molecular phase hosted within
-its
-macromolecular network, and the occurrence state and composition of
-this phase are thought to control the pore structure and gas-storage
-behavior of coal. To investigate the compositional and structural
-evolution of small-molecular compounds during coalification, six coal
-samples ranging from gas coal to anthracite (&lt;span style="font-style:italic;"&gt;R&lt;/span&gt;&lt;sub&gt;o,max&lt;/sub&gt; ≈ 0.79–3.16%) were extracted with pyridine
-in a Soxhlet apparatus, and the extracts were characterized by column
-chromatography, gas chromatography–mass spectrometry, FT-IR
-combined with Boehm titration, and solid-state &lt;sup&gt;13&lt;/sup&gt;C CP/MAS
-NMR. The results show that the extraction yield, the hydrocarbon content,
-and the content of acidic oxygen-containing groups all increase from
-gas coal to a maximum at the fat-coal rank and then decrease rapidly;
-the maximum extraction yield is 15.89%, the maximum hydrocarbon fraction
-is 29.79% of the extract, and the maximum content of acidic groups
-is 0.382 mmol/g, all at &lt;span style="font-style:italic;"&gt;R&lt;/span&gt;&lt;sub&gt;o,max&lt;/sub&gt; ≈
-0.91%. In anthracite, the extraction yield falls to about 1.0%, indicating
-that the mobile phase has been largely depleted. With increasing rank,
-the saturated hydrocarbons change from long-chain, strongly branched
-assemblages to naphthene-dominated assemblages, as reflected by the
-naphthene/branched-alkane ratio, which decreases from 0.14 to 0.07
-between gas coal and fat coal and then increases to 2.97 at the lean-coal
-rank. Meanwhile, the number of aromatic compounds reaches a maximum
-at the fat-coal rank, and the degree of ring condensation increases
-from 1–2 to 4–5 rings. The carbon skeleton and oxygen-containing
-structures exhibit coupled, mirror-like evolutionary trends: aliphatic
-and aromatic carbon show a compensatory relationship, whereas reactive
-oxygen-containing groups undergo transient enrichment at the fat-coal
-stage followed by rapid elimination. These trends suggest an apparent
-transition interval at &lt;span style="font-style:italic;"&gt;R&lt;/span&gt;&lt;sub&gt;o,max&lt;/sub&gt; ≈
-0.91–1.38%, in which the dominant process may shift from bond
-scission and mobile-phase release to aromatization and polycondensation;
-however, the position of this interval is constrained by the sample
-density of the present data set. Against this background, this study
-aims to refine the theory describing the synergistic evolution of
-the two-phase structure of coal organic matter and to clarify the
-intrinsic mechanisms underlying abrupt microscopic structural changes
-during coalification.&lt;/span&gt;</description>
 </item>
 </channel>
 </rss>

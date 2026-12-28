@@ -5,6 +5,34 @@
 <link>https://pubs.acs.org/rss/jcisd8/asap.xml</link>
 <description>J.Chem.Inf.Model. (mirrored feed)</description>
 <item>
+<title>Cooperative Regulation
+of Membrane Domain Registration
+by Lipid Headgroup Properties and Cholesterol Dynamics</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02805/5501062/Cooperative-Regulation-of-Membrane-Domain</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c02805</guid>
+<pubDate>Sun, 27 Dec 2026 15:00:45 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02805/1/ci6c02805_0008.png?Expires=2147483647&amp;amp;Signature=cyRwEoFRgUQHX6m8NBCW5uRFCLfjATkSex3oOw~nuG3NNccEA29kHnW329uvMI92jPblwY7uiNOjkuIJRCjrXg91LhMwuz2GhAYbiIqtmsjodvi6msUvs0WWS-FipWaefPkBLO0jtzjES3I78cI2fq0j3IjwReWRxRQtJbDk-~Vv~vXmv7WUZHECHmzeK29GPLYw3-aireKXS8WdjK1AzJzABsBooPo2W64GM95V1-E-UPAOo4-eWM674ijV-qaM3ruA1dbYFN4aX3WU52Bxbp7cQpizWCge4l6~TEE2EiZPVWcQODXQAuetrYwxVTLIA0b2Ha8LvpQkNMpWLoW-VQ__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Cooperative Regulation
+of Membrane Domain Registration
+by Lipid Headgroup Properties and Cholesterol Dynamics" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;The lateral organization of lipid domains and their coupling
+across
+the two leaflets are central to the structure of plasma membranes,
+yet the molecular determinants of domain registration and antiregistration
+remain incompletely understood. Here, we employ coarse-grained molecular
+dynamics simulations to investigate how lipid headgroup properties
+and cholesterol (CHOL) concentration regulate domain registration
+and antiregistration in symmetric model bilayers. Using a headgroup-interpolation
+approach that systematically varies the headgroup interactions from
+those of phosphatidylethanolamine (PE) to those of phosphatidylcholine
+(PC) at a fixed tail composition, we show that headgroup properties
+and CHOL concentrations act cooperatively through their effects on
+lipid packing and membrane curvature. Simulations with restrained
+CHOL flip-flop reveal an overall weakening of interleaflet domain
+correlations, accompanied by changes in the membrane structure and
+CHOL distribution. These results suggest that headgroup-dependent
+packing, CHOL-induced curvature, and CHOL dynamics cooperatively regulate
+the domain organization in model membranes.&lt;/span&gt;</description>
+</item>
+<item>
 <title>CrystalStacker:
 Automated Generation of Two-Dimensional
 Layer Stackings in Covalent Organic Frameworks</title>
@@ -5028,40 +5056,6 @@ from 1.62 to 7.07 μM; observed MIC end points were 8–32
 were treated as auxiliary analyses. FusioBERT supports model-first
 prioritization but does not directly establish activity probabilities,
 candidate safety, or universal homology-independent generalization.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Large-Scale and
-Systematic Prediction of ADMET Properties
-through Heterogeneous Network and Kernel-Based Deep Learning</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c01629/5467774/Large-Scale-and-Systematic-Prediction-of-ADMET</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c01629</guid>
-<pubDate>Tue, 10 Nov 2026 15:00:37 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c01629/1/m_ci6c01629_0006.png?Expires=2147483647&amp;amp;Signature=yBYh9txdEGZnlqlDPk7YJvMzZluDeCfybccu6BxbxL1gn-S6oD90MIIVa2h25Hkuew46ojc~QXIMlQkn4Z0jYcGjckbe8AO5vfhSEa8yXKFjOIDuzEHds~c4ez-1KIqoCK78C62iBvdQ6uDqkAD3u8H08GxRzExNUcqYkTR3SUGyzWafW~RziIAUyI~JrnJhXEBVnsfmvsXzRtQttiQ0cEShFnsRat4hjSvht2Lna2nnT9wZE4F749hjtvuO3i4DeX-WaEeuDWop9k7in22el3WM3QejBpqIicD2WtoX4m49QQA-8Oib8ztR2AvMwhbIA8ncel2h6KR7-Kf3Nt7RIA__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Large-Scale and
-Systematic Prediction of ADMET Properties
-through Heterogeneous Network and Kernel-Based Deep Learning" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Accurately predicting absorption, distribution, metabolism,
-excretion,
-and toxicity (ADMET) properties remains a major challenge in accelerating
-drug discovery, especially for underexplored natural products (NPs).
-Herein, we present a unified multitask learning framework that integrated
-heterogeneous network (HN) embeddings and a modified kernel-based
-deep neural network (DNN) to simultaneously predict all ADMET properties.
-Our model named as hdADMET captures complex molecular interactions
-through HNs that incorporated compound–drug relationships,
-experimental validated ADMET features, and the interrelationships
-among ADMET properties to transform the embedding representations
-into a kernel-based DNN for boosting the learning ability of the prediction
-model. Hold-out cross-validation on benchmark data sets, including
-ChEMBL, BindingDB, CTRPandGDSC, and NPASS, demonstrated improved and
-robust accuracy through data integration. Compared with the state-of-the-art
-multitask models, the hdADMET model achieved competitive performance
-with a significantly lower computational cost. Its practical utility
-was further demonstrated by accurately predicting the ADMET profiles
-of newly identified NPs mined from the literature studies. The promising
-candidate with high anticancer activity, low toxicity, and favorable
-metabolic properties was identified for further experimental validation.
-The hdADMET model offered an alternative way to prioritize leading
-compounds for clinical translation through HN embeddings and deep
-learning.&lt;/span&gt;</description>
 </item>
 </channel>
 </rss>
