@@ -5,6 +5,245 @@
 <link>https://pubs.acs.org/rss/jcisd8/asap.xml</link>
 <description>J.Chem.Inf.Model. (mirrored feed)</description>
 <item>
+<title>GateWizard: An
+Open-Source Application for Automated
+Preparation and Analysis of Membrane Protein Molecular Dynamics Simulations</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03857/5501654/GateWizard-An-Open-Source-Application-for</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c03857</guid>
+<pubDate>Mon, 28 Dec 2026 14:00:40 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c03857/1/ci6c03857_0003.png?Expires=2147483647&amp;amp;Signature=FD6QN4eST-zgh~EenP~MnHva2jQoo1WZyrfKOP4LZ1Ia6usn15dgFHXCeyDn3er-1UJzLT1rE~n39a4x~7WeyexIsmrZ0HP-NL9AuYdPvatmknZK8HO4h3eSYbUu2TYDRIlRE1ba6LGMgOErvo7rEE2DIN0lKR821Pp3NhPeBLMtABRn6Ex0gDbGCRyWZA0zUgzHhSXrvcetzQfOkFi70hGhwizoSM2S6fzBgG5Fedy4WFEkwfDwYFKL6hBpmHfsjTyfn~Gp7vI56erxWqSYsA966Z~7RC4pDisreb6c56lK6J3p6iu0Dd9uTWvdZkaKnknNW9NQzpe20jS3NYbFoQ__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="GateWizard: An
+Open-Source Application for Automated
+Preparation and Analysis of Membrane Protein Molecular Dynamics Simulations" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Molecular dynamics (MD) simulations of membrane proteins
+require
+systematic structural preparation and coordination of multiple computational
+tools, often leading to workflows that are time-consuming and difficult
+to reproduce. We present GateWizard, an open-source Python library
+and cross-platform desktop application that provides preparation,
+equilibration and analysis of membrane protein systems for MD simulations.
+GateWizard integrates a series of tools commonly used for structure
+preparation, membrane protein embedding, system setup, input generation,
+calculation execution and monitoring, and structural analysis. GateWizard
+GUI offers a fully integrated molecular visualization environment
+for interactive use, while the Python API allows for integration into
+automated pipelines. The tool generates fully parametrized systems
+based on AMBER force fields, and supports NAMD, GROMACS, AMBER, and
+OpenMM engines. GateWizard includes preconfigured multistage equilibration
+protocols for the NVT, NPT, NPAT, and NPγT ensembles, calibrated
+and tested on an STP-type membrane transporter across the four MD
+engines. Results demonstrated GateWizard’s efficiency and reproducibility.
+The software, documentation and source-code are freely available at
+GitHub (https://github.com/maurobedoya/gatewizard and https://github.com/franciscoadasme/gatewizard-gui).&lt;/span&gt;</description>
+</item>
+<item>
+<title>Argon Perturbs
+Transmembrane Coupling of TLR4 through
+Lipid-Bilayer Partitioning: An Atomistic Simulation Study</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03439/5501649/Argon-Perturbs-Transmembrane-Coupling-of-TLR4</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c03439</guid>
+<pubDate>Mon, 28 Dec 2026 14:00:40 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c03439/1/ci6c03439_0007.png?Expires=2147483647&amp;amp;Signature=GSBunliZQdjIRfRIJmYiejvTLQyNF3yDSs4nN56EkzK8sX3plMsyWfbvkATzm7GZBa9s2n1-wVUB1wZlj0-FIR7d1FcQnpciOXjyyAjt-SlnnGZ8rxkslPXZ-mSCTW-fdx4-oKFklAVsV0ELrHWyFKepmLGht~XN0Pw1rw44W1NW6DzUq3Ms8DbOgVRIUtwpa9cGg~DVwvVbvAmuebI18A0K61nds4Zi06L3sHgUp4wtjVre2sxBE~92ja3zJbqJWpRl4e2jhL27JNZ19R24IYNXjxUAdToTsWNitDXKeXyxgQQIazS~AYy4Bfdovt~4O8Sy2k81v88m3T5KXyVt4g__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Argon Perturbs
+Transmembrane Coupling of TLR4 through
+Lipid-Bilayer Partitioning: An Atomistic Simulation Study" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Toll-like receptor 4 (TLR4) recognizes lipopolysaccharide
+(LPS)
+to initiate innate immune responses, but its excessive activation
+drives neuroinflammation. Argon (Ar) has emerged as a neuroprotective
+agent associated with suppression of TLR4 signaling, yet its molecular
+mechanism of action remains incompletely understood. Here, using all-atom
+molecular dynamics simulations of the full-length (TLR4/MD-2/Lipid
+A)&lt;sub&gt;2&lt;/sub&gt; complex in a lipid membrane, where Lipid A is the core
+lipid moiety of LPS, we propose a membrane-centric allosteric mechanism
+associated with reduced stability of the simulated TLR4 dimer interfaces.
+In the simulations, Ar partitions into the lipid bilayer, increases
+membrane fluidity, and is associated with destabilization of the transmembrane
+domain interface. Ar also accumulates between the two transmembrane
+helices, accompanied by reduced interprotomer contacts. These local
+changes coincide with reduced interactions between the intracellular
+TIR domains, whose association contributes to signal transduction.
+Our work provides a structural model for inert gas bioactivity and
+supports Ar as a candidate membrane-active allosteric modulator of
+TLR4, with implications for treating inflammatory disorders.&lt;/span&gt;</description>
+</item>
+<item>
+<title>ViroBind: Virus-Oriented
+Cold-Start Compound-Protein
+Interaction Modeling for Target-Centered Antiviral Candidate Prioritization</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03280/5501458/ViroBind-Virus-Oriented-Cold-Start-Compound</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c03280</guid>
+<pubDate>Mon, 28 Dec 2026 10:00:45 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c03280/1/ci6c03280_0010.png?Expires=2147483647&amp;amp;Signature=CpKMy1yqX1dDOOoinVhROCDVSQbxu7QwNO4CmXxBf-enwiG3eKxx--h0fRVLxtl2Kv7nZs2dBE0jsm1h9tqiQcwZCG704eT-MmeDoCglKsqlOeusdpxyr2HelyjGKobXEbg2s58oCMAlY-D9ho~S2R0vVfgljZZWG3b0K-B8ORk4zdJjEfI1Zl~W3hc~xy--UCtmK2irhYi~5smkEwyVAqq8WEju1RBiTCkPn4YhisTvjEXfKFJp8TC9oQv-UFQoxqkLGcMJ3WOwuYdL6dG-Kj~M48OoYSZO3NFfsuwIwuA1ZN19w-xnsE1lb5TSmMW2oFGxhKeZfemUvIOViMvDQg__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="ViroBind: Virus-Oriented
+Cold-Start Compound-Protein
+Interaction Modeling for Target-Centered Antiviral Candidate Prioritization" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Viral compound-protein interaction (CPI) data are sparse
+and unevenly
+distributed, limiting the reliable prioritization of small-molecule
+candidates for newly encountered viral targets. We developed ViroBind,
+a virus-oriented deep learning framework for predicting interactions
+between small molecules and viral proteins and prioritizing candidate
+compounds for newly encountered viral targets. ViroBind integrates
+multiview molecular descriptors, protein language model representations,
+virus-domain adaptation, gray-label weak supervision, and target-centered
+ranking. A curated data set comprised 1,541,354 unique compound-protein
+pairs, including 78,222 unique compound-viral protein pairs involving
+279 viral proteins. Under the stringent scaffold-cluster cold protein
+split, test compound scaffolds and viral protein clusters were excluded
+from all model-training stages, including auxiliary human CPI pretraining.
+Under this split, ViroBind had the highest mean AUROC (0.769), AUPRC
+(0.775), and Precision@10 (0.499) among the models compared. On an
+external validation set of 10,784 compound-protein pairs, ViroBind
+achieved an AUROC of 0.918 and an AUPRC of 0.768. Similarity-stratified
+evaluation supported predictive discrimination on low-protein-identity
+and joint low-similarity subsets. To facilitate practical use, we
+developed an online web server (&lt;a href="https://lmmd.ecust.edu.cn/ViroBind/"&gt;https://lmmd.ecust.edu.cn/ViroBind/&lt;/a&gt;) that can predict interaction probabilities for specified compound-protein
+pairs and rank candidate compounds for a given viral protein. Approved-drug
+screening recovered established HIV-1 protease inhibitors and prioritized
+SARS-CoV-2 main-protease candidates. ViroBind thus provides a practical
+computational tool for prioritizing antiviral candidates against viral
+proteins for downstream experimental validation.&lt;/span&gt;</description>
+</item>
+<item>
+<title>D_ATA: Atom Typer
+and Analyzer Software for Characterizing
+Non-Bonded Atomic Interactions in Molecular Systems</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03281/5501380/D-ATA-Atom-Typer-and-Analyzer-Software-for</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c03281</guid>
+<pubDate>Mon, 28 Dec 2026 09:00:56 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c03281/1/ci6c03281_0006.png?Expires=2147483647&amp;amp;Signature=CrWwvTIPdbQpCTGQVbyFqGiYD6S0XLD2~pmw8DUR2UuYRxzrdAr94BCkx-Z5RQh7GDwjLkVQHYYQoDTQrF0nbR1SK9fX7OTXNGKdQ-8Xw62CivbO0poc8u-8DRkcv7vA5lPEfY0F0T15afcSdR-gknyhsD2ac~MIAt90ABB9UvZCR~CY9-3bAdP9cc7G~jatZj9dqWNfjarwTDgVz4WitXmDErDd51ujkILul2SUU6n1GFW6AgM4IwIOQOuOhIEAJ2ReZmu6oelvNl3j-wJ4BfETayE7K1jo1iwa8iztuZ1yeuuBtUdNfR3lgc5NrF44EEVLzTKHazbVDfuNkyzUhg__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="D_ATA: Atom Typer
+and Analyzer Software for Characterizing
+Non-Bonded Atomic Interactions in Molecular Systems" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;We present D_ATA (Daresbury Laboratory Atom Typer and
+Analyzer),
+a standalone postanalysis software tool written in C for identifying,
+annotating, and quantifying nonbonded atomic interactions in atomistic
+molecular systems. D_ATA integrates two complementary capabilities:
+DL_F Notation, a force-field-independent chemical atom typing scheme,
+and DANAI (DL_ANALYSER Notation for Atomic Interactions), a chemistry-based
+language construct for annotating interatomic interactions. These
+features enable D_ATA to produce chemically interpretable, computationally
+accessible descriptions of interaction networks in nonreactive organic
+molecular systems, independent of the force field scheme or simulation
+package used to generate input configurations. Version 2.0 supports
+13 distinct nonbonded interaction types─including hydrogen
+bonding, induced-dipole, dipole–dipole and dipole–induced
+dipole interactions, and seven classes of aromatic π-system
+interactions─across more than 400 recognized Chemical Groups.
+D_ATA accepts input in DL_POLY HISTORY, &lt;span style="font-style:italic;"&gt;xyz&lt;/span&gt;, PDB
+and GROMACS &lt;span style="font-style:italic;"&gt;gro&lt;/span&gt; formats. The capabilities of D_ATA
+are demonstrated through molecular dynamics (MD) simulation of 0.3
+M concentration of phenylpyruvic acid (PhP) system, a phenylalanine
+metabolite of pathophysiological relevance in phenylketonuria, using
+the AMBER GAFF force field. The analysis carried by D_ATA reveals
+a variety of interaction modes that are inaccessible to a conventional
+radial distribution function analysis. Direct PhP–PhP hydrogen
+bonds are rare, consistent with any intermolecular cohesion being
+water-mediated, while intermolecular phenyl–phenyl π
+contacts are detected in T-shaped, parallel-displaced and face-to-face
+geometries, consistent with the π–π association
+proposed in the aggregation model of Atamas et al. The software is
+freely available to academic users via the CCP5 software repository.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Interaction-Aware
+Adaptation for Few-Shot Virtual
+Screening on Specific Protein Targets</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03354/5501376/Interaction-Aware-Adaptation-for-Few-Shot-Virtual</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c03354</guid>
+<pubDate>Mon, 28 Dec 2026 09:00:56 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c03354/1/ci6c03354_0006.png?Expires=2147483647&amp;amp;Signature=iQpnldvRL0MBGDOx7fdLXUu0ZJfno~YvzhB6dsWDsN7GQRgFKprVrkCHy~4ZHDf7hPJ7vTa-71MnQAVvUnJCRJoPnZdQH-XjzthqlSH8SWbt5ZZFKol3dTPGqCJ2glleUW8--5LOqv~jFk2-cEQP5VEiNfnCbCFaGySbH5ZKGHwFrkoRjt4LvauHmeHDJZysSuDJ~UnQe7CmGM2KWk8CMxLqTFC5moOpmjB9SR6OHkVIaqLe9wJxVIx~ef9UgYktxrhVIc7pJXcvEkRb6AkgbesnSGyjg14bkVcXzeuM97WRS7bQGUiozpgHfDE-xMW-2jh5gr-eF3JsDA6z7zogYg__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Interaction-Aware
+Adaptation for Few-Shot Virtual
+Screening on Specific Protein Targets" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Identifying active compounds for a protein target from
+only a few
+known ligands remains a critical challenge in early-stage drug discovery,
+where experimental data are often extremely limited. Most existing
+few-shot virtual screening methods are ligand-centric, relying on
+molecular similarity or latent embeddings to extrapolate from a scarce
+number of examples. However, the lack of explicit target awareness
+frequently leads to poor generalization and missed active candidates.
+We propose Few-VS, a target-aware learning paradigm designed for virtual
+screening under few-ligand settings. Few-VS enables rapid adaptation
+to a given target by introducing learnable prompt tokens that encode
+binding-relevant context, while lightweight adapter modules are used
+to improve the alignment between pocket and ligand representations.
+These components are integrated within a gated prompt adapter (GPA)
+architecture, in which interaction-informed signals dynamically modulate
+the contribution of the prompt, allowing the model to emphasize target-specific
+binding cues. Extensive experiments on three benchmark datasets show
+that Few-VS consistently outperforms zero-shot screening baselines.
+Importantly, it maintains strong retrieval performance even when active
+compounds share low structural similarity with the reference ligands,
+demonstrating robust generalization to a previously unseen region.&lt;/span&gt;</description>
+</item>
+<item>
+<title>QSARmil: A Package
+for Molecular Multi-Instance Machine
+Learning</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03227/5501344/QSARmil-A-Package-for-Molecular-Multi-Instance</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c03227</guid>
+<pubDate>Mon, 28 Dec 2026 07:01:05 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c03227/1/ci6c03227_0004.png?Expires=2147483647&amp;amp;Signature=tQNR9gUhswWHsTtZgSq-HQ-M-78O5EbEilpCmNm6E2Sxy7ESQX1WEdTrtrHmbqkOWtqHWWxHNieuO2~AO7R4NMMtjCaZ-YVoJx96h2ajOf-1aEAAxIfznLLlj77Zh5kw86ZyJIXnOMaVNPVceb-X7CymZ~gaj0hYdD8FRyFb5GWuD3-bP~tFuc~VcCJnB0KMuans0WHjgzCMQslebHnyCU833KRJ1zxmnnFPoIzSwtnf2-fP0hesIS2MsibScLPYe-NBjKRRRtEHxTi0er34iLEYM0SACugAZsKbjYCQQ02M6IJYyH3F4FF43KXH87xjovGv9vLJ2b9VvrgjrL2fvQ__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="QSARmil: A Package
+for Molecular Multi-Instance Machine
+Learning" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Numerous Python tools support molecular machine learning,
+typically
+built around core modeling paradigms such as descriptor-based approaches
+(“RDKit + scikit-learn”), deep neural networks, graph
+neural networks, geometric deep learning, and foundation models. Multi-instance
+learning (MIL) was originally inspired by drug discovery, where a
+molecule can adopt multiple conformers and the biologically active
+one is unknown. Despite its clear relevance, MIL lacks a dedicated,
+comprehensive Python platform for molecular applications. Here, we
+present &lt;span style="font-style:italic;"&gt;QSARmil&lt;/span&gt;, a Python package for molecular multi-instance
+machine learning that provides an integrated workflow, including instance
+generation (e.g., conformers), 2D and 3D descriptor calculation, and
+implementation of diverse MIL algorithms. By bringing these components
+together in a unified and user-friendly framework, &lt;span style="font-style:italic;"&gt;QSARmil&lt;/span&gt; makes it straightforward to apply multi-instance learning to molecular
+property prediction tasks. The package is available at: https://github.com/KagakuLab/QSARmil&lt;/span&gt;</description>
+</item>
+<item>
+<title>MolCompose: An
+Agent-Ready UCSF ChimeraX Plug-In for
+Composable Analysis of Protein Interfaces</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03759/5501336/MolCompose-An-Agent-Ready-UCSF-ChimeraX-Plug-In</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c03759</guid>
+<pubDate>Mon, 28 Dec 2026 07:01:05 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c03759/1/ci6c03759_0002.svg?Expires=2147483647&amp;amp;Signature=z8uXRSXLth6K2p8Hb4wDsoQT5AlaJ-js8XA00MA7bGXLOE2WH6ejNcntGqF28Mm-BL0zz~UQ~w3GJDh3-bpKqrFLnoV10fkCfTtdVkNjms2q~kpz4rxF80c7gEwvzIUjFThLdLh9vFl85O0hSIbpdshQQ2vlWp2gsSudKHB5MsveCKcqUQW0CtyAwf4Zy4cnhPY-U0Hs3rqJD6YASZ0xcjj2JumFkQ0zkvWwmGXtqATmH3v7hV3bit68Nb0dDLgpFKJX3XBSAWdP5Nmqc8eEk0d30nCAScTdm5tgTLIs~UxA7dICG16w1e6qTR6jO20F0bTo1xil9r6C5VId7y-B0Q__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="MolCompose: An
+Agent-Ready UCSF ChimeraX Plug-In for
+Composable Analysis of Protein Interfaces" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Advances in deep learning have accelerated protein structure
+prediction
+and molecular design, shifting the bioinformatics analysis bottleneck
+from generating protein complex models to interpreting their interfaces,
+assessing interaction reliability, and prioritizing functionally relevant
+candidates. MolCompose is a lightweight UCSF ChimeraX plug-in that
+organizes the interface geometry, chemistry, energetics, dynamics,
+and prediction confidence in a shared residue framework. It provides
+the same analysis layer via a graphical panel, recorded commands,
+and MCP/skill-guided large-language-model agents. MolCompose is freely
+available at https://github.com/ChiaChunL/MolCompose.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Fast and Accurate
+Active Space Excitation Energies
+from Density Matrix Renormalization Group Calculations Improved by
+Machine Learning</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03600/5501311/Fast-and-Accurate-Active-Space-Excitation-Energies</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c03600</guid>
+<pubDate>Mon, 28 Dec 2026 06:01:00 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c03600/1/ci6c03600_0011.png?Expires=2147483647&amp;amp;Signature=REiV~7G5ubgLBYBn2jFHfmY~saD4OETiEMgy3PH7igIXuYiQbMI8MdsRd4c1H80WCdTSZd0JGTg878qqlgtCSE1h3yWaXYPVG~dskQPkV1zZrbT6aMvCK0m2jpnTOp09TVdKxdgZ34h0WP-jDlp7TOEx7420TI09vfiFn13I4axlepigYD1PmvBOv26uEpKn2YuT35RX2Piq9I0J4C1Vhu0pt7mdtNhe9fsNtQAGaxEyyxMVxSvahCrOfez04c8rkL3iIFqRJGGn2Uu4tnHKn6F5PUhrJueM2GopfUfruSRNXSTadhuw4iAI3LoQbPd9cI-jZfB8SAgxhS9qjvTtYA__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Fast and Accurate
+Active Space Excitation Energies
+from Density Matrix Renormalization Group Calculations Improved by
+Machine Learning" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;The estimation of optoelectronic properties is a crucial
+necessity
+and an ongoing challenge in modern functional materials science. This
+involves accurately accessing ground and excited states in systems
+with complex electronic structures that are often too computationally
+expensive for accurate many-body methods. Building on our previous
+work on ground states [J. Phys. Chem. Lett. 2025, 16, 3295–3301],
+we present an efficient and cost-effective approach for evaluating
+electronic excitations in functional materials, combining the density
+matrix renormalization group method as a complete active space solver
+with machine learning techniques. We demonstrate its performance on
+π-electron-correlated systems, namely polycyclic aromatic compounds.
+The transferability and effectiveness of the derived machine learning
+model are demonstrated on a number of challenging examples with up
+to 34 π-electrons.&lt;/span&gt;</description>
+</item>
+<item>
 <title>Cooperative Regulation
 of Membrane Domain Registration
 by Lipid Headgroup Properties and Cholesterol Dynamics</title>
@@ -4783,279 +5022,6 @@ semantic representations. Ablation analysis and external validation
 further support the contribution of individual model components and
 the transferability of FamGeo-DDG across different mutation prediction
 scenarios.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Leveraging Contrastive
-Learning for Conditional and
-Robust TCR Sequence Generation</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02823/5468411/Leveraging-Contrastive-Learning-for-Conditional</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c02823</guid>
-<pubDate>Wed, 11 Nov 2026 11:00:50 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02823/1/m_ci6c02823_0006.png?Expires=2147483647&amp;amp;Signature=io95TYo7jBoZyoEahNGz4tNEb1r-K1yKF-tQgq6PDWJ9Zr0zqymprODo~-2qJtKKiSvrhumH9bjHtCXkG7mF8qxbmux7KQB0TILrgWuHeBvzLZif5RhH3MScS5t5wp1w~z2mZRqs8m0hv5T7vW~fxgyV-66FF0FzBWEYXdKT6tTQ0m4VflYLvpsPJaGVXZGJwncxgj56mo1UUbTSf-h2xGlBnSTnbuQoSbKhmG~l52WXt7MhDV3Z1IbHPD5-XymUKy7USx78~0KLuzKDp5Vytovohu2zPc3Yp-DLLwWjwPQvNmCEA~JzTS-mm351d05~4VZEV01MGhZQ0rP6rWVCWQ__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Leveraging Contrastive
-Learning for Conditional and
-Robust TCR Sequence Generation" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;T cell receptor (TCR) initiates T cell activation programs
-that
-are central to antiviral and antitumor immunity, and TCR-engineered
-T cell is a promising therapeutic approach in treating solid tumors.
-However, the design of TCR is time-consuming and labor-intensive,
-and computational TCR sequence generation remains comparatively underdeveloped
-with fewer dedicated models. We propose an encoder-decoder generation
-framework (&lt;span style="font-style:italic;"&gt;i.e.&lt;/span&gt;, Pep2Tcr) warm-started with pretrained
-peptide and TCR language models to conditionally generate TCR CDR3β
-sequences targeting a specific peptide. It also incorporates contrastive
-learning over batches to pull each TCR toward the peptide it pairs
-with. Through a series of progressive evaluations, Pep2Tcr outperforms
-other state-of-the-art methods under generation distribution, hit
-(independent testing sets), authenticity (third-party prediction),
-and generation probability (OLGA). Grafting and docking experiments
-of some predicted positive TCR sequences to the HLA-A*02:01-AAGIGILTV
-(melanoma antigen) complex showed plausible scores and potential interaction
-patterns for downstream experimental validation.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Evaluating MSA-Derived
-Evolutionary Information in
-Enzyme Recommendation for Biocatalytic Reactions</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03384/5468400/Evaluating-MSA-Derived-Evolutionary-Information-in</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c03384</guid>
-<pubDate>Wed, 11 Nov 2026 10:00:49 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c03384/1/m_ci6c03384_0006.png?Expires=2147483647&amp;amp;Signature=HMK0m~kNmi~MmSwP7qkmWJql8Qb1EBbvlWEeYte7YJKRiGjNGzwIR5hCKvGr~yJkEcDQVJ9Bnv~74VbYOvXlS60ZhW8QlPZrsUvS2EXPeXJt1wdQ5170QNauu8GckJpM7CAg8axVlA~LeOBSiaGL~6u5FRgFQPjYvQZer5NNu95YMmW-lW5OmvQsfC-jOmxkZLbCvdOtqQShPna5e2qi-b-JP7NfYw27XpzkY8T9lENYtrrDfHcDkB8gxnenKm5QmcdvNyVTEGJBfs~AgGCBR0Hos-cuxzEusKFDEYISzO8twY~Yedc6pd5dixXt2ZcTQZLmqmrhH43hzzEoizVz4A__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Evaluating MSA-Derived
-Evolutionary Information in
-Enzyme Recommendation for Biocatalytic Reactions" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Reaction-conditioned enzyme recommendation ranks candidate
-enzymes
-for a query chemical transformation, but the contribution of explicit
-evolutionary context to this task remains insufficiently characterized.
-Here, we present an exploratory evaluation of multiple sequence alignment
-(MSA)-derived evolutionary features, integrating full-sequence and
-pocket-level MSA Transformer representations into EnzymeCage and a
-benchmark-adapted Horizyn implementation through concatenation or
-gated fusion. On the fixed Enzyme-405 candidate pools, the evaluated
-EnzymeCage Pocket-MSA model achieved a Top-1 success rate of 20.3%
-versus 14.6% for the baseline, while Full + Pocket MSA achieved a
-Top-10 success rate of 61.4% versus 55.6%; changes on Orphan-335 and
-in the adapted Horizyn implementation varied across configurations.
-Although a focused three-seed EnzymeCage baseline–Pocket comparison
-did not establish a consistent improvement across training runs and
-ranking cutoffs, analyses of MSA diversity, training-reference sequence
-similarity, and alignment-context removal characterize the observed
-effects and guide further evaluation of MSA-augmented enzyme recommendation.&lt;/span&gt;</description>
-</item>
-<item>
-<title>A Cheminformatics
-Analysis of Substituents in Bioactive
-Molecules and Their Bioisosteric Replacement Network</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03454/5468361/A-Cheminformatics-Analysis-of-Substituents-in</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c03454</guid>
-<pubDate>Wed, 11 Nov 2026 07:01:21 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c03454/1/m_ci6c03454_0005.png?Expires=2147483647&amp;amp;Signature=R9C9JzSTK8zFSxH6ehRMjH7ZltY0z5suFC6ubtfLWpSqfBFgnT08~ZCUP5WZIbglKjRQBXMBwaqhp5tza2vs8tWcIpBJ71WgCtk7B0B1E9FpgAsYCezwon3hBdKm5kkyKa4oEIlvtLUorDn~R4-FMtnnx6OfUnm4ZAf1ZObgiBN8DF3YWfENdHig3StqniGD4VlEAheGxVNgWehDftKIX6Zzb2plpLTHWr3yfxf6BUtl7cEL6dKFhvDpFN6WuZ~haqvgYzyCe6CvSd2Um97aSblp38KivgeYKXrA3i4sG~7qV63il0YTe~MjBoUXNwsicvLz2BIofoJtD7b0GB6rUQ__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="A Cheminformatics
-Analysis of Substituents in Bioactive
-Molecules and Their Bioisosteric Replacement Network" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Substituents, decorating the central molecule core, play
-a key
-role in medicinal chemistry, where they are modified during lead optimization
-to improve biological activity, physicochemical properties, selectivity,
-and other drug properties. The selection of appropriate substituents,
-guided by the bioisosteric principle, is one of the most effective
-strategies for optimizing molecular properties while preserving affinity
-for the biological target. Despite the widespread application of bioisosteric
-replacement in drug discovery, systematic analyses of bioisosteric
-relationships among substituents derived from large collections of
-bioactive molecules remain limited. In this work, we present a comprehensive
-analysis of substituents occurring in bioactive molecules and investigate
-their bioisosteric relationships using data extracted from medicinal
-chemistry literature. Bioisosteric pairs are identified from substitution
-patterns observed in related compounds with activity on the same target,
-enabling the construction of a network of frequently interchangeable
-substituents. Because the analysis is based on the observed co-occurrence
-of substituents within the same molecular environments rather than
-on structural similarity or physicochemical descriptors, it captures
-experimentally validated substitution patterns and uncovers not only
-well-established bioisosteric pairs but also less well-known relationships.
-The resulting bioisosteric substituent network is made available through
-a free web application at https://ertlmolecular.com/tools.html, providing
-a practical resource for medicinal chemists engaged in lead optimization,
-analog design, and library development.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Thermodynamically
-Guided CRISPR Spacer Optimization:
-Strategy-Dependent Off-Target Trade-Offs</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03063/5468353/Thermodynamically-Guided-CRISPR-Spacer</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c03063</guid>
-<pubDate>Wed, 11 Nov 2026 07:01:21 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c03063/1/m_ci6c03063_0004.png?Expires=2147483647&amp;amp;Signature=TwVXeAarXalZavGQTNjQSZVvjP7qc2Tip~ahb32~F0jbuuNj7FjNAAj8-itdj5o7ZnnncHLVjG7shOvf8UBqNtjFqmqz7W9fMRmmh6DtPsHr-Clcmc1~RzbqwUBr4X0Ul5uaqqjndpoh2Cc-rzeAp7bZDnp5XGSZD5E0uFvsCCT9oJ~aVNcw7mh1ZPT7~2u9XS5R-dBQ4w80FLnCJSUz2D-ehJ5K6VGKEvcSawc7KFNlkGJ2JbrfoO9hmi~rGXxM1OtrDhg8Oek6KVAZCV-QXPs6Y8mYqEsL2Lb1zlHMMDoUTfcMQIdyb-31bm7rS9Vf1SpKlFJwS45yHlFo1vwKbw__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Thermodynamically
-Guided CRISPR Spacer Optimization:
-Strategy-Dependent Off-Target Trade-Offs" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Most CRISPR-Cas9 design tools select guide RNAs (gRNAs)
-by ranking
-predefined candidates rather than actively optimizing them. Here we
-instead formulate SpCas9 spacer refinement as a constrained search
-problem, in which a limited number of nucleotide substitutions may
-be introduced outside the PAM-proximal seed region. The search is
-driven by a thermodynamically grounded objective that combines CRISPRspec-based
-specificity with penalties for suboptimal GC content and long homopolymer
-runs. Within this single setting we compare five search strategies:
-three reinforcement-learning (RL) policies, which are Proximal Policy
-Optimization (PPO), Quantile-Regression Deep Q-Network (QR-DQN), and
-Rainbow Deep Q-Network (Rainbow DQN), together with a nonlearning
-score-guided search and a prompt-guided large language model (LLM).
-All five share the same objective, mutable positions, substitution
-budget, and evaluation protocol, so that only the search strategy
-differs. On 100 held-out &lt;span style="font-style:italic;"&gt;IGF2R&lt;/span&gt; guides from a gene
-and chromosome excluded from training, every strategy significantly
-reduced the predicted off-target burden (38.6–78.3%) and improved
-independent specificity metrics without degrading on-target scores.
-The strategies nevertheless differed sharply in per-guide safety:
-the LLM achieved the largest aggregate reduction but introduced new
-off-target sites into 38% of guides that were initially free of them,
-whereas PPO, an on-policy RL algorithm, retained a strong gain with
-the lowest regression rate of 15%. These results show that the thermodynamic
-objective supplies a robust common optimization signal, while the
-choice of search strategy governs the trade-off between aggregate
-improvement and regression of already-favorable guides.&lt;/span&gt;</description>
-</item>
-<item>
-<title>SynthStrategy:
-Extracting and Formalizing Latent Strategic
-Insights from LLMs in Organic Chemistry</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c01688/5468646/SynthStrategy-Extracting-and-Formalizing-Latent</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c01688</guid>
-<pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c01688/4/m_ci6c01688_0007.png?Expires=2147483647&amp;amp;Signature=Qzt-Upne9mX5kAIGDmtGgq3M0QYbHWqA13CgNDIpfnlPmrkLUImSGbbP~h8iGaYl2AQVDQHluCd7wF-nXLSecKe-Etapxiv3tXrsViBbIp-Z4vpELRp7oR5MZ4a756gYU0wtCi3RvwCPL5mGMTv8QZA~OhSFS0HdFi77uXBX-p945PoyIZBmeicSx5QEi4nrq1fAGEZbcOkmfe0jpZxAkjxITSare5Y4GLgBfvsvYmK4FXsq0m--up9olWneKCnDZN8V~EXYmxFivA5C7SHu0wnhsQkJWxGtzKGvZQBhr9dJjdfYd4AbklsMw0XZDuQ6rO~LDrd3qo0fm4vz0gbxlA__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="SynthStrategy:
-Extracting and Formalizing Latent Strategic
-Insights from LLMs in Organic Chemistry" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Modern computer-assisted synthesis planning (CASP) systems
-show
-promise at generating chemically valid reaction steps but struggle
-to incorporate strategic considerations such as convergent assembly,
-protecting-group minimization, and optimal ring-forming sequences.
-We introduce a methodology that leverages Large Language Models (LLMs)
-to distill synthetic knowledge into code. Our system analyzes synthesis
-routes and translates strategic principles into executable Python
-functions representing diverse strategic and tactical rules, such
-as strategic functional group interconversions, protecting strategies
-and ring construction features. We validate the use of LLM-as-a-judge
-in this domain, demonstrating their efficacy in evaluating synthesis-specific
-code generation. By formalizing this knowledge as verifiable code
-rather than simple heuristics, we create testable, interpretable representations
-of synthetic strategy. We release the complete codebase and the USPTO-ST
-data set─synthesis routes annotated with strategic tags. This
-framework unlocks a novel capability for CASP: natural language-based
-route retrieval, achieving 74.5% Top-3 accuracy on our benchmark.
-We further validate our library through temporal analysis of historical
-trends and chemically intuitive route clustering that offers more
-granular partitioning than common previous methods. This work bridges
-the tactical-strategic divide in CASP, enabling specification, search,
-and evaluation of routes by strategic criteria rather than structure
-alone.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Proteome-Wide Identification
-and Membrane Positioning
-of Single-Pass Membrane Proteins Using AlphaFold Models</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03090/5468171/Proteome-Wide-Identification-and-Membrane</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c03090</guid>
-<pubDate>Tue, 10 Nov 2026 22:00:33 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c03090/1/m_ci6c03090_0008.png?Expires=2147483647&amp;amp;Signature=QropQGO8fIH5qSjkVH3njO2r1vhBlC3ajIsTfXP4yak9S0DxeJv8Qeu2PdXZ68ffwinJA3VvMgMaALwUCd~LhA-J5Y~e6-lP~U1sZ75h-8hYGFDxjjZ5rxH1YxqmnrJq4tfMfnyQQvyi83kxxrKscfWSclBMC5hhwaOUU1P5BDYTP2vflJKr40Pa5gUp2OWaHZZzyg0OwNkkb-TRXn16zxm5gfXCDRqqsvDrN15tgZ5kr-HC72vL4Uu06EeMnpT4rJXTvRiKO~6g~zTnIwYMTrtWs4qRsAPkJ9xgIdorwMlP22fxqCDEgpDWTP1AyiQzXjNimVwbQWjro5MWEVNKfA__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Proteome-Wide Identification
-and Membrane Positioning
-of Single-Pass Membrane Proteins Using AlphaFold Models" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Single-pass (bitopic) transmembrane (TM) proteins are
-highly abundant
-and functionally diverse, yet their structures remain poorly characterized.
-Experimental structures of full-length bitopic proteins and their
-functional complexes are scarce. Although thousands of predicted protein
-structures from hundreds of proteomes are available, accurately identifying
-bitopic proteins and determining their orientations within a lipid
-bilayer remain challenging. Here we developed AlphaPPM, a new pipeline
-and web server that identifies bitopic proteins from AlphaFold (AF)
-models and positions them in membranes. Built on the established Positioning
-of Proteins in Membranes (PPM) and Folding of Membrane-Associated
-Peptides (FMAP) approaches, AlphaPPM automatically removes low-confidence
-unstructured regions and signal sequences, separates structural domains,
-and then reassembles and orients extracellular, intracellular, and
-TM domains relative to membrane boundaries. We applied and validated
-the method across complete sets of bitopic proteins from 18 organisms.
-The results are available through MembranomeX, a dedicated web resource
-comprising an online database and four web servers. Supplemented by
-manual curation and cross-validation, the database contains membrane-oriented
-AF models of 16,697 bitopic proteins organized into 15 functional
-classes, 664 superfamilies, and 2497 families and data on 7966 protein
-complexes. Notably, the workflow identified 1225 bitopic proteins
-absent from established databases. MembranomeX integrates tools for
-structural modeling, data retrieval, model verification, and 3D visualization,
-providing a comprehensive platform for evolutionary, structural, and
-functional analyses of bitopic proteins.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Deep-Learning Predictions
-of Biomolecular Structures:
-Persistent Limitations and New Horizons Extended by Explicit Ion Addition</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02555/5468053/Deep-Learning-Predictions-of-Biomolecular</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c02555</guid>
-<pubDate>Tue, 10 Nov 2026 18:00:33 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02555/1/m_ci6c02555_0010.png?Expires=2147483647&amp;amp;Signature=TUwwjR5fKf3I2hXF6zuuLA9GIBHRW~fwCUAuvq2PAoXyUyPaSlJFU7Eb1XaNOmlFT8See-h97LdOIU5yFlVdcBFx2vKd-LbWQ41f7tBOXZ0~flI61w6FF9O246q1SgXH4n-WEcgIhBwoZNATSshV2GuhZmVj2oP5IDI-VR6p609ff94Wkxs9EhH7gJFJJZfYsPcNCtIN027sTXj9IpiQKK0OmMvW9ZgNwXnneAwRXhOrr8fzIvvUrWpQ5limdFWv8zOVzOqSDZ0NNKQ49XlTG2mTWQL~KKfQ~5sECS7HvI-ZCUug2uw6ZsPWjNKsfCTU14pg7HylokRDfhNhEpQlwg__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Deep-Learning Predictions
-of Biomolecular Structures:
-Persistent Limitations and New Horizons Extended by Explicit Ion Addition" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;The advent of deep-learning-driven
-tools such as AlphaFold
-has
-revolutionized the prediction of biomolecular structures, offering
-unprecedented accuracy and accessibility for proteins, RNA, and their
-complexes. While these tools have demonstrated remarkable success
-in benchmarking competitions and enabled experimentalists to generate
-models with ease, their widespread use has also highlighted persistent
-challenges. These include difficulties in assessing model confidence,
-limitations in predicting transmembrane domains, nucleic acids, conformational
-diversity, and interactions with ions or ligands, as well as the tendency
-to misfold intrinsically disordered regions (IDRs). In this perspective,
-we critically evaluate the strengths and limitations of current AI-based
-structure prediction tools through illustrative examples with a particular
-emphasis on the impact of explicit ion modeling. We notably report
-that the explicit addition of a few potassium cations to the prediction
-of IDRs or G-quadruplexes can substantially shift AF3’s predicted
-conformation compared to “dry” predictions. On this
-basis, we suggest modeling sequences both “dry” and
-in the presence of explicit potassium cations as a simple, practical
-way to sample alternative conformations and to expose disordered regions
-that current predictors tend to overfold. We discuss the importance
-of reporting confidence metrics in publications to avoid overinterpretation.
-Furthermore, we address the unique challenges of RNA structure prediction,
-where data scarcity and structural complexity limit the performance
-of both classical and deep learning methods. Our analysis underscores
-the need for continued methodological advancements, integration of
-complementary computational tools, and expansion of high-quality experimental
-data sets.&lt;/span&gt;</description>
-</item>
-<item>
-<title>FusioBERT: A Task-Adapted
-Peptide Language Modeling
-Framework for Anti- Fusarium  Peptide
-Discovery</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02852/5467789/FusioBERT-A-Task-Adapted-Peptide-Language-Modeling</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c02852</guid>
-<pubDate>Tue, 10 Nov 2026 15:00:37 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02852/1/m_ci6c02852_0019.png?Expires=2147483647&amp;amp;Signature=X34OS~LDURV6Pz4ShC6Czg4-gIhEos7cJ5dPvOgrNhaot92p4F3gzibM~Nfe8cuxU42ty3bD2Yj0V8j-Qz~lpqWAuP4IgVWV9xhGhGfnRTOmnrtjAmtfK~4SOALdgrpyU24hmO2ciNl7KFP9xdTWL3hQR46qzIBg5Zq0UgC857oMCHybTgwrWrQxjG1QVmXeqNC3u6qCapntA7obL2tAJaHW6JPdXhZ5M128p4mwOPoWC9FMIuRdVD8cYwkO3c616Gl22d5MeFy20tOuemmYQcqdGLXZUCJlrPQ9zJ6k8DwIh1-et30ceVkeQwRhCcxJo8gSHjukay8hq-1ntSjQSQ__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="FusioBERT: A Task-Adapted
-Peptide Language Modeling
-Framework for Anti- Fusarium  Peptide
-Discovery" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;&lt;span style="font-style:italic;"&gt;Fusarium&lt;/span&gt; pathogens cause
-substantial
-crop losses, motivating targeted antifungal peptide discovery. We
-developed FusioBERT, a 7.52-million-parameter peptide language model
-incorporating fixed sinusoidal positional encoding, learnable relative
-position bias, RMSNorm, and SwiGLU. It was pretrained on 19.18 million
-short sequences and 12,616 candidates mined from 232 &lt;span style="font-style:italic;"&gt;Trichoderma&lt;/span&gt; genomes. The curated benchmark comprised
-210 labeled peptides; evaluation used five balanced 178-sequence subsets
-with three-seed 5-fold cross-validation. FusioBERT achieved an MCC
-of 0.948 ± 0.058 and generated continuously differentiated genome-scale
-rankings, whereas physicochemical classifiers exhibited score saturation.
-Across nine external peptide tasks, FusioBERT obtained a mean MCC
-of 0.685, compared with 0.666 for PepBERT-large and 0.654 for ESM2.
-Fixed-seed residue-order shuffling reduced MCC from 0.947 to 0.874,
-providing preliminary evidence of sequence-order sensitivity beyond
-bulk composition. Among the three evaluated prioritization strategies,
-FusioBERT-only ranking yielded the most favorable descriptive wet-laboratory
-outcomes, including the strongest broad-spectrum candidates, SR1403–2
-and SR1403–3. Their Hill-logistic EC&lt;sub&gt;50&lt;/sub&gt; values ranged
-from 1.62 to 7.07 μM; observed MIC end points were 8–32
-μM. Physicochemical fusion, docking, and molecular dynamics
-were treated as auxiliary analyses. FusioBERT supports model-first
-prioritization but does not directly establish activity probabilities,
-candidate safety, or universal homology-independent generalization.&lt;/span&gt;</description>
 </item>
 </channel>
 </rss>
