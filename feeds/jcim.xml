@@ -5,6 +5,116 @@
 <link>https://pubs.acs.org/rss/jcisd8/asap.xml</link>
 <description>J.Chem.Inf.Model. (mirrored feed)</description>
 <item>
+<title>Evolutionary Exploration
+of Drug-like Chemical Space
+Utilizing Generative AI and Virtual Screening</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02905/5502431/Evolutionary-Exploration-of-Drug-like-Chemical</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c02905</guid>
+<pubDate>Tue, 29 Dec 2026 18:00:39 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02905/1/m_ci6c02905_0007.svg?Expires=2147483647&amp;amp;Signature=iiSOezkGvjcQZDj7Dse2cyDaZ8ygWoNuQ8ydXcgPKTecphUpXevxW-GgX2s1gMenlRjv62iCXnXzeu059PUR4tVgd5~0VyJO7qW5my1jxzJ7EoxiKdEnvN0qTexESShGX8-mhN-YD9vq~f8SciDv8~23MMKqaIgTAGNTfAZglkIxszrzUCq-AkeAAQOmsWD0zACAXabUtc2lZSFMSXxV7hg087PVJ9kLpLasskVenraUEFJYJCw3Rcmu6oan4DDoKGRxwOVmKZUGbR2P58unKwidBIE944IsbFVltYtrOb6~3vaCIV4oqwoowEKVpEq3qFXDexCrAkzHI33wEqUp6Q__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Evolutionary Exploration
+of Drug-like Chemical Space
+Utilizing Generative AI and Virtual Screening" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;The identification of suitable lead molecules in the
+vast chemical
+space is a critical and challenging task in drug discovery campaigns.
+Recently, it has been demonstrated that large-scale virtual screening
+provides a powerful approach to accelerate the identification of novel
+drug candidates by screening ever increasing virtual ligand libraries,
+which have reached magnitudes of &amp;gt;10&lt;sup&gt;20&lt;/sup&gt; compounds. However,
+this desirable increase in potentially bioactive molecules poses a
+new challenge as enumerating and virtually screening such huge compound
+libraries is computationally prohibitive. Consequently, advanced approaches
+to navigate ultra-large chemical spaces and to identify suitable candidate
+molecules therein are urgently needed. Here, we present an evolutionary
+algorithm framework using molecular generative AI, reaction-based
+substructure searching, and iterative model fine-tuning for a targeted
+and efficient exploration of chemical fragment spaces. Combining this
+approach with large-scale virtual screening, we are able to identify
+target-specific candidate molecules based on building blocks from
+Enamine’s ultra-large make-on-demand chemical spaces, which
+contain ∼10&lt;sup&gt;14&lt;/sup&gt; compounds. We demonstrate the applicability
+of the approach by successfully identifying and biochemically validating
+pH-specific ligands of the μ-opioid receptor. Our results demonstrate
+that integrating generative AI with evolutionary algorithms provides
+a promising route to explore ultra-large chemical spaces for the discovery
+of novel, synthetically accessible lead molecules.&lt;/span&gt;</description>
+</item>
+<item>
+<title>AnewDPSA : Solvent-Conditioned Ensemble
+Representations for Regime-Aware Cyclic Peptide Permeability Prediction</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03050/5502242/AnewDPSA-Solvent-Conditioned-Ensemble</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c03050</guid>
+<pubDate>Tue, 29 Dec 2026 15:00:43 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c03050/1/m_ci6c03050_0005.svg?Expires=2147483647&amp;amp;Signature=oh0F7baEjNLKssw777U3hDe-D-dFcNCVDNsDwOa2zDy8VKvaarkLT4NV7KTPgs-D6hFVdhO5ZlvtMqSmOPVtgpa79dHF6nowyx3JAbqrNl56G2gX3jPZrDI2vXaKy~KFLZ1~LNJMRiQ~PVKHDn7i06cb4wgeEq7putGtG8LRa6FxSoW94tcNLe16p6PfQwZiGcYYY1tix6ZgPmkRpR6u3KnNj5afmkfHSGeFOPE90d2v23ysa-q1dNo8efMeqbFD2MgPno-gVkQKE2m38hf6~P19hWeMTKwu8yw-n0wLQkf4N3qSuIEA4ph4Az7pS~8eL34jMsH3Vm71GzAIV1nx8w__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt=" AnewDPSA : Solvent-Conditioned Ensemble
+Representations for Regime-Aware Cyclic Peptide Permeability Prediction" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Predicting permeability in macrocyclic peptides containing
+≥9
+monomer units requires understanding how conformational ensembles
+reorganize polarity exposure across environments. We use the solvent-dependent
+change in polar surface area (ΔPSA) to characterize this polarity
+response and introduce &lt;strong&gt;AnewDPSA&lt;/strong&gt;, a framework integrating
+molecular structure, solvent-conditioned molecular dynamics ensembles,
+and explicit cross-solvent descriptors for permeability prediction
+and interpretation. Extremely randomized trees (ExtraTrees, ET) combine
+these representations for prediction, while compact random forest
+(RF) models support interpretation of solvent-response features. To
+accommodate heterogeneous descriptor–permeability relationships,
+polarity-guided expert models compare hard partitioning with continuous
+weighting across different ranges of solvent-induced polarity change.
+On 2,461 macrocycles, the integrated ET predictor achieved mean squared
+errors of 0.185 and 0.309 under random and scaffold splitting, respectively;
+continuous weighting further reduced the scaffold-split error to 0.296
+in the primary data set. RF feature analysis highlighted solvent-exposed
+polarity and conformational variability, while regional descriptor
+comparisons revealed differences in their associations with permeability.
+These findings support an ensemble-based mechanistic picture in which
+solvent-dependent conformational reorganization reshapes polarity
+exposure, whose association with permeability varies across different
+ranges of solvent-induced polarity change. This positions solvent-responsive
+polarity reorganization as a key link between conformational adaptation
+and macrocyclic peptide permeability, providing a physical rationale
+for region-aware prediction and interpretation.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Molecular Simulation
+of Doravirine Resistance in HIV-1
+Reverse Transcriptase</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03086/5501997/Molecular-Simulation-of-Doravirine-Resistance-in</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c03086</guid>
+<pubDate>Tue, 29 Dec 2026 11:00:48 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c03086/1/m_ci6c03086_0008.png?Expires=2147483647&amp;amp;Signature=N2yDjFKr5vQr2RmWajdgfaEZHetb4xkRrKmtqBvQIJEidVF8jHBL~R1wjiShhDxmdBpPTV6GHeqLFo6oswaGsC5ZVC2pOrhN3n73os2MJyvjzkRT7t9BTNfTIw3DLoI2YTuIVIwA~lAsrm75aYcwckzNsnsL3d4wkPVl3h8OtTDr6FJnNgaSE9iUP-Xd0-L8q00R~Dxc3703BYBTb790EL18~Ci5nDj3HL0R6auUsIH10jzgHCaXiqk23BNoegZcl8wWeDfrM2QSlgNh35jDa2oegaghAEjqjX5C4rabW~l6kdLHZ3iX39RNNfMzEt1MyeFgVfpKyt5LE3uVAR5W7w__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Molecular Simulation
+of Doravirine Resistance in HIV-1
+Reverse Transcriptase" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;&lt;strong&gt;Background:&lt;/strong&gt; Doravirine (DOR) is a second-generation
+non-nucleoside reverse transcriptase inhibitor (NNRTI) that retains
+activity against several common NNRTI resistance mutations, but phenotypic
+susceptibility data remain limited for many DOR-associated genotypes. &lt;strong&gt;Methods:&lt;/strong&gt; We evaluated whether physics-based simulations of
+HIV-1 reverse transcriptase (RT) could retrospectively distinguish
+DOR-susceptible and DOR-resistant genotypes and explain their molecular
+differences. We simulated wild-type (WT) RT and 18 DOR-associated
+genotypes spanning susceptible, resistant, and uncertain phenotypes.
+Mutation-induced changes in DOR binding were estimated using nonequilibrium
+alchemical free-energy perturbation (FEP; ΔΔG&lt;sub&gt;bind&lt;/sub&gt;) and WT-referenced MM/GBSA interaction energies (ΔΔE&lt;sub&gt;Total&lt;/sub&gt;), and compared with experimentally measured susceptibility
+fold-changes. We also analyzed DOR contacts, ligand positioning, and
+RT conformational changes in bound and unliganded simulations. &lt;strong&gt;Results:&lt;/strong&gt; A genotype was classified as having a high energetic
+impact when its estimated ΔΔG&lt;sub&gt;bind&lt;/sub&gt; minus one
+standard error exceeded +0.5 kcal/mol. Under this rule, FEP classified
+3 of 4 susceptible genotypes as low-impact and 7 of 9 resistant genotypes
+as high-impact. ΔΔG&lt;sub&gt;bind&lt;/sub&gt; showed limited correlation
+with log&lt;sub&gt;10&lt;/sub&gt;-transformed susceptibility fold-change across
+all 18 genotypes (R&lt;sup&gt;2&lt;/sup&gt; = 0.08, p = 0.26), with a stronger
+association among the 13 genotypes with established susceptible or
+resistant phenotypes (R&lt;sup&gt;2&lt;/sup&gt; = 0.26, p = 0.07). MM/GBSA classified
+7 of 9 resistant genotypes as high-impact but only 1 of 4 susceptible
+genotypes as low-impact. ΔΔG&lt;sub&gt;bind&lt;/sub&gt; and ΔΔE&lt;sub&gt;Total&lt;/sub&gt; were modestly correlated (R&lt;sup&gt;2&lt;/sup&gt; = 0.18, p = 0.08),
+with van der Waals contributions frequently dominating MM/GBSA shifts.
+Structural analyses identified changes in aromatic packing, ligand
+positioning, and the conformational response to DOR binding. &lt;strong&gt;Conclusion:&lt;/strong&gt; Relative binding free-energy classifications agreed
+with established susceptibility categories for 10 of 13 genotypes,
+but limited quantitative correspondence with susceptibility fold-changes
+restricts their use as a proxy for &lt;span style="font-style:italic;"&gt;in vitro&lt;/span&gt; testing.
+The simulations identify mutation-dependent changes in DOR contacts
+and pocket reorganization, providing mechanistic hypotheses that complement
+experimental susceptibility data.&lt;/span&gt;</description>
+</item>
+<item>
 <title>GateWizard: An
 Open-Source Application for Automated
 Preparation and Analysis of Membrane Protein Molecular Dynamics Simulations</title>
@@ -4940,88 +5050,6 @@ demonstrate that FUSED provides a flexible, alignment-free representation
 that supports both direct examination of threshold-dependent binding-site
 characteristics and competitive downstream classification and pocket
 matching while remaining computationally practical.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Correction to “Validating
-and Correcting Graph
-Neural Network Attention for Drug-Induced Liver Injury Prediction”</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03953/5469049/Correction-to-Validating-and-Correcting-Graph</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c03953</guid>
-<pubDate>Thu, 12 Nov 2026 08:00:35 GMT</pubDate>
-<description>&lt;p&gt;&lt;a href="https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03953/5469049/Correction-to-Validating-and-Correcting-Graph"&gt;&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c03953/1/m_ci6c03953_0001.png" alt="Graphical abstract" style="max-width:100%;height:auto;" /&gt;&lt;/a&gt;&lt;/p&gt;&lt;span class="paragraphSection"&gt;Deanship of Scientific Research at Imam Mohammad Ibn Saud Islamic University (IMSIU)NAIMSIU-DDRSP2601&lt;/span&gt;</description>
-</item>
-<item>
-<title>Molecular Determinants of Contaminant Association
-with PET Nanoplastics Revealed by Atomistic Simulations</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02127/5469033/Molecular-Determinants-of-Contaminant-Association</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c02127</guid>
-<pubDate>Thu, 12 Nov 2026 07:00:45 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02127/1/m_ci6c02127_0009.png?Expires=2147483647&amp;amp;Signature=SY7glTO4zDCbplv2dSpxXF3To4cYmwpbPPmiqH9a-EbtBctZ6-VEMMohqXHGGVNrOk2LJYr-LmPA5w7aIEqXvBJG2QgE87ySpEfB2h9SdPPmHvI8cYvoxSKBzVNwu7LxRUX~TV6WXyci1XZKnbduLCoYwqAy2z773c0gwbKzjWuf4tGiVv03HYkjLdkUJegD8g0zCkJ8gFBQXFwppr40hxoF3dxoUwcgupWkG5tWI2p9kfOBl8P~GHLxrsRcjQSPmT8HLtQGxgsPB77R~vFZjgyAgwEto0JwFM9kOK7mvBvC~BPs3w~XBvomS-UKw3wAR7E0l3~rbf5NeuAhkGEDQQ__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Molecular Determinants of Contaminant Association
-with PET Nanoplastics Revealed by Atomistic Simulations" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Chemical contaminants
-associated with nanoplastics can form environmentally
-pervasive, persistent complexes with potentially toxic effects. Yet,
-determining which contaminants are most likely to associate with nanoplastics
-and which molecular determinants govern this phenomenon remains challenging.
-Here, we used molecular dynamics (MD) to screen and compare the surface
-association of small-molecule contaminants with polyethylene terephthalate
-nanoplastic particles (PET-NPPs). Toward this aim, we developed an
-automated, open-source MD screening pipeline that requires only a
-SMILES string as input. By systematically analyzing 203 environmentally
-relevant contaminants in complex with a PET-NPP model, we observed
-widespread surface association governed by a specific set of physicochemical
-descriptors. Contaminant net charge defined the primary interaction
-regime. Among neutral contaminants, association increased strongly
-with molecular size at lower molecular weights. Among compounds of
-comparable size, the strongest binders were consistent with geometric
-complementarity with the PET surface, involving aromatic anchoring
-and, in some cases, conformational adaptability. Together, these results
-identify model-specific molecular determinants of contaminant association
-with PET-NPPs, providing a framework that enables rapid, internally
-consistent prioritization of contaminants for targeted experimental
-and mechanistic follow-up.&lt;/span&gt;</description>
-</item>
-<item>
-<title>FamGeo-DDG: A Mutation-Centered
-Local Geometric-Semantic
-Framework for Protein–Protein ΔΔ G  Prediction</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02288/5469024/FamGeo-DDG-A-Mutation-Centered-Local-Geometric</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c02288</guid>
-<pubDate>Thu, 12 Nov 2026 07:00:45 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02288/1/m_ci6c02288_0008.png?Expires=2147483647&amp;amp;Signature=UD~fYEcA5ogkU~ymHM5iJKyIUOra9f7-02YsMoRxIu~AxNfftEnpGAcZrEPyseyHCe9rcNdNPE8jnc2nsAnkBihkyR8nK9vTVraCElGz4eRIvGsmy5QC0nvxQruQEDPlvO7DFgD0GDBX5-Z1HIIyiqdWXy~kZPPNWHwpdiAuTHyWEhkpgGMkfi5bhmnNC0aEAknI~bUou3fHqlAa~rBM0mE8RggM4Cd5deExZuzL1nQ6ZWs5jLC-JLsS3fBOA~6wtiJ0Whw-cyeoJ4~B~UAKM4M5cU7oCIwSgmJafMsEuTHU8ElkZlStUhNt-TgTropk~ZMiDFGUnP2qOUTU3QH1cw__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="FamGeo-DDG: A Mutation-Centered
-Local Geometric-Semantic
-Framework for Protein–Protein ΔΔ G  Prediction" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Protein–protein interactions
-(PPIs) are central
-to cellular
-regulation, immune recognition, and therapeutic design, making accurate
-prediction of mutation-induced binding free energy changes (ΔΔ&lt;span style="font-style:italic;"&gt;G&lt;/span&gt;) important for variant interpretation and protein engineering.
-However, ΔΔ&lt;span style="font-style:italic;"&gt;G&lt;/span&gt; prediction remains challenging
-because mutational effects are often localized, while benchmark performance
-may be inflated by residual similarity between training and validation
-complexes. Here, we present FamGeo-DDG, a mutation-centered local
-geometric-semantic framework for protein–protein ΔΔ&lt;span style="font-style:italic;"&gt;G&lt;/span&gt; prediction. FamGeo-DDG constructs a local residue graph
-around the mutation site or the union of local neighborhoods surrounding
-multiple mutation sites and integrates residue substitution information,
-DSSP-derived structural descriptors, and ESM-2-derived contextual
-difference features (ΔESM). A local geometric encoder and mutation-centered
-readout capture structural context and mutation-induced perturbations.
-For evaluation, we adopt three complementary 5-fold partitioning protocols,
-the family split, which groups complexes by complex-signature similarity,
-the MpbPPI split, which directly reuses the partitions provided by
-MpbPPI, and the structure split, which uses ECOD-guided grouping based
-on available structural annotations. Under matched 5-fold partitions,
-we compare FamGeo-DDG with 13 recent and classical baselines, including
-TopNetTree, GeoPPI, 3D-ΔΔ&lt;span style="font-style:italic;"&gt;G&lt;/span&gt;, DSSA-PPI,
-MutPPI+, IGMI, Prot-ΔΔ&lt;span style="font-style:italic;"&gt;G&lt;/span&gt;, and Pythia-PPI,
-and report mean ± standard deviation across folds. On the family
-split, FamGeo-DDG achieves PCC values of 0.5471 ± 0.1212, 0.4956
-± 0.1299, 0.5486 ± 0.1830, and 0.5168 ± 0.0792 on S645,
-M1101, S1131, and S4169, respectively. Across multiple data sets and
-partition protocols, FamGeo-DDG achieves consistent predictive performance,
-demonstrating the effectiveness of mutation-centered geometric and
-semantic representations. Ablation analysis and external validation
-further support the contribution of individual model components and
-the transferability of FamGeo-DDG across different mutation prediction
-scenarios.&lt;/span&gt;</description>
 </item>
 </channel>
 </rss>
