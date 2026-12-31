@@ -5,6 +5,13 @@
 <link>https://pubs.acs.org/rss/jaaucr/asap.xml</link>
 <description>J.Am.Chem.Soc. Au (mirrored feed)</description>
 <item>
+<title>Deconvoluting Alkaline-Driven Degradation Pathways in Poly(phenylene oxide) Anion Exchange Membranes</title>
+<link>https://pubs.acs.org/jaaucr/article/doi/10.1021/jacsau.6c01727/5503146/Deconvoluting-Alkaline-Driven-Degradation-Pathways</link>
+<guid>http://dx.doi.org/10.1021/jacsau.6c01727</guid>
+<pubDate>Wed, 30 Dec 2026 19:00:52 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jaaucr/pap/10.1021_jacsau.6c01727/1/m_au6c01727_abs.png?Expires=2147483647&amp;amp;Signature=EURf5Xpa32tNn3ySrYBjffU73W~RJh8T9oUbbH~R6HGgkjKkDcS7vXMcF0qrbb2nN6m5IrWU5e6XDVaZhX4esXqMJu5cngMn4cmgTnEofbQxYYnSyrtVcITO2l0EVGNYVVF6NxM68YugJusui-xSe4J14hYgpeX8TPmIZNCR6j2KZkdJxjze3l9kcxP4ZwGNOUELZvGExkpTR-6b35UuNL~dFWzZogEVkxxspcVOiuj7~Bbh2HXr0qdyge8cj1lGpc80hN5QmYAYKdop7wm5x1gw8EIU0ik2cGfm6Klsi6tTElDhPrWWpBbuZ40wcT9JoTw4V6K9N1LGHaka2pAmEA__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Deconvoluting Alkaline-Driven Degradation Pathways in Poly(phenylene oxide) Anion Exchange Membranes" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Understanding the fundamental relationship between chemical structures and degradation pathways in anion exchange membranes (AEMs) is essential for the rational design of durable electrochemical energy technologies. Because multiple degradation processes often occur simultaneously, identifying the contribution of individual mechanisms remains a significant challenge. Here, we establish a foundational baseline by systematically isolating purely alkaline-driven degradation in poly(&lt;span style="font-style:italic;"&gt;p&lt;/span&gt;-phenylene oxide) (PPO) membranes functionalized with distinct quaternary ammonium motifs under an inert atmosphere, thereby excluding concurrent oxidative and potential-driven effects. While identifying degradation pathways provides a valuable foundation, moving beyond qualitative descriptions toward direct and predictive kinetic quantification and comparison across different cation and backbone chemistries offers a more powerful approach for in silico design. By combining explicitly solvated first-principles metadynamics simulations, accelerated alkaline aging, and &lt;sup&gt;13&lt;/sup&gt;C solid-state NMR spectroscopy, we directly connect molecular-scale degradation events to macroscopic property changes. We show that saturated amine variants undergo rapid dequaternization through low-barrier S&lt;sub&gt;N&lt;/sub&gt;2 and E2 pathways, the tetramethylimidazolium (TMIM) head group exhibits substantially enhanced stability. The free energy barrier for TMIM ring opening is nearly isoenergetic with backbone ether cleavage under the studied conditions, providing a quantitative rationalization that pushing the stability limit of the cationic headgroup further simply shifts the failure bottleneck to another component. This predictive and generally transferrable computational capability can be deployed to guide decisions regarding which component constitutes the active bottleneck, directing future effort as we iteratively co-design new backbone and cation combinations to achieve balanced stability in next-generation AEMs.&lt;/span&gt;</description>
+</item>
+<item>
 <title>Access to an Elusive Soft Deprotonation Manifold: Mild α-C(sp 3 ) Silylation of Sulfonyl Compounds</title>
 <link>https://pubs.acs.org/jaaucr/article/doi/10.1021/jacsau.6c01855/5502397/Access-to-an-Elusive-Soft-Deprotonation-Manifold</link>
 <guid>http://dx.doi.org/10.1021/jacsau.6c01855</guid>
@@ -2372,15 +2379,6 @@ the Synthesis of Enantiopure 1,2-Aminothiols and 1,2-Aminoalcohols</title>
 <guid>urn:acs-graphical-abstract:10.1021/jacsau.6c01132</guid>
 <pubDate>Mon, 28 Sep 2026 19:09:42 GMT</pubDate>
 <description>&lt;p&gt;&lt;a href="https://pubs.acs.org/jaaucr/article/doi/10.1021/jacsau.6c01132/5434784/Asymmetric-Radical-Type-Clayden-Rearrangement-for"&gt;&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jaaucr/pap/10.1021_jacsau.6c01132/1/m_au6c01132_0006.png" alt="Graphical abstract" style="max-width:100%;height:auto;" /&gt;&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Graphical abstract added] Asymmetric Zinc–Nitrate/Hydrogen
-Battery Chemistry
-Coupling Electrochemical Hydrogen Charge and Energy Storage</title>
-<link>https://pubs.acs.org/jaaucr/article/doi/10.1021/jacsau.6c01152/5436852/Asymmetric-Zinc-Nitrate-Hydrogen-Battery-Chemistry?acs_ga=1</link>
-<guid>urn:acs-graphical-abstract:10.1021/jacsau.6c01152</guid>
-<pubDate>Mon, 28 Sep 2026 19:09:42 GMT</pubDate>
-<description>&lt;p&gt;&lt;a href="https://pubs.acs.org/jaaucr/article/doi/10.1021/jacsau.6c01152/5436852/Asymmetric-Zinc-Nitrate-Hydrogen-Battery-Chemistry"&gt;&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jaaucr/pap/10.1021_jacsau.6c01152/1/m_au6c01152_0006.png" alt="Graphical abstract" style="max-width:100%;height:auto;" /&gt;&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

@@ -5,6 +5,923 @@
 <link>https://pubs.acs.org/rss/acsodf/asap.xml</link>
 <description>ACS Omega (mirrored feed)</description>
 <item>
+<title>Effect of Key Structure
+Parameters of Active Prechamber
+on Mixture Formation and In-Cylinder Combustion Processes Based on
+a Hybrid Dedicated Gasoline Engine</title>
+<link>https://pubs.acs.org/acsodf/article/doi/10.1021/acsomega.6c10650/5503248/Effect-of-Key-Structure-Parameters-of-Active</link>
+<guid>http://dx.doi.org/10.1021/acsomega.6c10650</guid>
+<pubDate>Thu, 31 Dec 2026 03:00:47 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/pap/10.1021_acsomega.6c10650/1/m_ao6c10650_0036.png?Expires=2147483647&amp;amp;Signature=Be7f16V8QN2GjclcgUrWowkhcIr8dyqdESKj4X04oelGLyAiA0~VCR9qJyEprej4wN5uoFQx53rHKFCTEPCx7Hs-SSO74HjhFM0WXP60e3Egl3FS3r7F1NbcYo7B88~MWvWGHiD8KUULkpQYQaVCocBADWGgdXZL7xMVi8PNyqUH7vsshlYTYR4qGBwhB~NNdfK0mwhctXsRzw8gQkq6BFelSxLZPK-~7YMmCfFC2GZnNpiBGuvFcNpMyEpSIf-zZsbRlzl8ciOC-1r5tSZqOpFHIZnehjct-kxwkfNAC4RxwzZuq3S7RQnCsmSGMhslO7EIhjk5O8OiHaegQpQYEg__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Effect of Key Structure
+Parameters of Active Prechamber
+on Mixture Formation and In-Cylinder Combustion Processes Based on
+a Hybrid Dedicated Gasoline Engine" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Active prechamber geometry governs mixture preparation,
+jet discharge,
+and main-chamber combustion. Three-dimensional simulations compared
+17 configurations for a hybrid-dedicated gasoline engine at 3000 r/min,
+sequentially varying chamber shape, throat length-to-diameter ratio,
+orifice number, orifice diameter, and volume ratio. The rectangular
+chamber showed an earlier high-temperature emergence, whereas the
+trapezoidal chamber combined a near-stoichiometric spark neighborhood
+with greater subsequent mass discharge and the highest shape-series
+efficiency. At nearly constant prechamber volume, lengthening and
+narrowing the throat favored a ratio of 1.4, with an indicated thermal
+efficiency (ITE) of 46.08%. Five orifices gave the greatest gross
+indicated work, 252.491 J, while four achieved the highest ITE, 46.88%.
+Smaller orifices increased discharge velocity and peak pressure but
+reduced peak total mass flow rate. The 0.8 mm case had the earliest
+crank angle at 50% cumulative main-chamber heat release (CA50), while
+the 1.2 and 1.6 mm cases gave higher, closely spaced ITEs of 46.82%
+and 46.88%. Increasing prechamber volume increased mass delivery and
+pressure without proportionally increasing the main-chamber heat-release-rate
+peak; the 3% and 4% volume ratios yielded closely spaced ITEs of 46.88%
+and 46.66%. The selected reference combines a trapezoidal chamber,
+a throat ratio of 1.4, four 1.6 mm orifices, and a 3% volume ratio.
+These results distinguish early prechamber development from later
+useful work and identify design trade-offs within the investigated
+sequence and operating condition.&lt;/span&gt;</description>
+</item>
+<item>
+<title>A Physics-Guided
+Semiempirical Threshold Model for
+Phase Control during Commissioning of Supercritical CO 2  Pipelines</title>
+<link>https://pubs.acs.org/acsodf/article/doi/10.1021/acsomega.6c12279/5503221/A-Physics-Guided-Semiempirical-Threshold-Model-for</link>
+<guid>http://dx.doi.org/10.1021/acsomega.6c12279</guid>
+<pubDate>Thu, 31 Dec 2026 01:00:50 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/pap/10.1021_acsomega.6c12279/1/m_ao6c12279_0014.png?Expires=2147483647&amp;amp;Signature=G4EupizIYQNU23vwkD2-4gVSnsGAQz~cv4UfYQnOXMqaiGphICgH9J0fuMA~qaYPqnUzmN34naasAsS3z95N17jPUODamdZzpFJ32ThJMJbkh7vvmF7zWmfxTGDuVB0ynvCnxE7EGgTcHKT5i-yAGOZeQF4TxhDV76ySZxQLpwtE8ym236mtH8LEj7l8kD5win1DtKrzMRTe1Plf5WXj1~T-vZIXGPUpB2vCc9pnzhoaod1wpSwjlEGQofUPlIyz1jtZ5dQYMkfSTtZKLSAhbufHiKc5g3a6wlH29dLAvcablIf-RaoCSVWetw~hcnZe4t4yIX27LKEQnvQVHEexPQ__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="A Physics-Guided
+Semiempirical Threshold Model for
+Phase Control during Commissioning of Supercritical CO 2  Pipelines" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;During the commissioning of supercritical CO&lt;sub&gt;2&lt;/sub&gt; pipelines,
+CO&lt;sub&gt;2&lt;/sub&gt; may enter the gas–liquid coexistence region
+as it is pressurized from the low-pressure gas phase to the supercritical
+phase, causing abrupt density changes and affecting commissioning
+safety. Existing studies have primarily focused on simulations of
+specific engineering projects, and an explicit model for directly
+determining the minimum required injection mass flow rate for phase
+control remains lacking. This study defines the direct transition
+of CO&lt;sub&gt;2&lt;/sub&gt; throughout the pipeline from the gas phase to the
+supercritical phase as the phase-control objective. Based on a one-dimensional
+energy balance, a physics-guided semiempirical phase-control model
+is developed by incorporating the competing effects of compression
+heating and heat dissipation along the pipeline through a compression-heating
+retention factor and a heat-transfer correction factor. Using an OLGA
+transient hydraulic and thermal model validated against high-pressure
+visualization experiments, a main database of 960 commissioning cases
+covering eight pipeline diameters, eight pipeline lengths, and multiple
+thermal boundary conditions, together with 128 extended cases, was
+established for model calibration and performance evaluation. The
+results show that the mass flow rate threshold is proportional to
+the pipeline inner diameter, pipeline length, and overall heat-transfer
+coefficient, while exhibiting a nonlinear dependence on the injection
+temperature and ground temperature. Within the investigated range,
+the calibrated effective compression-induced temperature rise was
+7.65 K, and the heat-transfer correction factor was primarily governed
+by the injection temperature and ground temperature. For the main
+database, the coefficient of determination (&lt;span style="font-style:italic;"&gt;R&lt;/span&gt;&lt;sup&gt;2&lt;/sup&gt;) reached 0.9936, and the mean absolute percentage error (MAPE)
+was 5.51%. The MAPE ranged from 3.84 to 8.17% under individual parameter
+variations and increased to 13.82% under combined parameter variations.
+Compared with repeated OLGA transient simulations, the proposed model
+reduces the computational time for determining the mass flow rate
+threshold of an individual commissioning case from hours to milliseconds.
+Application to a 61 km million-tonne-class CO&lt;sub&gt;2&lt;/sub&gt; demonstration
+pipeline showed that, at a ground temperature of 2 °C, increasing
+the injection temperature from 40 to 60 °C reduced the mass flow
+rate threshold from 16.43 to 12.68 kg/s and increased the maximum
+allowable pipeline length from 48.5 to 62.8 km at a specified injection
+mass flow rate of 13.05 kg/s. For the first time, a unified explicit
+relationship for phase-control thresholds under different pipeline
+geometries and thermal boundary conditions is established, enabling
+direct determination of the minimum required injection mass flow rate
+and maximum allowable pipeline length and providing a physically interpretable
+engineering calculation method for the rapid design of supercritical
+CO&lt;sub&gt;2&lt;/sub&gt; pipeline commissioning schemes.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Hydrofluoric Acid
+Treatment of Polymer-Derived SiOC
+Ceramics: Structural and Electrochemical Properties</title>
+<link>https://pubs.acs.org/acsodf/article/doi/10.1021/acsomega.6c11677/5503220/Hydrofluoric-Acid-Treatment-of-Polymer-Derived</link>
+<guid>http://dx.doi.org/10.1021/acsomega.6c11677</guid>
+<pubDate>Thu, 31 Dec 2026 01:00:50 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/pap/10.1021_acsomega.6c11677/1/m_ao6c11677_0012.png?Expires=2147483647&amp;amp;Signature=G7D8i28byz5JRzPBOw7mbB~6ZyQU5-NFtPoctZohYYeXCwBZKHO~5VMUgeYAtNDAaL87kxmhGzJBew6ljY7Rs3KvvmwlTTrzjUlqHM9VsMVN-ysEwisDAVoxkeYcLeGKYQ5kuStf1nrZRi-PSavQLCrszNwjM7qjLkc5ml7Rt7-QmEhkeI--ADQDkjAvssQXnJ~0oGQ2V4soNOHwGzD1E7DakLmjaAQI7QCg9V2QQwIFM63taFOGVlb1WbTT3Ij2sLcVsuabnU6Othbhyv-pI6i6BAp2yakOMkvOZiRNUVTAxybybOsb-ub2P7V2aItOpS59cisV4ktU8Jprzovlcw__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Hydrofluoric Acid
+Treatment of Polymer-Derived SiOC
+Ceramics: Structural and Electrochemical Properties" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;This study aimed to develop polymer-derived SiOC ceramics
+as promising
+electrode materials with electrochemical performance comparable to
+that of conventional carbon-based electrodes. To enhance electrical
+conductivity, the synthesis strategy promoted the formation of conductive
+(sp&lt;sup&gt;2&lt;/sup&gt;-carbon) and semiconducting (β-SiC) phases by
+selecting different preceramic polymer architectures and controlling
+pyrolysis conditions. In addition, the pyrolyzed ceramics were treated
+with hydrofluoric acid (HF) to selectively remove insulating SiO-based
+phases and increase the exposure of electroactive domains. The structural,
+chemical, and morphological properties of the materials were investigated
+by Raman spectroscopy, Nuclear Magnetic Resonance for &lt;sup&gt;29&lt;/sup&gt;Si Nucleus (&lt;sup&gt;29&lt;/sup&gt;Si NMR), and Scanning Electron Microscopy
+(SEM). Their electrochemical properties were evaluated by cyclic voltammetry
+(CV) and electrochemical impedance spectroscopy (EIS). The characterization
+results showed that higher pyrolysis temperatures and preceramic polymers
+with higher organic content favored the formation of conductive carbon
+and β-SiC phases, improving electrochemical performance. HF-treated
+materials showed significantly lower charge-transfer resistance (Rct),
+confirming the benefit of removing insulating oxide phases. Catechol
+was employed as a common phenolic compound to assess the electrochemical
+activity of the prepared electrodes. The results demonstrated that
+the optimized SiOC ceramics exhibited better electrochemical behavior
+toward catechol oxidation than glassy carbon (GCE) and graphite paste
+(GPE) electrodes, highlighting their potential as alternative electrode
+materials for electrochemical applications.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Engineering Ag@h-BN
+Nanoarchitectures: Spatial Synergy
+of Interfacial Electric Fields and Plasmonic Hotspots for Enhanced
+PFOA Degradation</title>
+<link>https://pubs.acs.org/acsodf/article/doi/10.1021/acsomega.6c11138/5503217/Engineering-Ag-h-BN-Nanoarchitectures-Spatial</link>
+<guid>http://dx.doi.org/10.1021/acsomega.6c11138</guid>
+<pubDate>Thu, 31 Dec 2026 01:00:50 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/pap/10.1021_acsomega.6c11138/1/m_ao6c11138_0011.png?Expires=2147483647&amp;amp;Signature=XiXIHufYUSAQLRdJGDK3gG2yr~JbXTY7MYVtQvVZw-omoAIVLOKdNHKPQv7BPAz205FrqvVqpixilV7qrjCdrwvRvZZzX6Ee7ud-w2Su~9dWxCSiDNsWIaQbzAPEcdE1ggHNuDvfYLzU7mrFt1LkGHfjEvEzwIY1tC-hLlzieuVGEhthU0m7okrML0U-oCgcxj5Aosu-8-CAOHHIJUXQLc31ReAfKCekiLA-4R5GOsKcP93iN7~XLwwfijEPcud4oLwfn9WRLMdJe7TEYVp0~5ohJe6EFh206ao-7f5Zd6j4pZ33Lus4oSVS1XE1x26t~m6eyTmLZS96J0eGzMBwmg__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Engineering Ag@h-BN
+Nanoarchitectures: Spatial Synergy
+of Interfacial Electric Fields and Plasmonic Hotspots for Enhanced
+PFOA Degradation" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Perfluorooctanoic acid (PFOA), a persistent per- and
+polyfluoroalkyl
+substance (PFAS), poses serious environmental and health concerns
+due to the exceptional stability of its C–F bonds. In this
+work, a plasmonic Ag nanoparticle-decorated hexagonal boron nitride
+nanocomposite (Ag@h-BN) was synthesized as a platform that combines
+an interfacial adsorption environment with Ag-centered plasmonic hotspots
+for the removal of PFOA in aqueous systems. Structural and spectroscopic
+analyses confirmed the successful formation of uniformly dispersed
+Ag nanoparticles on exfoliated h-BN nanosheets with enhanced surface
+area and optical absorption. Under combined visible light irradiation
+and ultrasonication, the Ag@h-BN catalyst achieved up to 87.1% overall
+removal of PFOA from the aqueous phase through the combined contributions
+of adsorption and chemical transformation, significantly outperforming
+pristine h-BN and control systems. The decrease in aqueous-phase PFOA
+concentration followed pseudo-first-order kinetics with a maximum
+apparent PFOA removal rate constant of 0.031 min&lt;sup&gt;–1&lt;/sup&gt;. Radical scavenging and probe experiments revealed the involvement
+of singlet oxygen (&lt;sup&gt;1&lt;/sup&gt;O&lt;sub&gt;2&lt;/sub&gt;) and hydroxyl radicals
+(•OH) in the transformation process. GC-MS analysis further
+supports the sequential degradation pathway involving hydroxylation,
+decarboxylation, defluorination, and progressive shortening of the
+perfluoroalkyl chain. Moreover, the catalyst retained over 84% activity
+after four cycles, demonstrating excellent stability. The finite-difference
+time-domain (FDTD) and finite element method (FEM) results indicate
+that in the low-frequency region of 10–50 kHz, the surface
+electric field remains essentially constant at the order of 10&lt;sup&gt;6&lt;/sup&gt; V/m across a 4.3 nm h-BN layer. In contrast, in the high-frequency
+optical regime, Ag nanoparticles separated by ∼3 nm on h-BN
+display a stronger dipolar plasmon near 425 nm, leading to localized
+hotspots and higher near-field intensity. Collectively, these findings
+suggest interfacial enrichment and alignment of PFOA at locations
+where optical energy, hot carriers, and heat are most strongly concentrated.
+These findings highlight Ag@h-BN nanoarchitectures as an advanced
+plasmonic-interfacial platform that orchestrates the synergistic coupling
+of localized plasmonic hotspots and interfacial electrostatic fields,
+promoting reactant activation and opening new avenues for the efficient
+degradation of persistent contaminants such as PFOA.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Gas Condensate
+Reservoirs: A Review of Mechanisms,
+Multiscale Modeling, and Mitigation Strategies of Liquid Dropout</title>
+<link>https://pubs.acs.org/acsodf/article/doi/10.1021/acsomega.6c04270/5503205/Gas-Condensate-Reservoirs-A-Review-of-Mechanisms</link>
+<guid>http://dx.doi.org/10.1021/acsomega.6c04270</guid>
+<pubDate>Thu, 31 Dec 2026 00:00:51 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/pap/10.1021_acsomega.6c04270/1/m_ao6c04270_0009.png?Expires=2147483647&amp;amp;Signature=2ERw5yFigvNOBtnvphz6KYY50dBGZGGOvjRbEJVA0Qe2pS7Y5V6XSBTCvCgsq5EfHHQvqgB6ZhlZdrP7A40jTd3Fg6H5iI7JzRVLpPA49yMWI~WNziYQms5IbDlYT1Sf~0DjoS03jCcJ3YMmBu5A5ckLB-0oSfNfU8nLxtu4geCFrnqob6w-T~ODHASBjcEFhqotuoJoDIqZpepvyOrzy8Ev1XFxiS6A-KpJtIzPc5suWzVmfDnvMRGX83nDzp4wXLahCUI2qxzWb4rLI7ZdMXPwmg9A8jR5eCQ~agUCP3wED03XFZ3x2MX48xP5ySdXC8ykVcswbUEKgbsyNLWFdA__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Gas Condensate
+Reservoirs: A Review of Mechanisms,
+Multiscale Modeling, and Mitigation Strategies of Liquid Dropout" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Gas condensate reservoirs exhibit complex behavior due
+to retrograde
+condensation that occurs when reservoir pressure falls below the dew
+point, leading to in situ liquid formation and near-wellbore condensate
+banking, which reduces gas relative permeability, impairs well deliverability,
+and limits hydrocarbon recovery. This Review integrates condensate
+banking mechanisms across molecular, pore, and reservoir scales. It
+covers retrograde phase behavior, capillary effects, and rock–fluid
+interactions that produce complex multiphase flow from the reservoir
+to the wellbore. It also examines capillary condensation, annular
+flow, velocity-dependent relative permeability, and non-Darcy effects.
+Multiscale modeling approaches, including molecular simulations, density
+functional theory, pore-scale flow simulations, and compositional
+reservoir models, are evaluated in terms of their predictive capabilities.
+Mitigation strategies are reviewed with emphasis on mechanisms and
+long-term effectiveness, including gas cycling with N&lt;sub&gt;2&lt;/sub&gt;,
+CO&lt;sub&gt;2&lt;/sub&gt;, and lean gas; solvent treatments; wettability alteration
+using fluorinated surfactants and silanes; nanoparticle-based fluids;
+and thermochemical methods. Key knowledge gaps are identified in multiscale
+modeling, composition-dependent interfacial properties, and field-scale
+validation. By connecting thermodynamics, interfacial chemistry, pore-scale
+physics, and reservoir engineering, this Review provides a unified
+framework for understanding and mitigating condensate banking in complex
+gas-condensate systems.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Optimizing Infrared
+Heating Power and Well Spacing
+for Enhanced Coalbed Methane Recovery: A Coupled THM Modeling Study</title>
+<link>https://pubs.acs.org/acsodf/article/doi/10.1021/acsomega.6c13343/5503204/Optimizing-Infrared-Heating-Power-and-Well-Spacing</link>
+<guid>http://dx.doi.org/10.1021/acsomega.6c13343</guid>
+<pubDate>Thu, 31 Dec 2026 00:00:51 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/pap/10.1021_acsomega.6c13343/1/m_ao6c13343_0007.png?Expires=2147483647&amp;amp;Signature=Kz-tVQfmZTigY2BUvWV7PxnFG7v1VB9P4iAs~dgYIZ0YOVMkLQbVNmU~Q9P-LSeqDYF-DPrN8-gL43iQACPzsNf6-VwvLVBxaTkiuEx9cIv9vxKZhY-FNj3n3G1U-s7pcyhc-jt0EQh8VBjbxbxl8jfDPcJRi2mgy9iPlFwglS-d8gX607HqLFarWi9R~q7NuwMIULT3PJATwrIBFvMWYX2q0Pw4AjXRNQfH5qPz~D2mWc8TcLwigt94FqBg6nKMvH7puX80dnTIMkfzBNYsZiSf28x2J45yKHXdxD35fRL-ppeFKXufbvxC1GYDiE6CU7t8j3ZVGbfh3IPXgEG5IA__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Optimizing Infrared
+Heating Power and Well Spacing
+for Enhanced Coalbed Methane Recovery: A Coupled THM Modeling Study" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Low permeability and limited gas recovery remain major
+challenges
+in coalbed methane (CBM) production. This study proposes an infrared
+radiation heating (IRH) approach to enhance CBM recovery and develops
+a coupled thermo-hydro-mechanical (THM) model to investigate the underlying
+processes. Unlike conventional thermal stimulation based on fluid
+convection, IRH introduces energy through electromagnetic radiation.
+The model incorporates a radiation heat-source term that accounts
+for solid-angle effects and distance-dependent attenuation into the
+energy conservation equation. Thermal expansion and permeability evolution
+are also coupled with the mechanical deformation and gas-flow fields.
+Using the No. 3 coal seam in the southern Qinshui Basin as a reference,
+we simulated three heating powers (200, 400, and 800 W) and three
+well-pattern configurations (single-well, five-well, and nine-well
+systems) in COMSOL Multiphysics. The baseline thermo-hydro-mechanical
+(THM) flow model was preliminarily evaluated against field production
+data from well TL-003 (a conventional production well without IRH
+treatment), with the root-mean-square error of the normalized production
+rate below 0.2 during the stable-production period (days 50–350).
+The simulations show that increasing the heating power raises the
+near-well temperature and expands the thermal influence zone. After
+400 days, the near-well coal temperature reaches 321, 338, and 374
+K at heating powers of 200, 400, and 800 W, respectively. Well-pattern
+density strongly affects the spatial distribution of residual gas
+content. The single-well configuration produces only a limited reduction
+in gas content, whereas the five-well and nine-well configurations
+exhibit more extensive depletion. Overlapping thermal and pressure-depletion
+zones in multiwell systems improve the spatial correspondence between
+thermal stimulation and pressure-driven gas production, thereby promoting
+their combined effects. Although the highest cumulative gas production
+occurs in the nine-well configuration at 800 W, the five-well configuration
+at 200 W yields the largest reported production increase relative
+to the preceding well-pattern configuration (68.79%). Evaluation using
+the specific heating energy consumption (E&lt;sub&gt;unit&lt;/sub&gt;) and energy
+return on investment (EROI) further indicates that the five-well,
+200 W configuration offers a favorable balance between production
+enhancement and energy input under the modeled conditions. These findings
+provide a modeling basis for optimizing heating power and well-pattern
+design in IRH-assisted CBM production.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Organic Cocrystal
+CZ–TCNB/Pentacene Planar
+Heterojunction-Based Photonic Synaptic Transistors for Efficient Carrier
+Trapping and Storage</title>
+<link>https://pubs.acs.org/acsodf/article/doi/10.1021/acsomega.6c13625/5503192/Organic-Cocrystal-CZ-TCNB-Pentacene-Planar</link>
+<guid>http://dx.doi.org/10.1021/acsomega.6c13625</guid>
+<pubDate>Wed, 30 Dec 2026 23:00:44 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/pap/10.1021_acsomega.6c13625/1/m_ao6c13625_0008.png?Expires=2147483647&amp;amp;Signature=hh~T10LgWsHZPigfAmPwZ4UZsTFZlIlTFhGd3o9T1L8v5zM7U~Wr1RQxhIFRfavw0reA~ahVYSFmadKNR0Jwi-hkKUr6JmmFtgp9MskK5tM5CExBwPadAGo5q1PQQ9SnSQbpowKYvESQM1PGRvtFiYK93OUdd7649ISP~XgdVNOHFYPzSDbLsa39omS7LAMBDv7Y7KJFYm9BmVmkwlgXXB-z1m2RiuaOSQqaiu3p329FYziYivZzsbWo9y~Hr3nT7qcNNjKCr3u-d3bIFFcuSTOCYTCbgSilyquH3f897Q98qJvTQGKx2Ka5QRnf3w7O~MeY1XCwd1tcitddF7bq2w__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Organic Cocrystal
+CZ–TCNB/Pentacene Planar
+Heterojunction-Based Photonic Synaptic Transistors for Efficient Carrier
+Trapping and Storage" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Optoelectronic synapses, which integrate the multifunction
+of image
+perception, processing, and memory in one device, have drawn lots
+of attention in artificial intelligence. However, achieving coordinated
+photoinduced charge trapping and storage while maintaining effective
+channel transport remains challenging in organic photonic synaptic
+transistors. Here, we prepared a carbazole–1,2,4,5-tetracyanobenzene
+(CZ–TCNB)/pentacene planar heterojunction to construct photonic
+synapses for electrical and optical stimulation. Owing to the good
+recognition of donor and acceptor, the cocrystal showed highly ordered
+mixed stacking, effective charge transfer, and tuned energy levels.
+After successive deposition of CZ–TCNB and pentacene thin films
+by high-vacuum thermal evaporation, good carrier capture and the dissociation
+ability of photogenerated carriers at the cocrystal/Pentacene interface
+were supposed to ensure human visual neural simulation. Among the
+devices with different CZ–TCNB layer thicknesses, the device
+with a 30 nm CZ–TCNB layer showed favorable field-effect transport
+characteristics and was selected for further investigation of photonic
+synaptic behavior. The selected device exhibited excitatory postsynaptic
+current (EPSC), paired-pulse facilitation (PPF), and stimulus-dependent
+plasticity, as well as learning, spontaneous forgetting, electrical
+erasing, and relearning. During relearning, ∼40% fewer optical
+pulses enable the restoration of the synaptic-weight state, demonstrating
+a history-dependent memory response. This work provides a new route
+for simply integrating organic cocrystal and semiconductor for biomimetic
+artificial visual systems.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Mechanisms of Phase-Change
+Polymer Flooding for Enhanced
+Conformance Control and Oil Recovery in Heterogeneous Heavy-Oil Reservoirs:
+A Multiscale Experimental and Numerical Study</title>
+<link>https://pubs.acs.org/acsodf/article/doi/10.1021/acsomega.6c09249/5503190/Mechanisms-of-Phase-Change-Polymer-Flooding-for</link>
+<guid>http://dx.doi.org/10.1021/acsomega.6c09249</guid>
+<pubDate>Wed, 30 Dec 2026 23:00:44 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/pap/10.1021_acsomega.6c09249/1/m_ao6c09249_0017.png?Expires=2147483647&amp;amp;Signature=yVstiHtTD2kjyF7oiFnKH1MWIjWwklv9zNrpsg4y0yM0ZvjNJ2PTCcG5NtljjZ-57aZ9Ed-SIDWWE~vKOyK0R33v2vnjgX5W8TtkeOlP78cb6s6BIZFT2LHs1W-Ax8IE-BYs7xRZKo5nSJ1cHVpNu5MwSH6ZR0tiKbVs9AEL8lwk0qnIzGjLRg7V61Wm8JlUnfr343~oRL6rKb3Rp5aYdyanll7pkSFjvVYLiMGmSzIwsfgiJMjc288hi25OztJFjzaPT4ug8nIzxjjeAu9GwvlkSQmBP5gtvTmT1xLfyB4Edk69DkzsdGwtXKZsehE3BJA7Iho9LmCnKKJKM~1ejw__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Mechanisms of Phase-Change
+Polymer Flooding for Enhanced
+Conformance Control and Oil Recovery in Heterogeneous Heavy-Oil Reservoirs:
+A Multiscale Experimental and Numerical Study" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Heterogeneous heavy-oil reservoirs are prone to early
+water channeling,
+inefficient pressure utilization, and extensive bypassed oil in lower-permeability
+regions. This study investigates a delayed-activation phase-change
+polymer as an in-depth conformance-control treatment by combining
+one-dimensional (1D) sand-pack tests, two-dimensional (2D) visualization,
+three-dimensional (3D) layered displacement experiments, and a laboratory-calibrated
+numerical model. At 55 °C, the apparent viscosity increased gradually
+over approximately 12–24 h and approached concentration-dependent
+plateaus of about 130–345 mPa·s over the tested concentration
+range. The porous-media tests showed a corresponding delayed increase
+in flow resistance, while the 2D/3D experiments demonstrated that
+polymer placement was concentrated mainly in the high-permeability
+pathway. During subsequent water flooding, the swept fraction of the
+low-permeability layer increased from approximately 29% to 48% despite
+negligible direct polymer penetration. Layer-resolved oil recovery
+increased from about 34%, 25%, and 15% at the end of initial water
+flooding to approximately 55%, 46%, and 35% in the high-, moderate-,
+and low-permeability layers, respectively. The numerical results,
+used as a mechanistic interpretation rather than an independent reservoir
+forecast, indicate that selective resistance in the dominant channel
+redistributed pressure gradients and water flux toward less-permeable
+regions and broadened the hydraulically active flow volume. Under
+the investigated laboratory conditions, 1600 mg/L polymer, a 0.6 PV
+slug, and approximately 2 h of injection provided a practical balance
+between placement and retained resistance. These results support a
+mechanism in which incremental recovery is governed primarily by selective
+channel modification followed by postpolymer water diversion, rather
+than by direct polymer displacement in poorly swept layers. Here,
+“phase-change” is used as an operational descriptor
+of delayed activation and resistance development, not as evidence
+of a thermodynamic phase transition.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Antimicrobial Activity
+of the Hybrid Peptide PAJE
+and Preliminary Insights into Its Membrane Interactions</title>
+<link>https://pubs.acs.org/acsodf/article/doi/10.1021/acsomega.6c10204/5503167/Antimicrobial-Activity-of-the-Hybrid-Peptide-PAJE</link>
+<guid>http://dx.doi.org/10.1021/acsomega.6c10204</guid>
+<pubDate>Wed, 30 Dec 2026 20:00:44 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/pap/10.1021_acsomega.6c10204/1/m_ao6c10204_0013.png?Expires=2147483647&amp;amp;Signature=iM8Vi9fIJi10qRO48wQavzHLtQiWLjLIMJVyT0qim81kpT5jlN~hM8k1H5eo2AbnlMKhIqlYHjfru-xDlIrtQj99QVufu0IMqPNyvmXj8RTa1atS3Df0nlKJskoq5G1nyIvMGzBJ5~5xK-lTUs~JjY3-aNKK~axI22rHgXH~RLWiB-iuIAfSP--RmrwiBdoNN8LfOdGlabZvGmjfKsIkdBmB~-5JcF8BFzkrmx7jWO~xpwKi8ceER2kWumssBGkjGcK95Rp7u~3Xa2BCoBRC45iuGhgA5esFC~cKlVitRbVxzu8HUJMgtznqkOyKVY3jdvF9Xeb9WT4QbKTX88ATzA__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Antimicrobial Activity
+of the Hybrid Peptide PAJE
+and Preliminary Insights into Its Membrane Interactions" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Antimicrobial resistance poses a serious threat to human
+health,
+particularly due to the increasing prevalence of multidrug-resistant
+(MDR) and extensively drug-resistant (XDR) pathogens. In this context,
+antimicrobial peptides emerge as a promising alternative to conventional
+antibiotics. PAJE (RWKIFKKPFKISIHL-NH&lt;sub&gt;2&lt;/sub&gt;) is a 15-residue
+hybrid peptide derived from papiliocin and Jelleine-I that has demonstrated
+broad-spectrum antimicrobial activity; however, its activity against
+resistant clinical isolates and the structural and biophysical aspects
+underlying its interaction with bacterial membranes remain poorly
+explored. This study aimed to characterize the antimicrobial activity
+of PAJE against clinically relevant bacteria and fungi, including
+MDR and XDR isolates, and to investigate its membrane interactions,
+structural properties, and toxicity. PAJE showed greater activity
+against Gram-negative bacteria, with MIC values of 4–8 μg/mL
+against &lt;span style="font-style:italic;"&gt;Klebsiella pneumoniae&lt;/span&gt;, &lt;span style="font-style:italic;"&gt;Escherichia coli&lt;/span&gt; and &lt;span style="font-style:italic;"&gt;Acinetobacter baumannii&lt;/span&gt;, including resistant clinical isolates.
+The peptide exhibited bactericidal activity against XDR &lt;span style="font-style:italic;"&gt;K. pneumoniae&lt;/span&gt; coproducing KPC and NDM and compromised
+bacterial membrane integrity. Biophysical studies demonstrated PAJE
+interaction with anionic model membranes, promoting concentration-dependent
+membrane permeabilization, with the association predominantly driven
+by entropic contributions. Structural analyses revealed a dynamic
+conformational ensemble containing partially α-helical and flexible
+regions. In addition, PAJE exhibited low cytotoxicity toward Vero
+and HaCaT cells and low hemolytic activity. To our knowledge, this
+study provides the first structural and biophysical characterization
+of PAJE membrane interactions and the first evaluation of its antimicrobial
+potential against MDR and XDR clinical isolates. These findings highlight
+PAJE as a promising antimicrobial candidate, particularly against
+clinically relevant drug-resistant Gram-negative bacteria.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Lithologic Sealing
+for Deep Coalbed Methane: Insights
+from the Carboniferous Benxi Formation, Mizhi Area, Ordos Basin</title>
+<link>https://pubs.acs.org/acsodf/article/doi/10.1021/acsomega.6c11867/5503162/Lithologic-Sealing-for-Deep-Coalbed-Methane</link>
+<guid>http://dx.doi.org/10.1021/acsomega.6c11867</guid>
+<pubDate>Wed, 30 Dec 2026 20:00:44 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/pap/10.1021_acsomega.6c11867/1/m_ao6c11867_0019.png?Expires=2147483647&amp;amp;Signature=H252T3Tw~69XSN9yv9WbMRNjTE0ZGSU9hn4~KQBF~Jc22EknlodzIfmsrZjCAzixMMimiD0sBCKSdno3NdAOKTDG5lB0F3Hi8~vVxLWa7KextsbxkIkhSrbrBKkvSQOsGXQ1ehNlcsTAabhilvrsM7gYQkwW0ZwhYzAA7CJS0v6J1MYMjKxKFGK0tJ2bUcsLeZaFBmxZr5oqpAChxmJioww~KXdtNMyjAt0b1grsw7rqvygc-iV3Hc9oZcm-Jk24nhxgucjPBXBNpwK0wkqwamo1odReZ0b6jFVQgRgtvb~hP1CskkMYdxk0dcr79rc7uchOEF7cyOj6M0tf7gChTQ__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Lithologic Sealing
+for Deep Coalbed Methane: Insights
+from the Carboniferous Benxi Formation, Mizhi Area, Ordos Basin" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Deep coalbed methane (CBM) reservoirs are governed by
+complex roof–floor
+sealing conditions, and quantitatively evaluating lithologic sealing
+is essential for sweet-spot prediction. However, conventional sealing
+assessments remain largely qualitative and rarely distinguish the
+roof from the floor. This study integrates well-logging with core
+experiments from the Benxi Formation No. 8 coal seam in the Mizhi
+area of the Ordos Basin to develop a quantitative framework for roof–floor
+sealing evaluation. Logging-based prediction models were established
+to quantify six controlling factors: lithology, thickness, breakthrough
+pressure, porosity, permeability, and fracture development intensity.
+These factors were then integrated into independent roof (CSI&lt;sub&gt;r&lt;/sub&gt;) and floor (CSI&lt;sub&gt;f&lt;/sub&gt;) sealing indices. The results
+reveal that sealing capacity exerts a lower-bound rather than proportional
+constraint on gas content: low sealing indices are associated with
+a wide range of gas contents, whereas low gas contents rarely occur
+at higher sealing indices, indicating that effective sealing is a
+favorable condition for gas preservation. Furthermore, the mudstone–mudstone
+and limestone–mudstone combinations are identified as optimal
+direct seals, whereas increased vertical lithologic layering degrades
+sealing integrity by promoting fracture development. This study advances
+sealing evaluation from qualitative to quantitative and provides a
+transferable methodology for lithologic sealing assessment in deep
+CBM systems.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Exploring Protonated
+Acetonyl Acetone for the Chemical
+Ionization of Ammonia and Amines</title>
+<link>https://pubs.acs.org/acsodf/article/doi/10.1021/acsomega.6c11073/5503161/Exploring-Protonated-Acetonyl-Acetone-for-the</link>
+<guid>http://dx.doi.org/10.1021/acsomega.6c11073</guid>
+<pubDate>Wed, 30 Dec 2026 20:00:44 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/pap/10.1021_acsomega.6c11073/1/m_ao6c11073_0006.png?Expires=2147483647&amp;amp;Signature=y5SiRhhNGfx9Z6q9W-6kHiIN1wPrJN3JxiNXREMZUQy0OX~jymqhnPB4YuAA2W3jSG-Dh-ZkZnTKrwtEqcD6rmorKEgGJ3Y~fQjZsDhpaERhjwOkb7mhaegvC12Qnlz0GiVEEempg7-8MDmaIsDisSG1VDcEJ1lJq-P4K7L~hK96sTflbZMsESXEhrSsqHI4RRkl-zrMP6X-M47RI6md~K7axKGvgn27FhRTWUC3PfAouwOyvaoxH5YNO5Przm~E8-ZaHFPx26DQH8-mFF~2t0Osy0imlpjeuD4OOd~hoKuaoEGUY2lUuTlMR0Y5cg9~jXtUNOepibDmw02gNWL7Zw__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Exploring Protonated
+Acetonyl Acetone for the Chemical
+Ionization of Ammonia and Amines" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Ammonia and amines, the most abundant alkaline atmospheric
+trace
+gases significant for particle formation, are notoriously difficult
+to quantify, especially at low concentrations. Here, we document the
+exploration of protonated acetonyl acetone (AA·H&lt;sup&gt;+&lt;/sup&gt;)
+as an ambient-pressure clustering chemical ionization reagent cation
+for the sensitive mass spectrometric quantification of ammonia. For
+AA·H&lt;sup&gt;+&lt;/sup&gt;, a self-reaction-type behavior and secondary
+ion-source chemistry were observed, requiring the maintenance of only
+minute AA concentrations in the source volume for efficient AA·H&lt;sup&gt;+&lt;/sup&gt; delivery. Quantum chemical calculations and laboratory calibrations
+show that AA·H&lt;sup&gt;+&lt;/sup&gt; forms stable clusters with NH&lt;sub&gt;3&lt;/sub&gt; close to the kinetic limit, with a moderate humidity sensitivity,
+enabling the detection of NH&lt;sub&gt;3&lt;/sub&gt; at single-pptV concentrations.
+While challenging to control at low abundances, AA·H&lt;sup&gt;+&lt;/sup&gt; could be useful under laboratory conditions where very high sensitivity
+to NH&lt;sub&gt;3&lt;/sub&gt; is required. The calculations further suggest that
+C&lt;sub&gt;1&lt;/sub&gt;–C&lt;sub&gt;3&lt;/sub&gt; alkylamines bind more strongly
+to AA·H&lt;sup&gt;+&lt;/sup&gt; than NH&lt;sub&gt;3&lt;/sub&gt; does but, unlike NH&lt;sub&gt;3&lt;/sub&gt;, would preferentially leave the cluster as protonated amines;
+whether this permits their quantitative detection remains to be tested
+experimentally. While AA itself does not appear to be the flawless
+reagent for the analytical challenge, this study demonstrates the
+potential of using analyte-targeted clustering reagent ions.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Indirect Mineralization
+of a CO 2 -Rich
+Solid Phase from a Phase-Change Absorbent: Calcite-Dominant Conditions
+across Calcium-Bearing Media</title>
+<link>https://pubs.acs.org/acsodf/article/doi/10.1021/acsomega.6c13572/5503138/Indirect-Mineralization-of-a-CO2-Rich-Solid-Phase</link>
+<guid>http://dx.doi.org/10.1021/acsomega.6c13572</guid>
+<pubDate>Wed, 30 Dec 2026 18:00:46 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/pap/10.1021_acsomega.6c13572/1/m_ao6c13572_0015.png?Expires=2147483647&amp;amp;Signature=leO5SIVvKkPET4V9CMyjglnzEqpfeX6IFNiGYmh0mS3zCeUvfFLN8X~Yuo7TjWhnwU1KeQEuYimZMrEApYzx20hW6dhAtRSptwiN28mxeShudGZXWFaHBV1IAwEiFYXwc5X7PYEwGDo-5LQupxQz~e5IjH94UTnayU1Sknn~66Xt9qgqiqKfddaVFTdjEEx5~BRZnD0wQXKdh2cHYcjanKKt4tytbDhuaq5hdcFIn2PNVXVRRDpyEsaFsGJlluUNtkTzHYXiQ6WwEZEYY9f7Mp-9wEgpTTfhuigp81ZRiGf61IJhlxLSkmAWRVyUGbzaFsAFnz27eSazxtDAId4Hvw__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Indirect Mineralization
+of a CO 2 -Rich
+Solid Phase from a Phase-Change Absorbent: Calcite-Dominant Conditions
+across Calcium-Bearing Media" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Liquid–solid phase-change absorbents can concentrate
+captured
+CO&lt;sub&gt;2&lt;/sub&gt; in a separable solid phase, but the downstream conversion
+of these solids into carbonate products remains insufficiently explored.
+In this study, the CO&lt;sub&gt;2&lt;/sub&gt;-rich solid phase (SP) separated
+from a 1,4-butanediamine/ethylene glycol (BDA/EG) absorbent was mineralized
+using three calcium-bearing solutions prepared from CaCl&lt;sub&gt;2&lt;/sub&gt;, CaSO&lt;sub&gt;4&lt;/sub&gt;·2H&lt;sub&gt;2&lt;/sub&gt;O, and CaO. The effects of
+the nominal initial calcium-to-captured-carbon (Ca/C) molar ratio,
+reaction time, and temperature on CaCO&lt;sub&gt;3&lt;/sub&gt; phase composition
+were examined, with feed conditions expressed as nominal initial calcium-to-captured-carbon
+(Ca/C) molar ratios. At Ca/C ratios of 0.660, 0.099, and 0.106 for
+the three solutions, respectively, 80 °C was the only tested
+temperature at which all three solutions yielded calcite-dominant
+products after 1 h. At lower temperatures, phase composition depended
+on the solution and feed conditions. One-phase exponential fits provided
+apparent Ca&lt;sup&gt;2+&lt;/sup&gt;-depletion half-lives (&lt;span style="font-style:italic;"&gt;T&lt;/span&gt;&lt;sub&gt;1/2&lt;/sub&gt;), while end-point dissolved-calcium removal was evaluated
+separately. Under the respective feed conditions, the CaCl&lt;sub&gt;2&lt;/sub&gt; solution showed the shortest &lt;span style="font-style:italic;"&gt;T&lt;/span&gt;&lt;sub&gt;1/2&lt;/sub&gt; and
+highest calcium removal. Time-sequenced X-ray diffraction (XRD) showed
+that calcite enrichment continued after the principal decrease in
+dissolved Ca&lt;sup&gt;2+&lt;/sup&gt; in the CaCl&lt;sub&gt;2&lt;/sub&gt; system. Density
+functional theory (DFT) calculations further indicated favorable adsorption
+of a model CaCO&lt;sub&gt;3&lt;/sub&gt; growth unit on the calcite (104) surface.
+These findings demonstrate the feasibility of downstream mineralization
+of the separated CO&lt;sub&gt;2&lt;/sub&gt;-rich SP and identify conditions favoring
+calcite-dominant CaCO&lt;sub&gt;3&lt;/sub&gt; formation.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Untargeted UHPLC-MS/MS
+Metabolomics Integrated with
+Chemometric Optimization Reveals Chemical Diversity across Six Bignoniaceae
+Species</title>
+<link>https://pubs.acs.org/acsodf/article/doi/10.1021/acsomega.6c10267/5503094/Untargeted-UHPLC-MS-MS-Metabolomics-Integrated</link>
+<guid>http://dx.doi.org/10.1021/acsomega.6c10267</guid>
+<pubDate>Wed, 30 Dec 2026 16:00:42 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/pap/10.1021_acsomega.6c10267/1/m_ao6c10267_0008.png?Expires=2147483647&amp;amp;Signature=S9bKCsHs6r2vzMbkZl8PLY0xzPxcPz4l7AlcLiywvM2DhHiqrK6mnUlIQ9Cb7NcoTk1gpErpuC9fdHxdzmTom27Zh5HA-~3Nmwx3eABvKpKSpZT7wK5HPOLe5upeIo9RpHDgDlM1qp8xMnLi81kplfjqhVJlK5jQcCwFX1f2OX-B5BFTTgbmdwmMur7U7bB26S0HjmRuPnooa6To-KLetL8FulJjPP96oQOK7b5hGWuFNGzUH60Jt9bK2m0X-FfN-BbbvHV4dBCS1gS0wsjHmj4dRRk7Dc5s4Hed0-ROHL-l4mTbC8dINl1cOw6jPrSfBGh0Sq~PQ2M4rJwTHLBMCw__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Untargeted UHPLC-MS/MS
+Metabolomics Integrated with
+Chemometric Optimization Reveals Chemical Diversity across Six Bignoniaceae
+Species" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Bignoniaceae is a chemically diverse plant family whose
+specialized
+metabolites provide valuable insights for phytochemical, biological,
+and evolutionary studies. Here, we established an integrated, reproducible
+workflow to map the specialized metabolite diversity in six Bignoniaceae
+species representing major taxonomic groups within the family. Extraction
+conditions were optimized using a simplex-centroid mixture design,
+identifying EtOH:H&lt;sub&gt;2&lt;/sub&gt;O (7:3) as the optimal extraction solvent,
+while chromatographic separation was refined through Design of Experiments
+(DoE), establishing robust UHPLC-MS/MS conditions (5–54% ACN
+acidified with 0.1% formic acid during 14 min, 0.35 mL min&lt;sup&gt;–1&lt;/sup&gt; and 24 °C oven temperature) for untargeted metabolomics. Multivariate
+analyses, including principal component analysis (PCA) and hierarchical
+cluster analysis (HCA) revealed distinct metabolite profiles among
+the analyzed specimens. MS/MS spectral annotation enabled the putative
+annotation of 42 metabolites belonging to multiple chemical classes,
+including flavonoids, iridoids, phenylethanoids, and other phenolic
+compounds. By integrating statistically optimized sample preparation
+and chromatographic method development with untargeted metabolomics
+and molecular networking, this study provides a robust analytical
+framework for exploring Bignoniaceae chemodiversity and supports future
+chemotaxonomic, phytochemical, and bioactivity-guided investigations.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Potentially Bio-Based
+Poly(butylene succinate)/Poly(pentamethylene
+2,5-furanoate) Blends for Packaging Applications: Assessing Stability
+under Gamma Irradiation for Biomedical Use</title>
+<link>https://pubs.acs.org/acsodf/article/doi/10.1021/acsomega.6c07664/5502982/Potentially-Bio-Based-Poly-butylene-succinate-Poly</link>
+<guid>http://dx.doi.org/10.1021/acsomega.6c07664</guid>
+<pubDate>Wed, 30 Dec 2026 14:00:48 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/pap/10.1021_acsomega.6c07664/1/m_ao6c07664_0008.png?Expires=2147483647&amp;amp;Signature=Yc0xT03Wg6rAQKdsw2kwMhcP6inHDQRPcA0uuQyKon6yuaJpNmCm5hwtS~KImopoV19PIbUOyMHpLSiNBVucUso2ufEnhoyqrsiVSPFjsl02NYesF1Q3TddFEgWv4zxYxiTHahVsJySMiHvc2AwgNCQf8dKz76aRYraNx1ogOuo-Z2GUSPYuFP99ytDnpH2A0BLqdeLMTu0z7b56ACDeyOlH7VcZT-iCcGL7CA7ak4Zrcj7cUJZ45mRa7CbDHLLVwhW1O8Rd71XIKuWIYSy~2N9ITYVmfOuAmq7ChHjZVFdeicFz-IPkTiSl5uZHnX0ylkjil6jFn1msNtCcGuXM6g__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Potentially Bio-Based
+Poly(butylene succinate)/Poly(pentamethylene
+2,5-furanoate) Blends for Packaging Applications: Assessing Stability
+under Gamma Irradiation for Biomedical Use" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;The growing demand for plastics highlights the need to
+reduce our
+dependence on nonrenewable resources, especially in packaging applications.
+Transitioning to bioplastics for the realization of flexible packaging
+solutions can help minimize nonrenewable resource exploitation and
+plastic waste volumes. In this context, poly(butylene succinate) (PBS)
+has gained significant attention due to its favorable properties for
+a wide array of applications. This semicrystalline aliphatic polyester
+is recognized as one of the most promising green alternatives to fossil-based
+plastics, thanks to favorable thermomechanical properties and low
+production costs, along with a wide processing window. Poly(pentamethylene
+2,5-furandicarboxylate) (PPeF) is a fully biobased aromatic polyester
+with excellent flexibility and barrier properties that can complement
+PBS performance. Building upon previous research that highlighted
+the beneficial attributes of their physical combination, a series
+of binary blends of PBS and PPeF with varying compositions has been
+successfully formulated. The blends were characterized for their solid-state
+properties and processed into films for mechanical performance and
+gas permeability assessment, demonstrating high potential for flexible
+packaging applications. Additionally, both homopolymers and the equal-weight
+blend (PBS&lt;sub&gt;50&lt;/sub&gt;PPeF&lt;sub&gt;50&lt;/sub&gt;) underwent γ radiation
+treatment (25 and 50 kGy), showing remarkable post-treatment stability.
+The results suggest the proposed blend can represent a promising and
+sustainable alternative also for the biomedical sector, where packaging
+is classified as special waste and cannot be recycled or composted.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Investigation into
+Determinants of Low and Variable
+Purpurin Bioavailability Using a New HPLC-FL Method</title>
+<link>https://pubs.acs.org/acsodf/article/doi/10.1021/acsomega.6c09904/5502746/Investigation-into-Determinants-of-Low-and</link>
+<guid>http://dx.doi.org/10.1021/acsomega.6c09904</guid>
+<pubDate>Wed, 30 Dec 2026 12:00:49 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/pap/10.1021_acsomega.6c09904/1/m_ao6c09904_0007.png?Expires=2147483647&amp;amp;Signature=luCcC6jdT~v3Plgd5deHwRfCrUBcqpvHzQA0DheWYc7H-s4TCmWgJfcy~jo28VGnFigRBB8hyaXlbhTfqm2Tg0dJRsynlblkr0dl0b5sX~uR0NeQgJt2qp6BzwnI5ZFTY61OcRHFYxplHHnk-wQ0O4K4~S5MHjT1iRhAl08DTicULWfRkdxGmNKsUJPpBbaH3Q6UNdkQhaRKauNrcYX0iY9AF9DD0SYoehqiqmTBSuyNdTD5SjBihHWHWpbo0RdLzWwYQZqVLUByJ8uewfHNJJfTDrs8lV7npcxLdSgd41cjyTig1hm2GVZHQewQHZsmDOLLIFy-9W6asZ-9wo3--g__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Investigation into
+Determinants of Low and Variable
+Purpurin Bioavailability Using a New HPLC-FL Method" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Purpurin, a naturally occurring anthraquinone with diverse
+pharmacological
+activities, has poorly understood oral bioavailability. This study
+aimed to identify the major determinants of its oral bioavailability
+through integrated biopharmaceutical and pharmacokinetic investigations.
+Following the development and validation of a high-performance liquid
+chromatography with fluorescence detection (HPLC-FL) assay, the solubility
+of purpurin was characterized, and its protein binding, blood distribution,
+and hepatic and intestinal metabolism were evaluated in rats and humans.
+In situ intestinal permeability and in vivo pharmacokinetic studies
+were conducted in rats, followed by quantitative assessment of intestinal
+and hepatic first-pass extraction in rats and humans using well-stirred
+and Q&lt;sub&gt;Gut&lt;/sub&gt; models. Purpurin exhibited dose-dependent nonlinear
+oral pharmacokinetics, with oral bioavailability decreasing from 55.7%
+at 4 mg/kg to 27.9% at 20 mg/kg. The in vivo fraction absorbed (F&lt;sub&gt;abs&lt;/sub&gt;) decreased from 0.986 to 0.790 with increasing dose, indicating
+reduced gastrointestinal absorption at the higher dose. Model-based
+analysis indicated minimal hepatic extraction (E&lt;sub&gt;H&lt;/sub&gt; = 0.0205–0.0324
+in rats and 0.0275 in humans) but substantial intestinal extraction
+(E&lt;sub&gt;G&lt;/sub&gt; = 0.524–0.605 and 0.824–0.849, respectively).
+In vivo E&lt;sub&gt;G&lt;/sub&gt; values (0.263–0.586) further supported
+intestinal first-pass metabolism as a major determinant of oral bioavailability.
+Collectively, these findings indicate that solubility-limited absorption
+contributes to the dose-dependent oral pharmacokinetics of purpurin,
+while extensive intestinal first-pass metabolism represents a major
+barrier to its systemic bioavailability.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Comparative In
+Vitro Evaluation of Glutathione–Citrate-Functionalized
+Gold and Silver Nanoparticles: Cytocompatibility, Cellular Uptake,
+and Intracellular Oxidative Responses</title>
+<link>https://pubs.acs.org/acsodf/article/doi/10.1021/acsomega.6c11587/5502732/Comparative-In-Vitro-Evaluation-of-Glutathione</link>
+<guid>http://dx.doi.org/10.1021/acsomega.6c11587</guid>
+<pubDate>Wed, 30 Dec 2026 12:00:49 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/pap/10.1021_acsomega.6c11587/1/m_ao6c11587_0015.png?Expires=2147483647&amp;amp;Signature=uSQHBEuhPoPbP6IfTVNsm0f14KfVv44MULDSJh50rES2hHZ8aNlko6G20JKAVkJvLnvLagG~-LBl8sa-dhV1FvK8xWqXYp0B5YAe6j0vPVeuZkoBfqnQxFQ8ODjqSWIfxahPKpmLnqw-ryU7WjgrQarrFMWlmNpCrpruV1LET1CoFebHdOMt0vNfPqNbhyUGsvmBEo86hOfOFLNHgT5LLRfulCwpTBZ1nwnxZNQgclL6EwDAX~2N0QOio3uCML2hkEsfjV3PwRcqoVYkqb6K5jBgD7a6nAMLqVrphCJb6KdliUotXeItcZ4GEMrEPJU~f97MkPTondmy2-QfOnkGMw__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Comparative In
+Vitro Evaluation of Glutathione–Citrate-Functionalized
+Gold and Silver Nanoparticles: Cytocompatibility, Cellular Uptake,
+and Intracellular Oxidative Responses" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Noble metal nanoparticles are being investigated for
+biomedical
+applications, including applications related to oxidative stress.
+Comparative evaluation of gold and silver nanoparticles with similar
+surface functionalization can help clarify how metal core composition
+influences cellular responses. In this study, the biological responses
+induced by gold and silver nanoparticles (AuNPs and AgNPs) with comparable
+size and surface chemistry were systematically evaluated. Both nanoparticle
+types were functionalized with citrate and glutathione (cit-GSH) and
+characterized by UV–visible absorption, reflection–absorption
+infrared spectroscopy, and synchrotron radiation-induced X-ray photoelectron
+spectroscopy. Colloidal stability was assessed by dynamic light scattering
+and ζ-potential measurements, showing mean hydrodynamic diameters
+of 8 ± 2 nm for AuNPs and 146 ± 3 nm for AgNPs, with ζ-potentials
+of −50 ± 10 mV and −52 ± 8 mV, respectively.
+Human fetal foreskin immortalized fibroblasts (HFFF2-TERT) were exposed
+to nanoparticles (15–50 μg mL&lt;sup&gt;–1&lt;/sup&gt;) for
+8 and 24 h to evaluate cytocompatibility, while cellular uptake was
+investigated by transmission electron microscopy. AuNPs-cit-GSH exhibited
+high cytocompatibility, with minimal effects on cell viability up
+to 25 μg mL&lt;sup&gt;–1&lt;/sup&gt;, whereas AgNPs-cit-GSH caused
+a significantly greater reduction in viability. At 25 μg mL&lt;sup&gt;–1&lt;/sup&gt; and 24 h, AgNPs-cit-GSH significantly increased intracellular
+DCF fluorescence relative to untreated controls, whereas no significant
+increase was observed following AuNPs-cit-GSH exposure. These findings
+highlight differences in the cellular responses to the two nanoparticle
+formulations and support the importance of metal core composition
+in their biological evaluation.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Advanced Strategies
+for Silicon Impurity Removal from
+Aqueous and Industrial Systems: Mechanisms, Process Integration, and
+Future Perspectives</title>
+<link>https://pubs.acs.org/acsodf/article/doi/10.1021/acsomega.6c09183/5502727/Advanced-Strategies-for-Silicon-Impurity-Removal</link>
+<guid>http://dx.doi.org/10.1021/acsomega.6c09183</guid>
+<pubDate>Wed, 30 Dec 2026 12:00:49 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/pap/10.1021_acsomega.6c09183/1/m_ao6c09183_0011.png?Expires=2147483647&amp;amp;Signature=wRI064ZEaktlCy8hndgSojOk1s5GeA05i~FE2gAq7S66Tm2LBuIA2T6Q86ZGnEZIlbJOrGCqjLFo2c8K2EHCu1Krpk7S9h9AnqequI6P~J0xoDUMmjdzHvNfnrZm93tTqVgwFUsam8-A8oZ8Nxp2~3FqMGODupLfmHZrrbMflIiyMvDWjO6mVuhaK~nQhMOJJjVI~rMnW-a3~2m3mV3h14FIWeTt-RKvEqcscruqDBrb30eEteZhWuONbKROH52Qy0WbtxWRk5cVz9TJ699j7f3L9Ji86CCw~H2JwDm-wIySBHRl7s8-X4WGnCHIvKSznvyKOpQ7glzkZXoyea-ByA__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Advanced Strategies
+for Silicon Impurity Removal from
+Aqueous and Industrial Systems: Mechanisms, Process Integration, and
+Future Perspectives" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Silicon impurities, particularly in the form of silica
+and silicates,
+remain among the most persistent challenges in industrial processing
+and water purification systems due to their complex occurrence, low
+reactivity, and strong tendency to cause scaling and fouling. The
+accumulation of silicon compounds in membrane systems, industrial
+pipelines, thermal equipment, and metallurgical processes significantly
+compromises operational efficiency, increases maintenance costs, and
+limits process sustainability. Consequently, extensive efforts have
+been devoted to developing efficient technologies for removing silicon
+from aqueous and industrial matrices. This review critically evaluates
+recent advances in silicon impurity removal technologies, focusing
+on membrane-based separation, adsorption and sorption techniques,
+chemical precipitation, electrocoagulation, and hybrid integrated
+systems. Particular emphasis is placed on the mechanistic understanding
+of silicon occurrence and its influence on purification performance.
+Recent developments in functionalized membranes, ceramic-supported
+systems, engineered adsorbents, and electrochemical approaches are
+comprehensively discussed. Furthermore, the review highlights the
+synergistic advantages of integrated treatment systems in overcoming
+the limitations associated with individual processes. Comparative
+analyses of removal efficiency, operational stability, fouling behavior,
+environmental sustainability, and scalability are presented to identify
+the most promising future directions. Finally, emerging trends involving
+smart process control, advanced materials engineering, and sustainable
+purification strategies are proposed to facilitate the development
+of next-generation silicon removal technologies.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Diphenyl Diselenide
+Inhibits Influenza A Virus Replication
+by Blocking Mitochondria-Mediated Apoptosis via the PI3K/AKT/mTOR
+Pathway</title>
+<link>https://pubs.acs.org/acsodf/article/doi/10.1021/acsomega.6c14514/5502702/Diphenyl-Diselenide-Inhibits-Influenza-A-Virus</link>
+<guid>http://dx.doi.org/10.1021/acsomega.6c14514</guid>
+<pubDate>Wed, 30 Dec 2026 10:00:47 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/pap/10.1021_acsomega.6c14514/1/m_ao6c14514_0007.png?Expires=2147483647&amp;amp;Signature=zk000Ag7B4zl9v7z~En51vTx9qb~Zrx-9xLogt5YGRni1gi-d66v9HiJCC0fzn~66Mwk9p6UCX-rDeCSupAbgQOuEvvnmZqFSmgP1EbBrlHALpo6P3KZzHLjDA~RhKUDItIizjIsCwDloPWECPm13jIhhrwqzf3B22ESltN4do63mqNsC0djE-httjL5KFePNjkAsGWlee4c7U6uM95iU3WXfxFmwj3bSWxq-6K5sMdYiQ3r8Se-bfIH546DsPv7-3ZBcvdIDZcHZkIzBZaqaUSEj02U-elp2LYzYz~5rYJpQxTGvxzeULoMTxaZOCx1SKC8rz-529ZgVemJdc4djQ__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Diphenyl Diselenide
+Inhibits Influenza A Virus Replication
+by Blocking Mitochondria-Mediated Apoptosis via the PI3K/AKT/mTOR
+Pathway" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Influenza A virus (IAV) infection remains a serious global
+public
+health concern, worsened by the appearance of drug-resistant strains,
+which emphasizes the urgent need for antivirals with innovative mechanisms
+of action. Here, we show that the selenium-containing compound diphenyl
+diselenide (PHSe)&lt;sub&gt;2&lt;/sub&gt; exhibits potent anti-IAV activity in
+vitro, modulating oxidative stress, preserving mitochondrial integrity,
+and regulating apoptotic signaling. (PHSe)&lt;sub&gt;2&lt;/sub&gt; was found to
+effectively inhibit IAV replication without inducing significant cellular
+toxicity. Mechanistically, (PHSe)&lt;sub&gt;2&lt;/sub&gt; scavenged excessive
+reactive oxygen species, thereby mitigating mitochondrial damage and
+restoring the mitochondrial membrane potential. Furthermore, (PHSe)&lt;sub&gt;2&lt;/sub&gt; suppressed IAV-induced early and late apoptosis via the mitochondrion-mediated
+intrinsic pathway, as evidenced by the restoration of Bcl-XL/Bad balance
+and inhibition of caspase-3 activation. Notably, (PHSe)&lt;sub&gt;2&lt;/sub&gt; reversed IAV-induced suppression of the PI3K/AKT/mTOR signaling
+pathway. In conclusion, these findings identify (PHSe)&lt;sub&gt;2&lt;/sub&gt; as a multitarget anti-IAV agent with both antiviral and cytoprotective
+functions, highlighting selenium-containing compounds as a potential
+platform for future influenza drug development.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Ultrafast Synthesis
+of Cu-Doped ZnO Nanoparticles
+with Integrated Antibacterial and Photocatalytic Capabilities</title>
+<link>https://pubs.acs.org/acsodf/article/doi/10.1021/acsomega.6c12218/5502701/Ultrafast-Synthesis-of-Cu-Doped-ZnO-Nanoparticles</link>
+<guid>http://dx.doi.org/10.1021/acsomega.6c12218</guid>
+<pubDate>Wed, 30 Dec 2026 10:00:47 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/pap/10.1021_acsomega.6c12218/1/m_ao6c12218_0007.png?Expires=2147483647&amp;amp;Signature=ZFjKnFtkvDcj0afWnnBaZn7SvnL0ZDe7IPN6r~pY6apNKrXRuItN9YkYWWYg8Q5SNAcp519MHkxa3~euKXKplej~d~dMFBqWmGxIdX9A41f536gQnZ6VJ9e~1qs4X4-zKO~hECjExCgdv56DChpWSc64j7HCYKwQCmTxV1qy2k89mZDHCFwjuKsYI7hvVAI~ZneTd3vvL6mgyyoaPWE1klGnScKoo3GBrVK-uBmrldOi9ELWZL~xHUadxyiP2-d~5TPTuhiOMQhV2fnEFF1~Zv9b9TIbCs5gAjiqwRp6x6ICeD-2Qs4OqVX1fGMjcJ53c2gpp9U7V2sTL5-Z6zYpUQ__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Ultrafast Synthesis
+of Cu-Doped ZnO Nanoparticles
+with Integrated Antibacterial and Photocatalytic Capabilities" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Water contamination by organic pollutants and microbial
+pathogens
+calls for materials with combined antibacterial and photocatalytic
+functionality. Here, ZnO and Cu/ZnO nanoparticles with different Cu
+contents were synthesized via ultrafast solution combustion using
+glycine as the fuel. Cu addition lowered the precursor exothermic
+peak temperature and altered the surface chemical states of the products.
+SEM and TEM revealed predominantly stacked nanosheets with finer local
+nanoscale features in 2% Cu/ZnO compared with ZnO. The Cu/ZnO sample
+also exhibited a red-shifted absorption edge and a lower optical band
+gap. Among the investigated samples, 2% Cu/ZnO showed the best overall
+antibacterial performance against &lt;span style="font-style:italic;"&gt;Staphylococcus aureus&lt;/span&gt; under dark conditions. Under irradiation, it achieved 98.93% removal
+of methylene blue (MB, 40 mg L&lt;sup&gt;–1&lt;/sup&gt;) within 40 min,
+as determined by UV–vis spectroscopy, and retained an apparent
+MB removal efficiency of 86.56% in the third cycle. The antibacterial
+activity involves nanoparticle-–cell interactions and Zn/Cu-related
+interfacial effects, whereas photocatalytic oxidation is associated
+with h&lt;sup&gt;+&lt;/sup&gt;, •OH, and •O&lt;sub&gt;2&lt;/sub&gt;&lt;sup&gt;–&lt;/sup&gt;. These findings provide an experimental basis for tailoring the
+physicochemical properties of combustion-derived ZnO through Cu addition.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Edge-Enriched SnS 2  Nanosheets with Plasma-Engineered
+Sulfur Vacancies for Highly Sensitive NO 2  Detection</title>
+<link>https://pubs.acs.org/acsodf/article/doi/10.1021/acsomega.6c08374/5502677/Edge-Enriched-SnS2-Nanosheets-with-Plasma</link>
+<guid>http://dx.doi.org/10.1021/acsomega.6c08374</guid>
+<pubDate>Wed, 30 Dec 2026 08:00:49 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/pap/10.1021_acsomega.6c08374/1/m_ao6c08374_0011.png?Expires=2147483647&amp;amp;Signature=sJVjX~CSOtUf~OXVmvJd~nfoCESMlol35LSeTsAiRn2vLZNUlR7vHtxOhBq-igU2agEb-Vsswr98ZTKA2bZmNMlLEbv8eNiU~WEvUxwHNnRkrIPciRUkcs4wSUcuSFPRdDn7bGYZTwMtV5zm3v3I~9K3wt3s6u~ygsb5k5I6hffTNMPj4IDJJ6S3xMgFLCpKqc2rFh5qGuRLfmMLK~2ezbbYOU4175SSHGGWlyxrM9Qzc0CYE6Oj62C~lbiFtQPcJdtzLcgcyZgl-6fRv3uxQfqzTJuhe1SLkvamEmE0Ns44bRWSthAca3aAHPV2c2nEj1h7~Jaht~np3iU-H2cHEg__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Edge-Enriched SnS 2  Nanosheets with Plasma-Engineered
+Sulfur Vacancies for Highly Sensitive NO 2  Detection" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Two-dimensional (2D) transition metal dichalcogenides
+(TMDs) offer
+strong gas sensing performance due to their tunable electronic properties
+and low-temperature operation. In this work, we report the controlled
+synthesis of edge-enriched hexagonal SnS&lt;sub&gt;2&lt;/sub&gt; nanosheets in
+tens-of-milligrams quantities through the sulfurization of SnO&lt;sub&gt;2&lt;/sub&gt; powder in an atmospheric-pressure chemical vapor deposition
+(APCVD) reactor. Producing SnS&lt;sub&gt;2&lt;/sub&gt; in powder form enables
+the preparation of printable inks that can be deposited onto different
+substrates using additive manufacturing techniques. The obtained yield
+was sufficient to fabricate around 15 chemoresistive devices, highlighting
+the scalability of the approach. Structural, morphological, and chemical
+analyses confirmed the formation of edge-enriched hexagonal SnS&lt;sub&gt;2&lt;/sub&gt; nanosheets, whose architecture provides a high density of
+accessible adsorption sites and open diffusion pathways for NO&lt;sub&gt;2&lt;/sub&gt; molecules. To further increase the number of reactive surface
+sites, the fabricated SnS&lt;sub&gt;2&lt;/sub&gt;-based sensors were treated with
+argon plasma for different exposure times, enabling the generation
+of surface vacancies and additional adsorption centers. Among the
+tested conditions, sensors treated for 15 min showed the best NO&lt;sub&gt;2&lt;/sub&gt;-sensing performance, combining enhanced sensitivity, excellent
+selectivity, and faster response kinetics. At 150 °C, these sensors
+exhibited a response of approximately 60% toward 800 ppb NO&lt;sub&gt;2&lt;/sub&gt;. Selectivity tests confirmed their preferential response to NO&lt;sub&gt;2&lt;/sub&gt;, with negligible responses toward common interfering gases,
+including CO, benzene, toluene, ethanol, H&lt;sub&gt;2&lt;/sub&gt;S, and NH&lt;sub&gt;3&lt;/sub&gt;. Remarkably, the sensors also maintained strong performance
+under high humidity conditions, reaching a response of up to 120%
+at 70% relative humidity. In addition, the sensors exhibited good
+long-term stability, retaining about 93% of the initial response after
+12 weeks and about 72% after 20 weeks. These results demonstrate that
+combining edge-enriched SnS&lt;sub&gt;2&lt;/sub&gt; nanosheets with plasma-induced
+vacancy engineering is an effective strategy to increase the density
+of active adsorption sites, thereby enabling scalable, selective,
+and humidity-tolerant NO&lt;sub&gt;2&lt;/sub&gt; gas sensors.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Design of Structurally
+Stable ZnO Thin-Film Anodes:
+The Synergistic Effect of Thickness Engineering and Plasma-Polymerized
+Fluorocarbon Matrix</title>
+<link>https://pubs.acs.org/acsodf/article/doi/10.1021/acsomega.6c10314/5502676/Design-of-Structurally-Stable-ZnO-Thin-Film-Anodes</link>
+<guid>http://dx.doi.org/10.1021/acsomega.6c10314</guid>
+<pubDate>Wed, 30 Dec 2026 08:00:49 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/pap/10.1021_acsomega.6c10314/1/m_ao6c10314_0008.png?Expires=2147483647&amp;amp;Signature=OiXPwrI0vWkgZY2WAolRuOiUmcpAS9aDuknoR3wzAAl~aFNNnhv2guGIszE3T3MT-pp4K8Sg9F7STkrzAGPqgLbH53BqFBUJljV~Zz24JlQlPzjbyygqTZHPkx9z19-Sn7hEAHe1zejAzQt9nzDpQmP4HHCZSsIXXI~NBj5jkJsZ5Vu21WzRw8KNa-biFszf5TZJC30kQElsLM4gZ-i9qqGSWzhRAjzHe8tpafdex12bWu1qD4rVityQwo~ljcPNlBEsIzoYz32yTY0q8gyHkLrAccm61AHpcAgNhDveqGPMsC8Cs2g2BDcpkHO58DbLW5qYsBy50jFG-YtFjhyMLg__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Design of Structurally
+Stable ZnO Thin-Film Anodes:
+The Synergistic Effect of Thickness Engineering and Plasma-Polymerized
+Fluorocarbon Matrix" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;ZnO is a promising high-capacity lithium-ion battery
+anode, but
+severe volume expansion and structural instability limit its practical
+use. Here, ZnO–plasma-polymerized fluorocarbon (ZnO-PPFC) nanocomposite
+thin-film anodes were fabricated via magnetron sputtering to systematically
+investigate their thickness-dependent properties. Structural analyses
+confirmed that ZnO nanoparticles were uniformly embedded in the PPFC
+matrix, forming a mechanically robust nanocomposite structure. Electrochemical
+measurements revealed strong thickness-dependent behavior, and the
+optimized 50 nm-thick electrode delivered a high specific capacity
+of 324 mAh g&lt;sup&gt;–1&lt;/sup&gt; at 1 A g&lt;sup&gt;–1&lt;/sup&gt; and
+maintained a capacity of 344 mAh g&lt;sup&gt;–1&lt;/sup&gt; after 500 cycles
+with a capacity retention of 106%. The improved electrochemical performance
+of this anode originates from the reduced Li-ion diffusion length,
+enhanced active material utilization, and mechanical buffering effect
+of the PPFC matrix, which suppresses structural degradation. Postcycling
+analyses confirmed the formation of a stable solid-electrolyte interphase
+and the preservation of the nanocomposite structure. Crucially, time-of-flight
+medium-energy ion scattering (ToF-MEIS) enabled direct quantification
+of the active material content, establishing a reliable composition-performance
+correlation. This study demonstrates that nanoscale thickness engineering
+combined with nanocomposite design is an effective strategy for developing
+structurally stable, high-performance ZnO thin-film anodes.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Target-Focused
+Library Design for  Cryptosporidium parvum  IMPDH Using LSTM Generative Models and Pareto
+Optimization</title>
+<link>https://pubs.acs.org/acsodf/article/doi/10.1021/acsomega.6c06687/5502660/Target-Focused-Library-Design-for-Cryptosporidium</link>
+<guid>http://dx.doi.org/10.1021/acsomega.6c06687</guid>
+<pubDate>Wed, 30 Dec 2026 07:01:17 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/pap/10.1021_acsomega.6c06687/1/m_ao6c06687_0012.png?Expires=2147483647&amp;amp;Signature=Me3o7bRc4qUh3LI85-1UnbKqUvYE9SNxqHp1z~KUwzNo8ZwpAgsTPXm1aDVJMrEGevHA~bw14gn65s3C6KJ2gYapdxBPv2ovZdj8yc3EspJqh16LsOJGlMkeCjod2enGlCdgfAQGT8-kLxNSpyqCanbCV-ZF5aDRxKgV1EAF09eKaDRCiZGRf7GH3XDrgD5zuLPhGztUzKyk-G1-hUAWje5Pr6jFr6SdnOM6~cG9mO0tfDcDNYAI3kvJUiZWqAN0g0TzaWqSBozADPKxvacbgXWxUUNIxPEMFnQpmlv~Cx8PUeu9ofoFX9l~UBrMZYICbjGhdMlxx73XQf6w1CiGJQ__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Target-Focused
+Library Design for  Cryptosporidium parvum  IMPDH Using LSTM Generative Models and Pareto
+Optimization" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;&lt;span style="font-style:italic;"&gt;Cryptosporidium parvum&lt;/span&gt; inosine monophosphate
+dehydrogenase (cpIMPDH) remains a promising target for antiparasitic
+drug discovery, yet most known inhibitors are confined to only a few
+chemical scaffold families. To address this limitation, we developed
+a targeted molecular-library design workflow based on a long short-term
+memory (LSTM) generative model. The model was first pretrained on
+1.56 million curated ChEMBL structures and subsequently fine-tuned
+on a set of 236 experimentally validated cpIMPDH inhibitors. We compared
+two transfer-learning strategies, full fine-tuning (Full FT) and discriminative
+learning-rate fine-tuning (Disc-LR), both with each other and against
+REINVENT4 as an external benchmark. Generated libraries were assessed
+for validity, uniqueness, novelty, scaffold diversity, and predicted
+bioactivity; a molecule was classified as novel when its maximum Tanimoto
+similarity to any known inhibitor fell below 0.40. Full FT predominantly
+generated chemotypes resembling known cpIMPDH inhibitors and produced
+compounds with higher predicted activity (63.3% novel). In contrast,
+Disc-LR generated a larger share of unique structures, greater scaffold
+diversity, and a higher novelty rate (79.9%). Predicted activity was
+derived from a support-vector regression model that had been validated
+by scaffold-based splitting, scaffold-grouped cross-validation, y-scrambling,
+and applicability-domain analysis; these predictions served solely
+as a ranking aid. Two complementary Pareto formulations were then
+applied: an exploitative objective combining docking score with predicted
+activity and an exploratory objective combining docking score with
+novelty. Successive filtering for drug-likeness, structural alerts,
+ADMET properties, Butina clustering, and docking-score thresholds
+yielded eight prioritized compounds. Docking, interaction-fingerprint,
+and MM/GBSA analyses confirmed that these candidates retained the
+key interactions of the cocrystallized reference ligand. Retrosynthetic
+analysis with ASKCOS further indicated that all eight molecules possess
+plausible synthetic routes. All findings are computational and require
+experimental validation. Nevertheless, the work establishes a reproducible
+generative workflow for the expansion and characterization of cpIMPDH-focused
+chemical libraries.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Portable, Bioaccessible
+Lead, Square Wave Anodic Stripping
+Voltammetry on a Bismuth Electrode with Combined Extraction and Analysis</title>
+<link>https://pubs.acs.org/acsodf/article/doi/10.1021/acsomega.6c09614/5502649/Portable-Bioaccessible-Lead-Square-Wave-Anodic</link>
+<guid>http://dx.doi.org/10.1021/acsomega.6c09614</guid>
+<pubDate>Wed, 30 Dec 2026 06:00:56 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/pap/10.1021_acsomega.6c09614/1/m_ao6c09614_0010.png?Expires=2147483647&amp;amp;Signature=pt-hS76AS5Nr~jSm5wu~FoOfqREzMLfsQtHMW-3EDESMuUOec1x4sXTHYxYLTUrZ-pd5Riv3NbHF5Zqp748JhNqqiY8eeATvEVLFIguisvMYhXHmyB27Hwih8wOyN~4jqOT9BABYgRw1rJD1Fu7unD5VCOt4D8LjGCvxzgltNCse~AQw-XdAKLTaHQE3MG~vnJ~-rL4V2FPUN7JXaW0r5zccCjMZoY7fCdzs3CU87Q0dO8ZWwm3UGTK-BD3i1QgwNZucXxqHOE~ru8CrX6OuPQZjfGwt4WFEQq5Ck6WRWhTWomFPpOH7XC8Py24DoHW9NP0ltCnezpY5K16ucLIYRw__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Portable, Bioaccessible
+Lead, Square Wave Anodic Stripping
+Voltammetry on a Bismuth Electrode with Combined Extraction and Analysis" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;A square wave anodic stripping voltammetry (SWASV) method
+on a
+bismuth electrode is presented that measures the concentration of
+bioaccessible lead in the SWASV reaction cell. Current bioaccessibility
+measurements of lead use laboratory-based instruments and have separate
+extraction and analysis steps. In contrast, the method presented here
+is compact, inexpensive, and could be performed on a countertop in
+a home. The method is unique in that it simultaneously performs the
+extraction and analysis of bioaccessible lead. Unfiltered dust samples
+are placed directly in the SWASV cell. The lead from the dust is extracted
+into solution in the SWASV chamber and analyzed in real time by using
+the same sample solution in the SWASV cell that is used to extract
+lead in EPA Method 1340. The SWASV cell is placed in a compact water
+bath heated to 37 °C and stirred by an inexpensive overhead stirrer.
+This replaces the rotisserie oven in Method 1340. This reduces costs,
+eliminates a sample transfer step, and increases the portability of
+the equipment. Results indicate that a steady concentration of extracted
+lead is achieved in about 15 min, which is significantly less time
+than the 1 h reaction time in Method 1340. Quantitative results are
+obtained that are independent of the sample mass. Experimental results
+for standard reference materials (SRMs) agree with literature values.
+Preliminary work with field samples yielded spike recovery results
+within the acceptable range for Method 1340, indicating that the method
+does not have a significant matrix effect with field samples. The
+method presented could potentially be used in a home, rather than
+in a laboratory, to measure lead loading in terms of bioaccessible
+lead rather than total lead in clearance testing. Future work will
+focus on validating the method with samples collected and analyzed
+in homes.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Ash Chemistry of
+Residual Biomass Briquettes: An Analysis
+of Sugar Cane and  Pinus  sp. Blends</title>
+<link>https://pubs.acs.org/acsodf/article/doi/10.1021/acsomega.6c13979/5502637/Ash-Chemistry-of-Residual-Biomass-Briquettes-An</link>
+<guid>http://dx.doi.org/10.1021/acsomega.6c13979</guid>
+<pubDate>Wed, 30 Dec 2026 06:00:56 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/pap/10.1021_acsomega.6c13979/1/m_ao6c13979_0003.png?Expires=2147483647&amp;amp;Signature=48K0rIxTDbpr87pfFdMsI3oqwr-enb-jIaqdk70FybL~~6jLcesP1GwwKzT7yeCFCMXsbcQrrQMFm2S5Aql2vmBoTHC2l-2~Qhdj9RBlgZZhGQLHK-7RzNM4AAmAbCMrPCRxRLlTV1m0sj4IbPQY5rkp8o67nD~DY7C0Yx1dbW-xLUZdOQStyF4yvox~O1UJA5KEec9LrKXdyF~XEboJMA6xbNrdQ8MRBiyNEjg5Elue2~BEYyeS28i0LKqXIkSD1DLNW-aZwfkSEwOqI-VHrhd9n3isa3mL3K9U0CU2U~HC4KOk4LleLkS3w4V76DJ0-sIRRreWrpUQuisqPxV5Ug__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Ash Chemistry of
+Residual Biomass Briquettes: An Analysis
+of Sugar Cane and  Pinus  sp. Blends" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Briquetting converts bulky agro-industrial residues into
+dense
+solid biofuels but the inorganic fraction left after combustion governs
+slagging and fouling in boilers and determines whether the ash can
+be reused. This study characterized by scanning electron microscopy
+(SEM) coupled with energy-dispersive X-ray spectroscopy (SEM/EDS),
+the ashes of 11 briquette formulations produced from sugar cane straw,
+sugar cane bagasse, and &lt;span style="font-style:italic;"&gt;Pinus&lt;/span&gt; sp. wood (0%–100
+wt % &lt;span style="font-style:italic;"&gt;Pinus&lt;/span&gt;) and combusted at 700 °C. The objectives
+were to quantify how the blend composition changes the elemental chemistry
+of the ash, to separate the representative (matrix) composition from
+localized enrichment, and to screen the ashes for slagging/fouling
+tendency and valorization routes. On an oxygen-free basis, pure straw
+ash was dominated by Si (56 wt %), whereas pure bagasse ash contained
+markedly more K (20–24 wt %) and Mg (10 wt %); two independent
+100% sugar cane bagasse batches agreed within 17% on average for the
+major elements, supporting the reproducibility of the approach. Pure &lt;span style="font-style:italic;"&gt;Pinus&lt;/span&gt; ash was Ca–Mg-rich (Ca + Mg = 49 wt %; Si =
+7 wt %). In the straw series, the blends with 5–10 wt % &lt;span style="font-style:italic;"&gt;Pinus&lt;/span&gt; showed lower Si (30–34 vs 56 wt %) and higher
+Ca + Mg (12–19 vs 11 wt %) than the 100% sugar cane straw ash,
+changes larger than dilution by the low-ash &lt;span style="font-style:italic;"&gt;Pinus&lt;/span&gt; alone would produce, whereas in the bagasse series, the representative
+spectra did not vary monotonically with the &lt;span style="font-style:italic;"&gt;Pinus&lt;/span&gt; content; both observations reveal strong microscale heterogeneity.
+Additional local spectra showed localized enrichment of up to 61 wt
+% Ca (90% sugar cane straw/10% &lt;span style="font-style:italic;"&gt;Pinus&lt;/span&gt;), 64 wt % Si (100% sugar cane bagasse), and 37 wt % Fe (75% sugar
+cane bagasse/25% &lt;span style="font-style:italic;"&gt;Pinus&lt;/span&gt;), which are
+reported separately from the representative values. Oxide-based screening
+indices derived from the EDS data (base-to-acid ratio 0.19–1.56;
+fouling index 0.7–22) rank the K-rich bagasse-based ashes among
+the most fouling-prone and the Si-rich ashes as the least, while the
+pure &lt;span style="font-style:italic;"&gt;Pinus&lt;/span&gt; ash and the bagasse-based ashes with the
+highest combined K + Ca + Mg contents are the best candidates for
+soil amendment. The results show that the biomass formulation shapes
+the ash chemistry but confirmation by bulk (XRF) and mineralogical
+(XRD) analyses and by ash-fusion tests is required before operational
+recommendations are made.&lt;/span&gt;</description>
+</item>
+<item>
 <title>A Novel Hybrid
 LiFePO 4 /Biochar Composites
 Derived from açaí Seed and cupuaçu Peel as an
@@ -4535,918 +5452,6 @@ a molecular-level picture of the cooperative interfacial regulation
 in the SDBS/LDEA mixed system and offers a theoretical reference for
 the rational design of more efficient surfactant formulations for
 enhanced oil recovery (EOR).&lt;/span&gt;</description>
-</item>
-<item>
-<title>Predicting Fines-Induced Permeability Decline during
-Low-Salinity Water Flooding Using XGBoost: Implications for Enhanced
-Oil Recovery and Geological Carbon Storage</title>
-<link>https://pubs.acs.org/acsodf/article/doi/10.1021/acsomega.6c09861/5498686/Predicting-Fines-Induced-Permeability-Decline</link>
-<guid>http://dx.doi.org/10.1021/acsomega.6c09861</guid>
-<pubDate>Tue, 22 Dec 2026 19:00:42 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/pap/10.1021_acsomega.6c09861/1/m_ao6c09861_0017.png?Expires=2147483647&amp;amp;Signature=D6eLMxhUQOLrD6T8AOM8MczVMBInddVnherTse4cOqCNg-6t9kJF8d29XcwxHsV1ZijrZY3qzPRLWsGJR4gLhTgGUYRSOgUYPuYDfUvEfxhrxCIb-kFcY7U~3sl3KEG5ZBMD00ygsKl~r-vXXllmzdghpB6i-TvE2uUuCTe0tn72x58XI~m5WbdOlvDk3A0ZAcoPoaYJrZ6oHExYUfliDjT2perqZmAQi9xp06ld82nwnkQisTjlfCv0nJU8BeLSljwroOQk9de6BeJH4PZegy9f-dFoeNleNkP8pdTuOO8pyhBwH6qzCez1LfakMqib2XpGfb6uLFgaSRQlcuazmA__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Predicting Fines-Induced Permeability Decline during
-Low-Salinity Water Flooding Using XGBoost: Implications for Enhanced
-Oil Recovery and Geological Carbon Storage" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Fines detachment
-can block pores and significantly reduce permeability
-in sandstone reservoirs, with important implications for enhanced
-oil recovery (EOR) and geological carbon storage (GCS). Clay particles
-may detach under low-salinity conditions, high flow velocity, or changes
-in pH and temperature. Once mobilized, fines migrate through the pore
-network and obstruct pore throats, causing potentially irreversible
-permeability reduction. Predicting this behavior is challenging because
-fines migration depends on complex interactions among salinity, injected
-pore volume, interstitial velocity, porosity, and clay content. This
-study develops an Extreme Gradient Boosting (XGBoost) model to predict
-fines-induced normalized permeability decline during low-salinity
-water flooding. A data set of 582 data points compiled from published
-core-flooding experiments was divided into training and testing sets
-using a 75:25 split. The model was benchmarked against the Simplified
-Zeinijahromi Model (SZM) and Simplified Coronado–Díaz-Viera
-Model (SCDM). XGBoost achieved superior test-set performance, with
-an AAPE of 3.89% and &lt;span style="font-style:italic;"&gt;R&lt;/span&gt;&lt;sup&gt;2&lt;/sup&gt; of 0.9886, compared
-with AAPE values of 27.68% and 31.25% for SZM and SCDM, respectively.
-SHAP analysis identified salt concentration as the dominant predictor,
-followed by injected pore volume and clay content, consistent with
-DLVO theory and established fines-migration mechanisms. Trend analysis
-further confirmed the characteristic two-regime salinity response,
-with stable permeability above the critical salt concentration (CSC)
-and a sharp decline below it. The results show that XGBoost provides
-an accurate, interpretable approach for predicting fines-induced formation
-damage, supporting injection-condition optimization and risk assessment
-for EOR and geological carbon storage applications.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Novel 1,8-Naphthalimide
-Nucleobases Stabilize Human
-Telomeric G-Quadruplex DNA: Biophysical, Biochemical, and In
-Silico Studies</title>
-<link>https://pubs.acs.org/acsodf/article/doi/10.1021/acsomega.6c08015/5498685/Novel-1-8-Naphthalimide-Nucleobases-Stabilize</link>
-<guid>http://dx.doi.org/10.1021/acsomega.6c08015</guid>
-<pubDate>Tue, 22 Dec 2026 19:00:42 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/pap/10.1021_acsomega.6c08015/1/m_ao6c08015_0012.png?Expires=2147483647&amp;amp;Signature=I3-QXiZMXpb-0sded6TV3YmZgdWgpEEMl8DNncZO9JQEXjzwF07q3mdo5oULf8K9mVcyPE2KIdBuWvNLY-2-7HoNHzs~IwWTL41Fkb-9enITKMOrGkcKTo8Kw3pEu9CxtWq1N4rbZTj6GoKpiLvIB0YAkg1ycEibnzSCZxxVzLTC54dz1GFCfp72-ySC9J1Irp3OHdPjgT8FPNWMpFVudYcAeHIGuHhmc8ffEF6FH8UVqYkaZfEpWH~yMIlod4xiEEp0IjFljaI7kJDMjTPf2Y8xFts61H3aPfpW1kGUeXNkDoFGc7PTN3wKl50pB0vHkUzRfaI21B1PO3D4CPqe7g__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Novel 1,8-Naphthalimide
-Nucleobases Stabilize Human
-Telomeric G-Quadruplex DNA: Biophysical, Biochemical, and In
-Silico Studies" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;The pursuit of G4-stabilizing ligands for cancer therapy
-has been
-hindered by significant challenges, including poor selectivity and
-biocompatibility, as well as toxicity. 1,8-Naphthalimide-based ligands
-have shown strong G4-binding potential but were abandoned due to these
-limitations. In this study, three nucleobase-functionalized 1,8-naphthalimide
-derivatives were synthesized and evaluated for their interactions
-with human telomeric G-quadruplex DNA (ht-G4) using UV–vis
-absorption, fluorescence, and circular dichroism (CD) spectroscopies.
-Fluorescence quenching of the 5′-FAM-labeled ht-G4 upon addition
-of the synthesized nucleobase ligands suggested ligand-induced perturbation
-near the 5′ terminal region associated with the formation of
-1:1 ht-G4/ligand stoichiometric complexes. CD titrations suggested
-apparent 1:2 ht-G4/ligand
-stoichiometry attributed to broader conformational saturation. Analysis
-of the fluorescence titration data using the modified Stern–Volmer
-model yielded apparent binding constants of (3.53 × 10&lt;sup&gt;5&lt;/sup&gt;), (3.29 × 10&lt;sup&gt;5&lt;/sup&gt;), and (1.01 × 10&lt;sup&gt;5&lt;/sup&gt;)
-M&lt;sup&gt;–1&lt;/sup&gt; for SHNA, SHNB, and SHNC, respectively. CD melting
-analysis indicated that the ligands enhanced the thermal stability
-of ht-G4. The melting temperature increased from 75 °C for the
-unbound ht-G4 to 79–80 °C for SHNA, SHNB, and SHNC. Competitive
-fluorescence experiments using ct-DNA and ht-dsDNA further suggested
-preferential ligands’ interactions with ht-G4 over the tested
-duplex models (telomeric dsDNA and ctDNA) under the applied conditions.
-Molecular docking yielded favorable predicted binding affinities of
-(−8.9, −9.2, and −10.7 kcal/mol), while molecular
-dynamics (MD) simulations supported the formation of stable ht-G4–ligand
-complexes. Cytotoxicity screening yielded 24 h IC&lt;sub&gt;50&lt;/sub&gt; values
-of 57.9 and 55.0 μg/mL for SHNB and SHNC, respectively, against
-breast cancer cells. Overall, these findings identified the three
-nucleobase-modified 1,8-naphthalimides as potential ht-G4-interacting
-ligands and support their exploration as biomolecule-inspired naphthalimide
-scaffolds for G4-targeted anticancer research. In silico ADMET profiling
-further indicated that the synthesized ligands possess favorable drug-likeness
-properties.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Optical Monitoring
-of HeLa Cell Death Induced by Photodynamic
-Therapy</title>
-<link>https://pubs.acs.org/acsodf/article/doi/10.1021/acsomega.6c12741/5498667/Optical-Monitoring-of-HeLa-Cell-Death-Induced-by</link>
-<guid>http://dx.doi.org/10.1021/acsomega.6c12741</guid>
-<pubDate>Tue, 22 Dec 2026 17:00:39 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/pap/10.1021_acsomega.6c12741/1/m_ao6c12741_0009.png?Expires=2147483647&amp;amp;Signature=bv0qBRWMW625iLwu-3rgLLMyR6VeEQm~V2B-EuKvKqoaGfwEBEuNQDGLhq1tsh6DoPhYvYxvj6azhE8TAZP5q9AhVsIRdjpHeNjstImOQxuBg5XLCk74krtRIg8YOBe52IKGlkktVN76vltJziFCk0YvHyt1WKmnMyae4vUnS2bv3Jjtq9ltx51Y-V3X05noswd9J0YK~D4ilZihAtwjd~MoyPuOoW64wlAt2cdzoELdeZ9-SPmTLacIlR2hpC5xz9Xgmj-LEcLmgKFzICzjJoo4g0PKKmKNDv~~9BfXKTRPIcwfX3KDk1~KFEdIpxQ8wCspOCNxSWt0DPtmsm6QDA__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Optical Monitoring
-of HeLa Cell Death Induced by Photodynamic
-Therapy" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Programmed cell death is a highly coordinated process
-involving
-precise structural and biomechanical transformations across multiple
-spatial and temporal scales. Understanding these dynamic biophysical
-changes is crucial for evaluating therapeutic efficacy and unraveling
-the physical mechanisms of cell death. In this study, we present an
-optical sensing approach to continuously monitor the execution of
-photodynamic therapy (PDT)-induced cell death in HeLa cells, using
-curcumin as a photosensitizer. We demonstrate that passive, noninvasive,
-and contactless measurements of intracellular dynamics with Coherence-Gated
-Dynamic Light Scattering (CG-DLS) correlate with macroscopic morphological
-evolution of the culture, captured via traditional time-lapse phase-contrast
-microscopy. From CG-DLS measurements, distinct optical and mechanical
-parameters can be retrieved that precisely correspond to the major
-apoptotic phases─from early cell shrinkage and membrane blebbing
-to terminal cell lysis. Overall, our approach provides the means to
-build comprehensive, multiscale, label-free characterizations of the
-cell death process under physiological conditions &lt;span style="font-style:italic;"&gt;in vitro&lt;/span&gt;.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Manufacturing and
-Postprocessing Optimization Improves
-the Biomechanical Performance of Bacterial Cellulose Patches for Congenital
-Heart Repair</title>
-<link>https://pubs.acs.org/acsodf/article/doi/10.1021/acsomega.6c07915/5498659/Manufacturing-and-Postprocessing-Optimization</link>
-<guid>http://dx.doi.org/10.1021/acsomega.6c07915</guid>
-<pubDate>Tue, 22 Dec 2026 16:00:39 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/pap/10.1021_acsomega.6c07915/1/m_ao6c07915_0005.png?Expires=2147483647&amp;amp;Signature=gWfLFDAt~F5~bYE1tfgeAycPrrVVZJdz81uimRKN3ISWY6v2Ec103c6nOjSABZOuLZHWd~A1NF7AyDlLlz9mVGQqHIsGtAsSS-r8HaBpCrRFojG57w4BbRxUoY~9wrdhvj3b-wWQEsT4lA-rmZNvCKNT1z5MytFyGQV-jyjkOnjVvz8ar70YkO2gFNMLzM-ZJW4-Kw1i7J0ANhdtm5HCZMqj36BAqhwV0M6-3KNn-Zo~9gEptMU6s67pjlmy47OXJ0UeloT1nEmJ81fOdq8Eii5vs19~3ETrLf4zRBMW0KjaftzoOi4SBi15r-R3TjwtCUYgkNFAjqQsgAgHqe8zGA__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Manufacturing and
-Postprocessing Optimization Improves
-the Biomechanical Performance of Bacterial Cellulose Patches for Congenital
-Heart Repair" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Bacterial cellulose (BC) has emerged as a promising material
-for
-growth-adaptive applications in congenital cardiac surgery (CCS),
-addressing the limitations of current options that cannot regenerate,
-remodel, or grow with patients after implantation. This study aimed
-to evaluate whether manufacturing and postprocessing modifications,
-including unidirectional compression and autoclave sterilization,
-improve the functional biomechanical performance of BC for use in
-CCS. BC was produced following a standardized protocol, and its functional
-biomechanical performance assessed through thickness measurement,
-inflation pressure testing, maximum tensile strength, and elongation.
-The production and postprocessing protocols were modified by unidirectional
-compression for thickness reduction, autoclaving for sterilization,
-prolonged incubation times, and three different growth media compositions
-tested. In total, ten different BC production lines were evaluated.
-The final production line BC-J, incorporating unidirectional compression
-and autoclaving, achieved the highest maximum tensile strength at
-1.7 ± 0.38 MPa (&lt;span style="font-style:italic;"&gt;p&lt;/span&gt; &amp;lt; 0.0001) compared to the
-standard BC-A at 0.31 ± 0.06 MPa. This was accompanied by the
-highest average percentage reduction in thickness with 94.05% to 0.3
-± 0.07 mm (&lt;span style="font-style:italic;"&gt;p&lt;/span&gt; &amp;lt; 0.0001), while a 100% durability
-rate at 500 mmHg was maintained in maximum pressure testing. All compressed
-patches compared to the standard exhibited a significantly reduced
-thickness (&lt;span style="font-style:italic;"&gt;p&lt;/span&gt; &amp;lt; 0.0001), enhanced durability in
-inflation pressure testing, and higher maximum tensile strength (&lt;span style="font-style:italic;"&gt;p&lt;/span&gt; &amp;lt; 0.0001). Between compressed autoclaved and nonautoclaved
-BC patches, no statistically significant difference in biomechanical
-resilience was observed within the same compression group. Manufacturing
-and postprocessing optimization substantially improved the functional
-biomechanical performance of BC while enabling autoclave sterilization.
-These findings provide an important biomechanical foundation for the
-further translational development of BC in CCS.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Different Pathways
-of Sodium Reactions with Formic
-Acid in Clusters</title>
-<link>https://pubs.acs.org/acsodf/article/doi/10.1021/acsomega.6c10997/5498652/Different-Pathways-of-Sodium-Reactions-with-Formic</link>
-<guid>http://dx.doi.org/10.1021/acsomega.6c10997</guid>
-<pubDate>Tue, 22 Dec 2026 16:00:39 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/pap/10.1021_acsomega.6c10997/1/m_ao6c10997_0007.png?Expires=2147483647&amp;amp;Signature=00xDFjJAHxBohCdKFNWJDL7h5kFkwPbShOKm9ofvtZQwH4ZqRH80jJGslt0b2EoMDRNNdVn2fFmQcdsNh0ozFnhQ2ywkt2Bn6cYQmMp0MtKenioAoRCx-l3zVBvbQwSSnLQDk7GeAUAoCu27yB5JffAvjqXUTv5ryhHnjzg1i1Kp1n8RMGGFQqO8xTSXvhEHTGCXRNhf4rEwkMh5WfiHmnfBW4Xwe~XDzEQ7mdhf0E02dHMJiY0GZ6hxiME~POrJRWk9p5Guyj~~Tj~q4kYkhtkrLP1nHcyBJ7fzTGYmWT9hBOSRtqkO5TP6oQMrHUESej7TSZ6hESjqzm2HNT52bg__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Different Pathways
-of Sodium Reactions with Formic
-Acid in Clusters" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;The violent reaction between sodium metal and formic
-acid (FA)
-produces sodium formate and hydrogen gas H&lt;sub&gt;2&lt;/sub&gt; in a bulk solution.
-We investigate the molecular-level mechanism of this reaction in FA
-clusters doped with Na atoms (FA)&lt;sub&gt;&lt;span style="font-style:italic;"&gt;n&lt;/span&gt;&lt;/sub&gt;·Na
-in a molecular beam experiment combined with theoretical calculations.
-Clusters are generated by supersonic expansion and doped with Na atoms
-in a pickup experiment. Subsequently, they undergo attachment of slow
-electrons (≈2 eV), and mass spectra of negative ions are recorded.
-The main series of the Na-containing anion [(FA)&lt;sub&gt;&lt;span style="font-style:italic;"&gt;n&lt;/span&gt;&lt;/sub&gt; – 2H]·Na⌉&lt;sup&gt;–&lt;/sup&gt; formally corresponds
-to the elimination of two H atoms. Although formation and evaporation
-of hydrogen gas H&lt;sub&gt;2&lt;/sub&gt; are possible, our theoretical calculations
-show that the most energetically feasible pathways to these product
-anions lead through more complex intracluster reactions and rearrangements
-that form formaldehyde monohydrate H&lt;sub&gt;2&lt;/sub&gt;C(OH)&lt;sub&gt;2&lt;/sub&gt; or
-hydrated glyoxal [HC(OH)&lt;sub&gt;2&lt;/sub&gt;]&lt;sub&gt;2&lt;/sub&gt;. The evaporation
-of these molecules produces the main series. Two less abundant anion
-series [(FA)&lt;sub&gt;&lt;span style="font-style:italic;"&gt;n&lt;/span&gt;&lt;/sub&gt; – H]·Na⌉&lt;sup&gt;–&lt;/sup&gt; and [(FA)&lt;sub&gt;&lt;span style="font-style:italic;"&gt;n&lt;/span&gt;&lt;/sub&gt;·Na]&lt;sup&gt;–&lt;/sup&gt; are also observed and explained within the same reaction
-schemes. Our study shows that the reaction pathways in finite clusters
-are quite different from those in bulk liquid.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Semipilot Synthesis
-of Zeolite 4A from Amazônia
-Kaolin Waste Using Sodium Hydroxide Dissolution Heat</title>
-<link>https://pubs.acs.org/acsodf/article/doi/10.1021/acsomega.6c07427/5498643/Semipilot-Synthesis-of-Zeolite-4A-from-Amazo-nia</link>
-<guid>http://dx.doi.org/10.1021/acsomega.6c07427</guid>
-<pubDate>Tue, 22 Dec 2026 16:00:39 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/pap/10.1021_acsomega.6c07427/1/m_ao6c07427_0019.png?Expires=2147483647&amp;amp;Signature=UTpVcV0aJR3PID5hB8cSzof1fZ610cUsQDtwPi~l6fe7FGtyDtmaMdMI6Rtn35UnKHbxMVDRlK66RFamR2X8OPyPVVYw~wueORWtgr5GMNEimapVGx0FJ2dObKFRhVl6IEMhJEgq31wWMuWuioecnuvb1eqIm1s92EwwhoskpOi9se3LfcLdIwE-KATt8Gk~z2R0-6PqINnTgX6ZCyLrUUHIStqcsRhUjD0g-FMU~HamKDeIFahHSa~wPAyyGfEQiDe~lWZ-6cPBeA2IDm4M2Jf0u~PYFyzhFxw67Se8jhFfKZVabOa0rm4AX7jL4R9Fe81hFcqcsqtFimOSYv1l2g__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Semipilot Synthesis
-of Zeolite 4A from Amazônia
-Kaolin Waste Using Sodium Hydroxide Dissolution Heat" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;The demand for zeolitic materials, driven by their high
-adsorption
-and ion-exchange capacities, highlights the need for more efficient
-and sustainable production methods. Thus, the main objective of this
-study was to produce zeolite 4A from Amazonian kaolin waste on a semipilot
-scale, using the heat released by NaOH dissolution as the thermal
-source for the hydrothermal step. The synthesis was carried out in
-an 18 L reactor for 120 min. Subsequently, zeolite 4A was subjected
-to Na&lt;sup&gt;+&lt;/sup&gt;/Ca&lt;sup&gt;2+&lt;/sup&gt; ion exchange to obtain zeolite 5A.
-The materials were characterized by X-ray diffraction with Rietveld
-refinement, X-ray fluorescence, Raman spectroscopy, scanning electron
-microscopy, and thermal analyses. The diffraction analyses confirmed
-the presence of kaolinite in the waste, as well as the formation of
-metakaolin and zeolitic phases. Rietveld refinement indicated 82.2%
-zeolite 4A and 17.8% sodalite in the synthesized product, demonstrating
-the predominance of the LTA structure. X-ray fluorescence analysis
-identified aluminum and silicon oxides, indicating the predominance
-of kaolinite in the composition of the waste. Additionally, after
-ion exchange, the Na&lt;sub&gt;2&lt;/sub&gt;O content decreased from 21.9 to 9.6%,
-while 10.3% CaO was identified in zeolite 5A, both of which were associated
-with the structure-directing agents. The Raman spectra of zeolites
-4A and 5A showed similar vibrational profiles, indicating preservation
-of the zeolitic structure after modification. The micrographs revealed
-the formation of cubic crystals characteristic of zeolites 4A and
-5A, as well as spherical sodalite forms. In the thermal analysis,
-the waste exhibited dehydroxylation as the main transformation, whereas
-the zeolites showed transformations associated with water loss and
-phase transitions. In the application for copper ion adsorption, both
-zeolites exhibited favorable adsorption and an increase in adsorption
-capacity with increasing temperature. Zeolite 4A showed the higher
-experimental adsorption capacity, reaching 755.64 mg/g at 55 °C,
-whereas zeolite 5A reached 430.43 mg/g at the same temperature. These
-results demonstrate the potential for semipilot-scale zeolite production
-from kaolin waste and indicate that the use of the heat released by
-NaOH dissolution may constitute a strategy for supplying thermal energy
-during the hydrothermal step. Thus, this study provides support for
-the development of larger-scale zeolite synthesis routes with reduced
-dependence on external heating during the hydrothermal step, while
-also contributing to the valorization of a mineral waste.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Aquatic Plant Biomass
-as an Underused Feedstock for
-Biorefinery: Resource Characteristics, Conversion Pathways, and Sustainability
-Trade-Offs</title>
-<link>https://pubs.acs.org/acsodf/article/doi/10.1021/acsomega.6c07901/5498626/Aquatic-Plant-Biomass-as-an-Underused-Feedstock</link>
-<guid>http://dx.doi.org/10.1021/acsomega.6c07901</guid>
-<pubDate>Tue, 22 Dec 2026 15:00:41 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/pap/10.1021_acsomega.6c07901/1/m_ao6c07901_0005.png?Expires=2147483647&amp;amp;Signature=4b39jxs-xMR0PFqLDkdOY3lHRl53KKdZs6gfmlwR0pU3l7kDyezHQrI9PQt61pRn98Ykjerh-IMBbUFESRxjL2JSY2vubOOb1hYHCFA0YAqxfJK1i0GtdCiMV8gtSKCvZQdJ-QH59rqdZEK0BJYwqyQ2bXuvrG5VtsNViEHr-~tITzSHKZgoEVxm-t6gC61vQsX9q3yH9WixiGHdMqqkyRVgKS~moMkJRkPgU3lfYgP62hK2wdIRn3EkzpaM9c~Gj8DY~NZejTG3H2DRYTFZ-0BBCZXQPjs3Wuy3GbNI3Cz0ZG2WqJ7o7n7-ZlV~E3E9j5K9ytyFJvfUTkDAn45j5Q__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Aquatic Plant Biomass
-as an Underused Feedstock for
-Biorefinery: Resource Characteristics, Conversion Pathways, and Sustainability
-Trade-Offs" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Aquatic plants are increasingly considered for biorefinery
-applications,
-but their conversion potential is often judged from isolated product
-yields without sufficient attention to feedstock heterogeneity, wet-biomass
-logistics, residue fate, and system boundaries. This focused review
-examines aquatic plant biomass as both a resource-management output
-and an underused feedstock for bioenergy, biobased chemicals, hydrocolloids,
-carbon materials, and nutrient-recovery products. The review synthesizes
-composition data, representative conversion performance, techno-economic
-and life-cycle evidence, deployment status, and sustainability trade-offs
-across floating freshwater plants, submerged and emergent macrophytes,
-and marine macroalgae. Aquatic biomass differs from conventional terrestrial
-lignocellulosic residues through high moisture content, low bulk density,
-variable ash and mineral fractions, low to moderate lignin in many
-species, strong site dependence, and species-specific macroalgal polysaccharides.
-These properties can favor wet-compatible routes such as anaerobic
-digestion, hydrothermal processing, wet extraction, and selected fermentation
-systems when product requirements and residue management are compatible;
-drying-intensive conversion and long-distance supply require separate
-logistical and energy justification. An original trait-to-route diagram,
-a feedstock-specific decision table, and a staged research roadmap
-make the route-selection logic explicit. Reported cost and greenhouse-gas
-advantages depend strongly on cultivation or collection, solids loading,
-product recovery, coproduct credits, and residue management, so cross-study
-rankings require aligned boundaries. Harvesting, dewatering, storage,
-washing, pretreatment, product recovery, and residue fate can change
-the interpretation of reactor-level yield data. Nutrient recovery
-may become pollutant transfer if metals, salts, or organic contaminants
-are not tracked through digestate, compost, char, ash, and process
-water. Future aquatic plant biorefineries should therefore report
-both dry-basis and wet-basis indicators, classify biomass by source-water
-quality, define avoided-impact credits transparently, and select product
-routes according to composition, moisture, contamination risk, and
-local management function.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Edge-Topology-Controlled
-Quantum Transport in ZPS-Graphene
-Nanoribbons: From Near-Ohmic Conduction to Negative Differential Resistance
-via Ring-Selective Passivation</title>
-<link>https://pubs.acs.org/acsodf/article/doi/10.1021/acsomega.6c10662/5498608/Edge-Topology-Controlled-Quantum-Transport-in-ZPS</link>
-<guid>http://dx.doi.org/10.1021/acsomega.6c10662</guid>
-<pubDate>Tue, 22 Dec 2026 14:00:39 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/pap/10.1021_acsomega.6c10662/1/m_ao6c10662_0012.png?Expires=2147483647&amp;amp;Signature=XYbLfmehUGTyKL23-7nt5Y8JRzGVobaki9oFtvoZ2C8RZPekEH7BU3K7pD8WWpM8Vxc9BQ10a3sYI8KyKgr7tSy~M95~2MeUVZaBTtAO80RzI-pu79eTElydYy9pnG4Ip5NnwbKACwv0gLj9V8uJuuxDvhHzzNHgLHcTX44L-W31VNm16a5JTNor3fdhWh84Rsmz~DM0cp0DNoWrQi~BKnHzmWjHgmbsmU0R0D~6ah4DMeC9iugo5RLxytKscBhTru0YfbZjisH8l4FLi77whPJLef8nv3MMeh1ihiMUEeGrUw3g51noh2S0kEINovCak3R03w9LM2c8I8EW4~OTXA__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Edge-Topology-Controlled
-Quantum Transport in ZPS-Graphene
-Nanoribbons: From Near-Ohmic Conduction to Negative Differential Resistance
-via Ring-Selective Passivation" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Eight hydrogen-passivated nanoribbon terminations of
-the ZPS-graphene
-allotrope, a two-dimensional sp&lt;sup&gt;2&lt;/sup&gt; carbon lattice built from
-quadrilateral, pentagonal, hexagonal, and decagonal rings, are studied
-by density functional theory combined with the nonequilibrium Green’s
-function (DFT/NEGF) formalism. Vibrational spectra of the seven metallic
-terminations provide predicted IR and Raman fingerprints for future
-experimental identification. Seven terminations are metallic and one
-is semiconducting with a gap near 1.1 eV, showing that edge-ring coordination
-alone switches the electronic character of this allotrope. Among the
-metallic devices, four distinct transport responses emerge from a
-single carbon backbone without doping or heteroatom substitution:
-near-ohmic conduction, negative differential resistance, complex conductance
-with several features, and bias-activated threshold conductance. Eigenchannel
-decomposition traces these responses to termination-dependent depletion
-or activation of the dominant transmission channel. The current at
-1.0 V varies by more than an order of magnitude across the seven terminations
-and follows the ring type at the edge rather than the crystallographic
-cutting direction. These results establish edge topology as a design
-parameter for programming multiple device functions into a single
-two-dimensional carbon allotrope, and a synthesis route via on-surface
-chemistry on Au(111) is proposed for experimental realization. A comparison
-with five-cell scattering regions shows that the near-ohmic, bias-activated,
-and complex responses are retained, whereas the NDR of ZPSNR-2H disappears
-and the NDR of ZPSNR-PD persists, with its PVCR decreasing from 1.7988531
-to 1.5988004.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Effect of GLDA-Containing
-Organic Acid Systems on
-Wormhole Formation in High-Temperature Tight Carbonate Cores</title>
-<link>https://pubs.acs.org/acsodf/article/doi/10.1021/acsomega.6c09781/5498607/Effect-of-GLDA-Containing-Organic-Acid-Systems-on</link>
-<guid>http://dx.doi.org/10.1021/acsomega.6c09781</guid>
-<pubDate>Tue, 22 Dec 2026 14:00:39 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/pap/10.1021_acsomega.6c09781/1/m_ao6c09781_0010.svg?Expires=2147483647&amp;amp;Signature=dz0JnMAaMKpnOO--jh~ITPs4wlEV0q90-Ex-UDO2kg2r949C9Vz6oAGsmyZVBbzTP3tEnFscfyJwf~WtuwqYm~rWu9G-bMR-c-3VbaIuxYWJAuBv-vtngu~lwWyGyVzdxHsgqzf8xogs7QxVghI64vRyNZgO2OEm7TA-62B6vp635G~34h~H9N17~vQGwkKNWL07cMr~yVmvoGor7N56LtNOl~C03vBcKYUgjSXz-p3Mr8kSIURcFNxoGkSr2WsrFqbCyrz6-6hi24P8ZtUR0MUuZjHe0Z-Fui3bRSRLvkzS0yt1-BcHyTk8x1IvLL4-vG34jwnW7sdtTABpmwSANw__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Effect of GLDA-Containing
-Organic Acid Systems on
-Wormhole Formation in High-Temperature Tight Carbonate Cores" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Tight carbonate reservoirs in the Sarawak Basin require
-stimulation
-fluids that can generate efficient wormholes under high-temperature
-conditions while minimizing acid volume and operational risk. In this
-study, we evaluate the impact of tetrasodium glutamate diacetate (GLDA)
-on wormhole formation in an organic acid system designed for high-temperature
-matrix acidizing of tight carbonate cores. Two stimulation fluids
-were compared: Formulation A, comprising a proprietary organic acid
-blend with corrosion inhibitor and demulsifier, and Formulation B,
-which incorporates 10 wt % GLDA in addition to the same organic acid
-system. Coreflood experiments were conducted on Indiana limestone
-cores (permeability &amp;lt;10 mD, porosity &amp;lt;20%) at 140 °C under
-simulated reservoir stress conditions using injection rates of 1,
-3, and 5 mL/min. Fluid performance was assessed by differential pressure
-response, pore volume to breakthrough (PVBT), time to breakthrough
-(TBT), effluent cation analysis by ICP-OES, and postflood wormhole
-morphology characterized by high-resolution microcomputed tomography
-(micro-CT). Across all injection rates, Formulation B exhibited lower
-reported PVBT values than Formulation A, with the largest relative
-difference at 3 mL/min (3.2 versus 4.4 PV; approximately 27%). For
-Formulation B, the reported PVBT was 3.2 at both 1 and 3 mL/min, while
-TBT decreased from 61 to 20 min, identifying 3 mL/min as a favorable
-operational compromise rather than a unique minimum-PVBT optimum.
-Effluent analysis showed higher Ca and Fe concentrations for Formulation
-B, consistent with a contribution from metal complexation, although
-individual chemical and transport effects were not independently resolved.
-Qualitative micro-CT classification indicated dominant wormholes for
-Formulation B at all rates, whereas Formulation A exhibited a ramified
-morphology at 5 mL/min. The results support the comparative performance
-of this GLDA-containing proprietary formulation under the tested conditions.
-A reaction–transport framework is discussed, while formulation-specific
-kinetic parameters and field-scale operating conditions remain to
-be established.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Terahertz Radiation
-Scattering by Size-Dependent Grains:
-Time-Domain Spectroscopy vs Digital Terahertz Holography</title>
-<link>https://pubs.acs.org/acsodf/article/doi/10.1021/acsomega.6c10993/5498602/Terahertz-Radiation-Scattering-by-Size-Dependent</link>
-<guid>http://dx.doi.org/10.1021/acsomega.6c10993</guid>
-<pubDate>Tue, 22 Dec 2026 14:00:39 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/pap/10.1021_acsomega.6c10993/1/m_ao6c10993_0011.png?Expires=2147483647&amp;amp;Signature=lvVWcoQbWfBKqyEQ2UF8rpgZvMx~8TdKKQcdALbraJ5OFezOfa~zb7E2MzvqsWPQBQevX9BZ6jm5jGy~WsBH53k98sUC538aLStQWPs5SQR01a62eMDZQ24eWW7DogWNS0vbpH82h1a3Ezfc~lQLA-mFOjGed1v7qaNDUnTDXLSBjsIwBKwfzE0cmwhMc7IYHY1ll8TKQS1qxT731gHmFNKDDGmovwkQo9Pg8EAUIWvUR79jT2ju57rY44atV5kDG~nvAj52CbugOCYr-oADfQPZQRO2ruOzsRpIQL3jcZenXULYxEDCE2oMGxflyJVbTDAPHlpwBV-gH9c4zLlEgg__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Terahertz Radiation
-Scattering by Size-Dependent Grains:
-Time-Domain Spectroscopy vs Digital Terahertz Holography" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;The propagation of terahertz (THz) waves in nonuniformly
-random
-media is a topic of strong interest to the imaging and spectroscopic
-communities not only because of the fact that multiple scattering
-can assist to the appearance of a rich variety of phenomena such as
-light localization or diffuse photon effects but also for very practical
-interest when the investigated objects are spatially nonuniform. As
-a rule, it broadens spectral lines and reduces quality of images;
-thus, it is of particular interest for deep and versatile understanding
-on scattering-induced effects in nonuniform random media. This study
-covers this gap via a comprehensive investigation of THz radiation
-scattering in granular materials of different sizes employing THz
-time-domain spectroscopy, digital THz holography, and applying discrete
-dipole approximation modeling as a theoretical tool. Sugar grains
-were selected as an item for the investigation and classified into
-four size categories, enabling thus a direct correlation between grain
-dimensions and their induced THz light scattering behavior. The discrete
-dipole approximation simulations predicted that the effective scattering
-frequency shifts to lower values as particle size increases, accompanied
-by a stronger forward-directed scattering. The THz time-domain spectroscopy
-measurements confirmed this prediction and revealed the pronounced
-size-dependent signal drop due to scattering occurring near 0.60 THz,
-0.80 THz, 1.44 THz, and 1.83 THz for grains with the mean size of
-654 μm, 368 μm, 212 μm, and 121 μm, respectively.
-The THz time-domain spectroscopy experiments in reflection mode revealed
-decreasing intensity gradient fluctuations from large to small grains,
-indicating reduced scattering for the subwavelength structures. The
-THz digital holography at 0.6 THz visualized amplitude and phase distortions
-strongly expressed for grains comparable to the THz wavelength. These
-results demonstrate that the combination of THz time-domain spectroscopy
-and spectroscopic imaging together with digital THz holography provides
-a powerful framework for scattering characterization in heterogeneous
-materials and nonuniform random media.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Mirror-Image Evasin
-as a Surrogate of Mirror-Image
-Chemokine Receptor for Binding Analysis</title>
-<link>https://pubs.acs.org/acsodf/article/doi/10.1021/acsomega.6c11579/5498578/Mirror-Image-Evasin-as-a-Surrogate-of-Mirror-Image</link>
-<guid>http://dx.doi.org/10.1021/acsomega.6c11579</guid>
-<pubDate>Tue, 22 Dec 2026 14:00:39 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/pap/10.1021_acsomega.6c11579/1/m_ao6c11579_0007.png?Expires=2147483647&amp;amp;Signature=4~oUYCHXshFPru41-jJ6aapEGACzlj47~VNSwMXexjdmDrH3Q5-JwzIsauBQqWaIUMfX7cpcmhya89UJNunz3aGLnE6o~2dD11Be~-OQTlXMBYhrOeCz-nUzGgsO7nGszOn2YiK5f8JxyUvpe1dqmR-gHDkwPuabzhItLySbHxjHk1DDVFjzr1bsh-UWHVatN1aOzGCzlZv6X1m~8~Ue-~1bwDJF3~I8Y4i5TUkE8NJZPpQS5l2UhDfI6DvmojRJhqT3l8QmTA2ca84z9xSjz87vOHlucn07XwRgl2mS3ai5CZizCDzEg-99JLUAj0DUrgydowyvOZ-wWb5P-HuSeA__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Mirror-Image Evasin
-as a Surrogate of Mirror-Image
-Chemokine Receptor for Binding Analysis" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Chemokines are immune-relevant secretory proteins and
-are attractive
-therapeutic targets. Exploring mirror-image chemical space, for example,
-by screening against synthetic mirror-image chemokines (&lt;span style="text-transform:lowercase;font-variant:small-caps;"&gt;d&lt;/span&gt;-chemokines), is an attractive approach for discovering antichemokine
-agents with unique biological properties. Mirror-image screening requires
-concise synthesis of the target &lt;span style="text-transform:lowercase;font-variant:small-caps;"&gt;d&lt;/span&gt;-chemokines, and validation
-of the inhibitory activity of the hit compounds against chemokine–chemokine
-receptor interactions is important. In this study, we developed a &lt;span style="text-transform:lowercase;font-variant:small-caps;"&gt;d&lt;/span&gt;-protein of evasin, a chemokine-binding small protein secreted
-in tick saliva, as a functional mimic of a synthetically inaccessible &lt;span style="text-transform:lowercase;font-variant:small-caps;"&gt;d&lt;/span&gt;-chemokine receptor. Synthetic &lt;span style="text-transform:lowercase;font-variant:small-caps;"&gt;d&lt;/span&gt;-evasin recognized &lt;span style="text-transform:lowercase;font-variant:small-caps;"&gt;d&lt;/span&gt;-chemokines stereoselectively, indicating that the structure
-of the synthetic &lt;span style="text-transform:lowercase;font-variant:small-caps;"&gt;d&lt;/span&gt;-evasin was correctly folded. &lt;span style="text-transform:lowercase;font-variant:small-caps;"&gt;d&lt;/span&gt;-Evasin was used to evaluate the inhibitory activity of &lt;span style="text-transform:lowercase;font-variant:small-caps;"&gt;d&lt;/span&gt;-chemokine-binding protein binders against &lt;span style="text-transform:lowercase;font-variant:small-caps;"&gt;d&lt;/span&gt;-chemokine binding
-with its cognate receptor. The results suggest that &lt;span style="text-transform:lowercase;font-variant:small-caps;"&gt;d&lt;/span&gt;-evasin
-may be a valuable probe for hit validation of potential chemokine
-inhibitors through mirror-image screening.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Lightweight and
-Load-Bearing MXene-Based Actuator
-with Favorable Deformation and Electromagnetic Interference Shielding
-Performance</title>
-<link>https://pubs.acs.org/acsodf/article/doi/10.1021/acsomega.6c09586/5498196/Lightweight-and-Load-Bearing-MXene-Based-Actuator</link>
-<guid>http://dx.doi.org/10.1021/acsomega.6c09586</guid>
-<pubDate>Tue, 22 Dec 2026 12:00:41 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/pap/10.1021_acsomega.6c09586/1/m_ao6c09586_0011.png?Expires=2147483647&amp;amp;Signature=a3tqQEtgmXrInThGbGyV-dPebZFYcEobK170u83CDiSm13~0PHSMlNFIERBzlo~FEZnaziJC5~O5aG9nU4m5BBBinBYopL3Zs0y7ZAotSUSHPnIUHDqbUzftNOZZJ2jTrRk908dzlGde9vo3QWyfcj5omnFg~E0WB~qkR27Mokq1p~ycy8o-JwHP3~qWbHWCnCi8h-wDPKzYsffXgZHUHc7UdjAfUtP8xfJRho18N65TPYpB6f-5bhKFya2GKs3kk85Y5faUjNY8x53OVmP-YfMGBvzCyqtrmToktraxz-ule~mHZUtva5dgU2n1o5MgzvTrYOXYgGKlzVZuPi5F7g__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Lightweight and
-Load-Bearing MXene-Based Actuator
-with Favorable Deformation and Electromagnetic Interference Shielding
-Performance" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Conventional soft actuators suffer from inherent technical
-limitations,
-including excessive weight, insufficient mechanical strength, and
-poor heat resistance and flame retardancy. Herein, a lightweight,
-load-bearing, and multifunctional soft actuator is rationally designed
-and fabricated. Microcellular thermoplastic polyurethane (TPU) films
-are fabricated through a green and eco-friendly supercritical carbon
-dioxide (CO&lt;sub&gt;2&lt;/sub&gt;) foaming technology. Subsequently, soft actuators
-are constructed by integrating MXene films with microcellular TPU
-films and melamine foams, achieving a low density of approximately
-0.2 g/cm&lt;sup&gt;3&lt;/sup&gt;. The optimized composite ratio between melamine
-foam and microcellular TPU film effectively balances the lightweight
-characteristic and mechanical bearing capacity of the actuator, endowing
-it with favorable deformability and adaptive flexible grasping performance.
-The fabricated actuator can achieve an electrothermal bending angle
-of up to 80°, and its internal conductive network remains intact
-under continuous bending and folding deformation. Moreover, the actuator
-can stably grasp static loads more than 12 times its own weight. Notably,
-the soft actuator delivers excellent electromagnetic interference
-(EMI) shielding performance while maintaining favorable actuation
-and load-bearing capability, and it also possesses desirable thermal
-insulation and flame-retardant properties.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Injectable, Osteogenic,
-and Angiogenic Bone Putty
-for the Treatment of Avascular Bone Necrosis</title>
-<link>https://pubs.acs.org/acsodf/article/doi/10.1021/acsomega.6c10991/5498140/Injectable-Osteogenic-and-Angiogenic-Bone-Putty</link>
-<guid>http://dx.doi.org/10.1021/acsomega.6c10991</guid>
-<pubDate>Tue, 22 Dec 2026 12:00:41 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/pap/10.1021_acsomega.6c10991/1/m_ao6c10991_0014.png?Expires=2147483647&amp;amp;Signature=oWP65yQVlfr0jbORqHI1W9LT4GosnnsgCoUC07JTXkCxvr8Tm2x7qC0otOXbHiBqrAei4BpA0KdN6TgTa0TnV4DRqTxJsfEMuz2y00yvaOytg~XBZPaUmDv327AdXdFJnVBx~3NThy4OjQ0rJFZQKOFoqXcdYnkP5do6HCS9Ugy7rFx9gxN8FLoK2W~xDqTBEw7Uf4C0d5YXCbKRdYw19ldV-feKH7ePEJ6dH5gDpOMNkG9zRJr6ziKDusQrEmW9Wl4UkVwTqlCbeNY~29kH6CmuaWv8DZxUlz0WRGyKtysF0qV8P-402e92usfaek3fu0sw02TBJGoHKDfDguljZg__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Injectable, Osteogenic,
-and Angiogenic Bone Putty
-for the Treatment of Avascular Bone Necrosis" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Avascular necrosis
-(AVN) is a condition in which the blood supply
-to a part of the bone is disrupted, causing the tissue to die. Functional
-biomaterials with osteogenic and angiogenic properties are crucial
-to bone tissue engineering. This study reports the synthesis and characterization
-of an injectable bone substitute in a putty form, composed of demineralized
-bone matrix (DBM), chitosan (CS), nitric oxide (NO), and Whitlockite
-nanoparticles (nWH) as a treatment for AVN. Three control systems,
-namely, CS-DBM, CS-DBM-NO, and CS-DBM-nWH, were also synthesized alongside
-the final CS-DBM-NO-nWH putty. The synthesized putties were characterized
-using scanning electron microscopy (SEM), X-ray diffraction (XRD),
-energy-dispersive X-ray spectroscopy (EDAX), and Fourier transform
-infrared (FTIR) along with injectability, inversion, and confinement
-tests. SEM images revealed the presence of nWH in the nWH-containing
-systems. FTIR, EDAX, and XRD further confirmed the elemental composition,
-functional groups, and lattice structures of each component. Rheological
-and injectability studies showed that the putties showed shear thinning
-properties and were injectable. Cell viability, attachment, and osteogenic
-studies were conducted on rat mesenchymal stem cells to assess the
-biocompatibility and osteogenic efficacy of the putties. The osteogenic
-potential of the putty systems was confirmed via biomineralization
-(alizarin red staining), and the expressions of osteogenic markers
-including RUNX2 and ALP were also analyzed. The angiogenic potential
-of the putty systems was assessed using human umbilical vein endothelial
-cells by performing a tube formation study and migration assay. Together,
-these findings suggest that the developed CS-DBM-NO-nWH putty is a
-promising biomaterial for bone regeneration in AVNs.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Marine-Derived
-Biomaterials as Bone Fillers and Scaffolds</title>
-<link>https://pubs.acs.org/acsodf/article/doi/10.1021/acsomega.6c10785/5498139/Marine-Derived-Biomaterials-as-Bone-Fillers-and</link>
-<guid>http://dx.doi.org/10.1021/acsomega.6c10785</guid>
-<pubDate>Tue, 22 Dec 2026 12:00:41 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/pap/10.1021_acsomega.6c10785/1/m_ao6c10785_0007.png?Expires=2147483647&amp;amp;Signature=bMFeE7E6i-xd2sBslWXBTfNjIMOVbwoQfq6H0quMSODQ0HAN~24U-ahsp0DpnDJbw5GqEvK3Gd43btwHMVG~g0-N~AFc6CcVUq4qAUd-O~j78~VT7PgueZU1xm4AH~FMAwBlIfb0Xkvish~ljpYnLcsm2YLpY-aaez1mtCG4gPAtU3RW84D46WMCcsPy0d~pt-RG1skTcUumRZmTJtVZkHCoP9LCQs3Fri4Z00HvLseUS~LzdTu6oXqvthwUsQ-CkH1VCb1wXf~VD4Jvypqjputd5l9izn6cXBOZqFHMPgoWn2TCGVNVyAqMmdEiXn-qz4ARYEoxO7mzjCP8KgyoDA__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Marine-Derived
-Biomaterials as Bone Fillers and Scaffolds" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;The need for effective bone graft substitutes is growing
-quickly
-because of the rising incidence of bone defects associated with age
-and complex trauma cases. To replicate the architecture and function
-of native bone tissue, diverse fabrication techniques are employed
-to engineer biomimetic scaffolds and fillers from naturally derived
-materials. Among these, marine-derived biomaterials have emerged as
-a highly potent class because of their outstanding biocompatibility,
-minimal immunogenicity, biodegradability, and remarkable structural
-mimicry of the human extracellular matrix while bypassing mammalian
-pathogen risks. Notably, marine collagen, extracted from fish scales
-and skin, offers an extracellular matrix-like structure full of cell-binding
-motifs that promote osteoblast formation and adhesion. Marine chitosan,
-produced by deacetylating chitin from crustacean shells, has inherent
-antibacterial properties, is biodegradable, and shares structural
-characteristics with glycosaminoglycans, which helps in the production
-of the bone matrix and tissue regeneration. Alginate from brown algae
-creates hydrated three-dimensional matrices for bone regeneration,
-cell encapsulation, and nutrition transfer. Coral-derived biomaterials
-offer an osteoconductive support and promote vascularized bone regeneration
-because of their calcium carbonate architecture, which closely resembles
-cancellous bone. Herein, this review provides a comprehensive evaluation
-of marine-derived hybrid composite scaffolds and bone fillers, focusing
-on their mechanical performance, cell-supportive characteristics,
-and osteoconductive potential. In addition, we address critical translational
-constraints like batch-to-batch variability, sterilization and processing
-challenges, and regulatory barriers that currently limit widespread
-clinical adoption.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Analytical Standardization
-of  Glinus oppositifolius  Using HPLC-PDA and RSM-Optimized
-Extraction with Systems Pharmacology
-and Molecular Simulation of OSCC-Related Targets</title>
-<link>https://pubs.acs.org/acsodf/article/doi/10.1021/acsomega.6c11027/5498128/Analytical-Standardization-of-Glinus</link>
-<guid>http://dx.doi.org/10.1021/acsomega.6c11027</guid>
-<pubDate>Tue, 22 Dec 2026 11:00:43 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/pap/10.1021_acsomega.6c11027/1/m_ao6c11027_0016.png?Expires=2147483647&amp;amp;Signature=34VpB58fQhVE2H1qR-FxCyjoJ-ndq4vkauOtlYr78O4uycG8j9jF8mZuk9g2q3-C-V82LghF5jL2NjFNNuMZYfA7Q5rxtQpw2w9FwIMxdCGq6ub2tE~1~VI7AJvKTkzvgVlqvS9KKe4a8-9etpfw5BR-Bq6m8THmC0l6-ldqjEIA0SiwgJRPmVgmNMqysjpv97RmKLuw4w7mNUFfQLxdor7yN-V7lodXQDJBLEzWZZMFD5u8RaGNyQgqWJhZ856EHG~D85JOgyQSKsZy3x7e-2vTGhyOvp3nZux4Qp1IVDt9IyhC5w0xuTd822ufy106pYCHA3-Cr-3FIdlf7BFvkw__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Analytical Standardization
-of  Glinus oppositifolius  Using HPLC-PDA and RSM-Optimized
-Extraction with Systems Pharmacology
-and Molecular Simulation of OSCC-Related Targets" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;&lt;span style="font-style:italic;"&gt;Glinus oppositifolius&lt;/span&gt; (L.) Aug. DC.
-(GOL) is a
-Vietnamese medicinal herb for which integrated analytical standardization
-and mechanism-oriented evaluation remain limited. This study combined
-pharmacognostic authentication, HPLC-PDA marker analysis, response-surface
-optimization of ultrasound-assisted extraction, and OSCC-oriented
-systems pharmacology. Botanical identity was documented by macroscopic,
-anatomical, powder-microscopic, and thin-layer chromatographic criteria.
-Vitexin and apigenin were separated at approximately 10.06 and 17.31
-min, respectively. Matrix-matched calibration was linear over 1.05–147
-μg/mL for vitexin and 0.17–50 μg/mL for apigenin
-(R&lt;sup&gt;2&lt;/sup&gt; = 0.9959 and 0.9986), with LOD/LOQ values of 0.02/0.06
-and 0.08/0.13 μg/mL. Vitexin met the predefined accuracy and
-precision criteria and is proposed for quantitative determination,
-whereas apigenin, a trace constituent (∼4 mg/kg) with greater
-recovery and precision variability, is supported only as a screening-level
-estimate. RSM identified a practical extraction region near 40 mL/g,
-10 min, and 50 kHz, with 50 kHz used in the final routine procedure.
-Transcriptomic-network integration identified 64 shared OSCC-related
-targets, with PTGS2, MMP9, MMP2, EGFR, and CXCL12 as major hubs. Vitexin
-showed the most favorable exploratory docking score for PTGS2 in the
-tested panel (−8.105 kcal/mol), and molecular dynamics analysis
-supported persistence of the docked complex in a computationally identified
-cavity. The workflow provides a quality-control framework for GOL
-(quantitative for vitexin; screening-level for apigenin) and a testable
-computational hypothesis rather than direct evidence of anti-OSCC
-efficacy.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Optimization of
-Rose Bengal-based Visible Light Cross-Linking
-for High-Efficiency GelMA Bioinks in 3D Bioprinting</title>
-<link>https://pubs.acs.org/acsodf/article/doi/10.1021/acsomega.6c08743/5498083/Optimization-of-Rose-Bengal-based-Visible-Light</link>
-<guid>http://dx.doi.org/10.1021/acsomega.6c08743</guid>
-<pubDate>Tue, 22 Dec 2026 11:00:43 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/pap/10.1021_acsomega.6c08743/1/m_ao6c08743_0008.png?Expires=2147483647&amp;amp;Signature=wl92pHZuuUO-jceIVtEJ~ZA6Az01~hUEEzf0mjkPPcGq9qPSKPMYxTeJBwYUTQx1SiuCPsmbd3KAAhyXZiu0uZPJ-qjCHGReorYn9~zvxSg54m83GG~gYRETiGtMbplRuAltKVKYKkTqEgGk0Pkfe6dXnM~VQcetjVByotm7MrHrv-u0u5MRqnIczMlclrlPJGi1rk9sFIzooNtMjEThsgNzIRZgF0YFCF5DXm63RlqT-hJA7VQmre58wPIFV6UH-ZBkUqgHsx9ICGENf7MfJN4u6y1UekU3ZEsmyjmQsS~5JCmNB2OZsvATMitZzmlapO2h6VME9g19l3zwuYdVHw__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Optimization of
-Rose Bengal-based Visible Light Cross-Linking
-for High-Efficiency GelMA Bioinks in 3D Bioprinting" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Achieving rapid cross-linking while preserving cell viability
-remains
-a challenge in 3D bioprinting. Here, we report a visible-light photo-cross-linkable
-gelatin methacryloyl (GelMA) bioink using Rose Bengal (RB) as a metal-free,
-low-cost photoinitiator, with triethanolamine (TEA) as a co-initiator
-and N-vinyl-2-pyrrolidone (NVP) as a reactive comonomer. Using RB
-concentrations as low as 10 μM, the system enables rapid cross-linking
-under mild visible-light (483 nm) irradiation exposure of 16.7 mW
-cm&lt;sup&gt;–2&lt;/sup&gt; for 30–60 s. After applying thermal
-preconditioning, we identified a bioink formulation (10% w/v GelMA,
-10 μM RB, 0.5% w/v each of TEA/NVP) that combined high printing
-fidelity with cytocompatibility. Encapsulated human adipose-derived
-mesenchymal stem cells (hASCs) showed &amp;gt;90% viability immediately
-after
-bioprinting and remained above 85% after 14 days in culture. Although
-RB exhibited concentration-dependent phototoxicity in 2D cultures,
-hASCs encapsulated in the selected bioink and bioprinted maintained
-high viability and an organized cytoskeleton under the tested conditions.
-Moreover, hASCs preinduced toward adipogenic differentiation showed
-progressive lipid accumulation over 25 days after bioprinting, indicating
-continued adipogenic maturation. Altogether, these findings demonstrate
-the potential of the RB-mediated visible-light cross-linking system
-as a rapid, cytocompatible, and cost-effective strategy for biofabricating
-cell-laden GelMA constructs for tissue engineering.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Hemolytic, Antimicrobial,
-and Antiproliferative Evaluation
-of Wasp-Derived Dominulin Peptides and Their Shortened Analogs</title>
-<link>https://pubs.acs.org/acsodf/article/doi/10.1021/acsomega.6c08320/5498030/Hemolytic-Antimicrobial-and-Antiproliferative</link>
-<guid>http://dx.doi.org/10.1021/acsomega.6c08320</guid>
-<pubDate>Tue, 22 Dec 2026 09:00:42 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/pap/10.1021_acsomega.6c08320/1/m_ao6c08320_0011.png?Expires=2147483647&amp;amp;Signature=E31GCZ-tYFLnl-pISoxAhAtZRwfXiqmUBGZaV8h3phuB35hPNmkMy57Zjt2No-9eWiz6jZ08Vtb7fApBiCqEyK7o3qx53n-ztlC0opKHImUeher0D88Au8E5XdI7U9owxOZVTrVXgQdLXGLwAAfWoT5nE7thdHL09ZuuXiALAB8NAaX87yZgoy-RdaW90~35AF4q1eufqtdXEDgM7wwKIKrtxW3Qf8S5uySzgxrkkJTfMlNnTRE0Eg0-DioqDVTR9n17F0k908crCUrq8goYcbaNTOU8BoH9axafgGVNRKabeMwQHw7-OCzP6BMAJrm74MulX5V-s2qO13Yf8extQQ__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Hemolytic, Antimicrobial,
-and Antiproliferative Evaluation
-of Wasp-Derived Dominulin Peptides and Their Shortened Analogs" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Dominulin A (DomA) and Dominulin B (DomB) are 17-residue
-host defense
-peptides from the venom of the wasp &lt;span style="font-style:italic;"&gt;Polistes dominula&lt;/span&gt; and belong to the mastoparan family. We evaluated the hemolytic,
-antimicrobial, and antitumor activities of DomA and DomB and of their
-C-terminally truncated 14-residue analogs, 14-DomA and 14-DomB. Both
-native peptides were markedly hemolytic (HC&lt;sub&gt;50&lt;/sub&gt; = 5.0 and
-16.0 μmol L&lt;sup&gt;–1&lt;/sup&gt; for DomB and DomA, respectively),
-whereas truncation markedly reduced the hemolytic activity of the
-analogs (HC&lt;sub&gt;50&lt;/sub&gt; &amp;gt; 256.0 μmol L&lt;sup&gt;–1&lt;/sup&gt;).
-The native peptides were active against Gram-positive and Gram-negative
-bacteria, including the ESKAPE pathogens &lt;span style="font-style:italic;"&gt;Staphylococcus aureus&lt;/span&gt;, &lt;span style="font-style:italic;"&gt;Pseudomonas aeruginosa&lt;/span&gt;, and &lt;span style="font-style:italic;"&gt;Enterobacter cloacae&lt;/span&gt; (MIC =
-2.0–16.0 μmol L&lt;sup&gt;–1&lt;/sup&gt;); truncation lowered
-antibacterial potency (higher MICs) but, by markedly reducing hemolysis,
-increased the selectivity index (SI = HC&lt;sub&gt;50&lt;/sub&gt;/MIC), identifying
-14-Dom peptides as an antimicrobial scaffold with reduced hemolytic
-and cytotoxic activity &lt;span style="font-style:italic;"&gt;in vitro&lt;/span&gt;. In contrast, DomA
-and DomB─but not the analogs─showed strong antiproliferative
-activity against triple-negative (MDA-MB-231, 4T1) and hormone receptor-positive
-(MCF-7) breast cancer cells while sparing nontumorigenic MCF-10A cells
-(therapeutic index up to ∼15 for DomA) and reduced wound closure
-in tumor cell lines (an effect not separable from cytotoxicity). In
-a syngeneic 4T1 model, DomA and DomB reduced tumor mass without body-weight
-loss, overt hematological or biochemical toxicity, or splenomegaly
-at the doses tested (n = 5), and decreased tumor-cell proliferation &lt;span style="font-style:italic;"&gt;ex vivo&lt;/span&gt;. These behaviors are consistent with a proposed
-modular membrane-targeting mechanism (not directly tested here) in
-which a conserved cationic module mediates membrane binding and a
-C-terminal insertion module promotes membrane insertion; removing
-the latter would account for the loss of hemolysis and antitumor activity
-while retaining antibacterial activity. Overall, DomA emerges as a
-promising starting point for antimicrobial and antitumor development,
-and 14-Dom peptides as an antimicrobial scaffold with reduced hemolytic
-activity.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Fabrication of
-High-Performance Carbon-Based Microsupercapacitors
-through Ultraviolet Maskless Lithography and Ultrafast Lasers</title>
-<link>https://pubs.acs.org/acsodf/article/doi/10.1021/acsomega.6c12469/5498025/Fabrication-of-High-Performance-Carbon-Based</link>
-<guid>http://dx.doi.org/10.1021/acsomega.6c12469</guid>
-<pubDate>Tue, 22 Dec 2026 09:00:42 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/pap/10.1021_acsomega.6c12469/1/m_ao6c12469_0006.png?Expires=2147483647&amp;amp;Signature=rADyY6MUI4Dj8j~Zyp2Gy2EUHEYfi-yj8ecUL5eTHDAb-0gVVsgceMMtupSUpSOE0xdabruvyec-ngMkwG4c~hNqlUI4EFgqUWgHjGBubg4lvJlsQcWv3bl5yY52HXM1pX00iS7FTql1p2T7FCQvBWv87IcpNVUCuT6m2A0xQP4VoY-ncT6uaWAbyq2vrHAAe3y~Ttn2hF39IzHXGyjVL1txR~bWnCTMEXleI99QDVDXfZPzaufsR9~jHBgT9KNSenWvSPpu0yN3P834KMzYSFcCEUbc0K8-s4NbHxQFNHY4g6Md8OWmm-Acr1ysOR3xbZO9CAuTuPQKLPYMaj4WBg__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Fabrication of
-High-Performance Carbon-Based Microsupercapacitors
-through Ultraviolet Maskless Lithography and Ultrafast Lasers" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Microsupercapacitors are emerging power sources for miniaturized
-electronics. Direct laser carbonization of polymers offers a scalable,
-mask-free route for electrode patterning. However, this method suffers
-from rapid photothermal gas expansion, resulting in structural swelling
-with unwanted voids. To address this limitation, we present a lithography-assisted
-carbonization (LAC) strategy to directly fabricate high-performance
-supercapacitors via femtosecond lasers. By creating periodic microhole
-arrays on the precursor through ultraviolet lithography prior to carbonization,
-we establish efficient gas-venting pathways that regulate the release
-of volatile byproducts. These predefined microchannels effectively
-serve as gas vents to mitigate structural collapse. Furthermore, thermal
-simulations reveal that these microstructures elevate the localized
-reaction temperature, promoting a more thorough carbonization process.
-This dual-action mechanism ensures the formation of a dense and continuous
-conductive framework. Consequently, devices fabricated by the LAC
-strategy can reliably achieve an areal capacitance of 5.58 mF/cm&lt;sup&gt;2&lt;/sup&gt; at a voltage scan rate of 5 mV/s, representing a 37%–49%
-enhancement over the conventional direct femtosecond laser carbonization
-process. This improvement is attributed to improved ion transport
-kinetics and reduced equivalent series resistance. Our method, which
-is compatible with both rigid and flexible substrates, provides a
-robust solution for manufacturing high-performance, custom-designed
-microscale energy storage systems.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Two-Dimensional
-Visual Experimental Study of CO 2  Flooding above the Measured
-MMP after Water Flooding to a
-High Water-Cut Stage in a Heterogeneous Reservoir: A Case Study of
-the Xinghua Block</title>
-<link>https://pubs.acs.org/acsodf/article/doi/10.1021/acsomega.6c03617/5498021/Two-Dimensional-Visual-Experimental-Study-of-CO2</link>
-<guid>http://dx.doi.org/10.1021/acsomega.6c03617</guid>
-<pubDate>Tue, 22 Dec 2026 08:00:41 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/pap/10.1021_acsomega.6c03617/1/m_ao6c03617_0019.png?Expires=2147483647&amp;amp;Signature=zSHp81ZEWmF02oZK1r6S7TgR3LeNtnqvBkTGN0166LBaCZRCj81THQgp5DHC7GoMmS20I4qYhhkdIvBp66h5dQIji2tSWgMM9aKnDpFexzxWd-KQ-deQBItLkG5txM8DKaGOzTVnYGnPDUsOfxq3amWpo~6HXotejyCN2FiUmnq~-ogiMmSZ99QRjS-EZPG4kweVDJHRKciQsIPPmHUosVD1d8riybOcScZ1LtXtedh9NyXwnkiBl9vXqtIAmigl4ARxZFmoRypBu5tQwLckMzKOWLFZ3Wygq0h-49BKMEglKxh-mK23MGKTOfQu5Q8jXnmgNN6ffU8WVA~hgerAlQ__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Two-Dimensional
-Visual Experimental Study of CO 2  Flooding above the Measured
-MMP after Water Flooding to a
-High Water-Cut Stage in a Heterogeneous Reservoir: A Case Study of
-the Xinghua Block" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Preferential flow channels formed during water flooding
-strongly
-affect the subsequent performance of CO&lt;sub&gt;2&lt;/sub&gt; flooding in heterogeneous
-high water-cut reservoirs. In this study, a two-dimensional (2D) visual
-plate model representing the banded areal heterogeneity of the Xinghua
-Block in the Bayan oilfield, North China, was constructed to investigate
-the displacement behavior of water flooding followed by CO&lt;sub&gt;2&lt;/sub&gt; flooding conducted above the measured minimum miscibility pressure.
-The experiment was performed under a fixed injector-producer arrangement,
-with Well 3 as the injector and Wells 1, 2, and 4 as producers. During
-water flooding, injected water preferentially migrated along high-permeability
-bands and rapidly established dominant flow paths, resulting in early
-breakthrough and a final waterflood recovery factor of 32.36%. During
-subsequent CO&lt;sub&gt;2&lt;/sub&gt; flooding, the gas front largely inherited
-the preferential channels formed during water flooding, and gas breakthrough
-occurred successively at the producers. The total recovery factor
-increased to 53.74%, corresponding to an additional recovery of 21.38
-percentage points. Visual observations and production data indicate
-that the incremental oil was mainly mobilized from residual oil near
-the established flow paths and adjacent medium- to low-permeability
-regions, whereas severe gas channeling limited the late-stage displacement
-efficiency. These observations show path-dependent coupling between
-water flooding and subsequent CO&lt;sub&gt;2&lt;/sub&gt; flooding in the heterogeneous
-model, providing experimental evidence to inform CO&lt;sub&gt;2&lt;/sub&gt;-EOR
-design for high water-cut reservoirs.&lt;/span&gt;</description>
-</item>
-<item>
-<title>The Influence of
-Sedimentary Environmental Changes
-on Organic Matter Accumulation: The Longmaxi Formation in the Neijiang-Rongchang
-Area, Sichuan Basin, China</title>
-<link>https://pubs.acs.org/acsodf/article/doi/10.1021/acsomega.6c04117/5498010/The-Influence-of-Sedimentary-Environmental-Changes</link>
-<guid>http://dx.doi.org/10.1021/acsomega.6c04117</guid>
-<pubDate>Tue, 22 Dec 2026 08:00:41 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/pap/10.1021_acsomega.6c04117/1/m_ao6c04117_0014.png?Expires=2147483647&amp;amp;Signature=PMfsoHS9vcnxq5mwyxUD3JuSXTrEZkox-00~s~sAwbyLHOTX9j-LXGJNBircgRiP-o-n0vKuWHjh150eWG0cGcparlKiY7xT-PGeFi4pNXXuApRf-F5bz9v46H~dGi6LBTOxgAXOlAD9jtFAkuN3vrrVOM8basjczauc32uHqdMi50Snb1x1b2utJHQZmfeqKx~yDASL2~thb3N-XfBFdR-iPdoTyFo-1oCqRqtfej1ndpDdg13xPjVAKGZkGfMzQ5pMnE-2vDzIzSdqt2uXpzm32PrdvDlv4wVQZqWVUDergyXl1c4krWT3Tg6PZ1BM6DUpIhXr2k6d2~qC55weOw__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="The Influence of
-Sedimentary Environmental Changes
-on Organic Matter Accumulation: The Longmaxi Formation in the Neijiang-Rongchang
-Area, Sichuan Basin, China" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;The Lower Silurian Longmaxi Formation is one of the principal
-shale
-gas-producing intervals in the Sichuan Basin. However, the lithofacies
-differentiation and organic-matter enrichment mechanisms of the Wufeng–Longmaxi
-succession in the Neijiang–Rongchang area remain insufficiently
-understood, restricting the identification of favorable shale intervals.
-In this study, core samples from Wells W219 and R239 were investigated
-using petrographic observations, mineralogical analyses, total organic
-carbon measurements, and major- and trace-element geochemistry to
-reconstruct paleoenvironmental evolution and determine the controls
-on organic-matter enrichment. The Wufeng–Longmaxi succession
-is dominated by gray-black to black siliceous shale, followed by mixed
-and clay-rich shale. Quartz in the siliceous shale is derived from
-terrigenous input, siliceous organisms, including radiolarians and
-sponge spicules, and authigenic microcrystalline precipitation. The
-basal Long1–1 submember contains the most favorable siliceous
-shale, characterized by relatively high TOC contents, abundant biogenic
-silica, high paleoproductivity, relatively elevated paleosalinity,
-and anoxic to euxinic bottom-water conditions. These conditions promoted
-water-column stratification and organic-matter preservation, while
-relatively limited terrigenous input reduced clastic dilution. Upward
-from the middle–upper Long1–1 submember to the Long1–2
-submember, paleoproductivity and paleosalinity decreased, bottom waters
-became less reducing, and terrigenous input increased. Correspondingly,
-the lithofacies changed progressively from siliceous shale to mixed
-and clay-rich shale, accompanied by a marked decrease in TOC content,
-with an average of approximately 1.21% in the upper interval. Paleoclimate
-fluctuations from warm-humid to relatively dry-hot conditions further
-influenced weathering intensity and sediment supply but were subordinate
-to the combined effects of productivity, redox preservation, and terrigenous
-dilution. This study establishes a vertically differentiated organic-matter
-enrichment model for the Longmaxi Formation, in which high productivity
-provided the organic-matter source, saline and restricted waters enhanced
-stratification and preservation, and weak terrigenous input minimized
-dilution. The basal Long1–1 siliceous shale is therefore identified
-as the principal target for shale gas exploration in the Neijiang–Rongchang
-area.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Near-Infrared Light-Responsive
-CuS Photothermal/Photodynamic
-Therapy Combined with Fluorouracil Chemotherapy for the Treatment
-of Breast Cancer</title>
-<link>https://pubs.acs.org/acsodf/article/doi/10.1021/acsomega.6c10888/5498002/Near-Infrared-Light-Responsive-CuS-Photothermal</link>
-<guid>http://dx.doi.org/10.1021/acsomega.6c10888</guid>
-<pubDate>Tue, 22 Dec 2026 07:00:56 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/pap/10.1021_acsomega.6c10888/1/m_ao6c10888_0006.png?Expires=2147483647&amp;amp;Signature=NNqJqbpUAoIwvLOhdKc~ChfEf-pbJh2AhjPW2OhJmLYlqSWBNSZ2vTU7kxaW8Q2DEF1jZeAcz6~dX~EzwbtRQGZ3QJcvFnw0DrFtkWv3HZFlzaHrW159PdNHQKOxPR4Ardmrzc3ecnXxZ19-RTGyfwHQSp7WkTtqpmNrUpSwLhO-WJd90V2UAqHnjTPqs2AzR-rqhKv1D5-I~ncCq2WKoFZL~08FCBtjp8fOrbDngvPRhTyvIh0CpDvWyJvXv50V6FlKyslcwDGAMeVawdtnyE-VgC05Uf0NlxmT~I-~ISUS5kMiMgn7OLj2eVxnAp5AF9vjQFxI3VgfHXfdRuZxHw__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Near-Infrared Light-Responsive
-CuS Photothermal/Photodynamic
-Therapy Combined with Fluorouracil Chemotherapy for the Treatment
-of Breast Cancer" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;&lt;strong&gt;Background and Objective&lt;/strong&gt;: Breast cancer
-is one of
-the most common malignancies worldwide. Conventional fluorouracil
-(5-FU) chemotherapy is limited by drug resistance and systemic toxicity.
-Copper sulfide (CuS) nanoparticles exhibit photothermal and photodynamic
-effects under near-infrared (NIR) irradiation, offering synergistic
-antitumor potential. This study investigates the therapeutic efficacy
-and mechanisms of NIR-responsive CuS nanoparticles combined with 5-FU
-against 4T1 breast cancer. &lt;strong&gt;Methods&lt;/strong&gt;: CuS nanoparticles
-were synthesized hydrothermally and characterized. CCK-8 assay assessed
-cytotoxicity in MSCs and 4T1 cells. Flow cytometry, immunofluorescence,
-wound healing, Transwell, and colony formation assays evaluated apoptosis,
-proliferation, migration, and clonogenicity. A 4T1 tumor-bearing mouse
-model was established to assess tumor growth, histopathology, and
-metastasis, with mechanisms explored via metabolomics and transcriptomics. &lt;strong&gt;Results&lt;/strong&gt;: CuS nanoparticles were internalized by 4T1 cells
-and accumulated in lysosomes. Concentrations ≤ 50 μg/mL
-showed no MSC toxicity but induced concentration-dependent 4T1 cytotoxicity,
-enhanced by NIR and synergized with 5-FU. The combination group exhibited
-the highest apoptosis, strongest migration inhibition, and nearly
-complete suppression of colony formation. In vivo, it achieved the
-smallest tumor volume, lowest Ki67/PCNA expression, and nearly eliminated
-liver metastases without major organ damage. Metabolomics revealed
-reduced phospholipids and elevated ROS-related metabolites, with KEGG
-enrichment in glycerophospholipid and arachidonic acid pathways. Transcriptomics
-showed enrichment of MHC class II and immune-related pathways. &lt;strong&gt;Conclusion&lt;/strong&gt;: NIR-responsive CuS nanoparticles combined with
-5-FU significantly inhibit breast cancer growth and metastasis via
-triple synergistic mechanisms─direct cytotoxicity, metabolic
-interference, and immune activation─with favorable safety,
-providing experimental evidence for combined breast cancer therapy.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Machine Learning
-Prediction and Explainable AI Analysis
-of Bromothymol Blue Degradation by Hydrodynamic Cavitation-Based Advanced
-Oxidation Processes</title>
-<link>https://pubs.acs.org/acsodf/article/doi/10.1021/acsomega.6c09474/5497995/Machine-Learning-Prediction-and-Explainable-AI</link>
-<guid>http://dx.doi.org/10.1021/acsomega.6c09474</guid>
-<pubDate>Tue, 22 Dec 2026 06:00:55 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/pap/10.1021_acsomega.6c09474/1/m_ao6c09474_0014.png?Expires=2147483647&amp;amp;Signature=fSWKnautBluxL1CG~i7tCZ4SeGtvuncJZ-vhH03NegF1863AVSi~gAOn~zX9bm6MsqaSQdca-Gt-S8XXiCVffOpvPhoYGNdZZTTAL1t12964TDYh~ttQqEuP-tWEjVievfavbDDSnuoTRc4n0kv1g7qCgjyNGNQXOzUvG2THifDhYGXV~ZLEKBCtw9iBBs93tmwQ8OrD~3mLyLn56UswZ2EOm-z9McAbEc-QwlAp9J2xjApUXuc2fBekMizTgfsOuyCNBAdhJ9TUq8q5EvXPc39Tzpr96nZ6PExhkJHtfiIudEsgEViEdGe0mPypzABMnKhKGWgCLLHPMvCY924fdg__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Machine Learning
-Prediction and Explainable AI Analysis
-of Bromothymol Blue Degradation by Hydrodynamic Cavitation-Based Advanced
-Oxidation Processes" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Hydrodynamic cavitation (HC)-based advanced oxidation
-processes
-(AOPs) have emerged as sustainable, energy-efficient technologies
-for degrading recalcitrant organic pollutants in wastewater. In this
-study, the decolorization of Bromothymol Blue (BTB) was systematically
-investigated using HC alone and in combination with hydrogen peroxide
-(H&lt;sub&gt;2&lt;/sub&gt;O&lt;sub&gt;2&lt;/sub&gt;) and potassium persulfate (K&lt;sub&gt;2&lt;/sub&gt;S&lt;sub&gt;2&lt;/sub&gt;O&lt;sub&gt;8&lt;/sub&gt;). The effects of inlet pressure, cavitation
-number, HC device geometry, initial BTB concentration, and oxidant
-dosage were evaluated to establish the optimum operating conditions.
-Among the investigated HC devices, the venturi performed best, achieving
-77% BTB decolorization at pH 3, 6 barg, and an initial BTB concentration
-of 50 μM, owing to its lower cavitation number and more favorable
-cavitation characteristics. Coupling HC with oxidants further enhanced
-decolorization, with HC–H&lt;sub&gt;2&lt;/sub&gt;O&lt;sub&gt;2&lt;/sub&gt; achieving
-the highest decolorization efficiency of 91.7% and a synergistic coefficient
-of 5.11, whereas HC– K&lt;sub&gt;2&lt;/sub&gt;S&lt;sub&gt;2&lt;/sub&gt;O&lt;sub&gt;8&lt;/sub&gt; provided only a marginal improvement (78.5%; synergistic coefficient
-of 1.95) under the investigated acidic conditions. To further enhance
-process understanding and predictive capability, machine learning
-(ML) models were developed for the first time to predict BTB decolorization
-in HC–H&lt;sub&gt;2&lt;/sub&gt;O&lt;sub&gt;2&lt;/sub&gt; and HC–K&lt;sub&gt;2&lt;/sub&gt;S&lt;sub&gt;2&lt;/sub&gt;O&lt;sub&gt;8&lt;/sub&gt; systems. Ten regression algorithms were
-trained using Bayesian hyperparameter optimization and evaluated using
-experimental data sets comprising 223 and 228 observations, respectively.
-XGBoost, selected from statistically equivalent boosting models, achieved
-test &lt;span style="font-style:italic;"&gt;R&lt;/span&gt;&lt;sup&gt;2&lt;/sup&gt; of 0.9708 (HC–H&lt;sub&gt;2&lt;/sub&gt;O&lt;sub&gt;2&lt;/sub&gt;) and 0.9669 (HC–K&lt;sub&gt;2&lt;/sub&gt;S&lt;sub&gt;2&lt;/sub&gt;O&lt;sub&gt;8&lt;/sub&gt;), repeated cross-validation &lt;span style="font-style:italic;"&gt;R&lt;/span&gt;&lt;sup&gt;2&lt;/sup&gt; of 0.9871 ± 0.0065 and 0.9812 ± 0.0089, and &lt;span style="font-style:italic;"&gt;R&lt;/span&gt;&lt;sup&gt;2&lt;/sup&gt; of 0.9011 and 0.8199 for withheld experimental runs.
-Spearman correlation and TreeSHAP analyses consistently identified
-treatment time as the dominant operating variable governing BTB decolorization,
-while oxidant concentration exerted a substantial influence only in
-the HC–H&lt;sub&gt;2&lt;/sub&gt;O&lt;sub&gt;2&lt;/sub&gt; system. Integrating HC experiments
-with explainable ML provides a reliable framework for predicting,
-interpreting, and optimizing HC-based AOPs for wastewater treatment.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Mechanistic Insights
-into the High-Temperature Instability
-of Biodiesel-Based Drilling Fluids: Experimental and Molecular Simulation
-Study</title>
-<link>https://pubs.acs.org/acsodf/article/doi/10.1021/acsomega.6c11544/5497983/Mechanistic-Insights-into-the-High-Temperature</link>
-<guid>http://dx.doi.org/10.1021/acsomega.6c11544</guid>
-<pubDate>Tue, 22 Dec 2026 05:00:39 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/pap/10.1021_acsomega.6c11544/1/m_ao6c11544_0013.png?Expires=2147483647&amp;amp;Signature=RWhotANQd30s6HZXfNMzCcvN-GRQ0XB0jaXNIa7Gu9Kx7lx3JqFnTQykCBUlJiJ7Y2CJd8-U1BfZLrdumBcK2mZPZ0kjmQ0aUjcmDaz5QSupdqsz~YDkDbxt937~HOVnIXGCHX5DyNmwIAxodhRWJHJjhFQmUkXREyhNxNwqojwzv3qIH6KVrTwrZfMMw5iLpB6Leik3qnoFRKMbCVXSs8T3PP7AjQHaXmv-nWdiQscyPD3kRJ2Oj1CIYaHlA7FIwz1FbbQr9txYLymj-Yyw8axLZi2PcwHVVAjKyTB2zX8JDapJ4e1~ybzPji4xvzCYBNMqU8X5-wMuTRuXJ3ZZYQ__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Mechanistic Insights
-into the High-Temperature Instability
-of Biodiesel-Based Drilling Fluids: Experimental and Molecular Simulation
-Study" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Biodiesel-based drilling fluids are environmentally friendly
-but
-suffer from poor high-temperature stability, limiting their application
-in deep wells. This study systematically elucidates the effect of
-thermal aging on the performance of biodiesel-based drilling fluids
-and their high-temperature failure mechanism through combined experiments
-and molecular simulations. High-temperature aging tests revealed significant
-deterioration in rheology, filtration, and emulsion stability. Gas
-chromatography–mass spectrometry analysis showed thermal oxidation
-and decomposition of fatty acid methyl esters in biodiesel. Fourier
-transform infrared spectroscopy and X-ray diffraction results demonstrated
-decomposition of interlayer modifiers in organoclay, leading to reduced
-interlayer spacing and structural collapse. Meanwhile, the hydrophilic–lipophilic
-balance values of Span 80 and oleic acid surfactants increased markedly
-after hot rolling, accompanied by weakened interfacial activity. Molecular
-simulations supported the thermally induced desorption of quaternary
-ammonium cations and reduced emulsifier adsorption at the oil–water
-interface. The results indicate that high-temperature failure of biodiesel-based
-drilling fluids originates from multicomponent combined degradation
-of base oil, organoclay, and emulsifiers. This work provides mechanistic
-insights for designing high-temperature-resistant, environmentally
-friendly biodiesel-based drilling fluids.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Insights into Transcription
-Initiation to Termination
-in Mycobacteria</title>
-<link>https://pubs.acs.org/acsodf/article/doi/10.1021/acsomega.6c10338/5497982/Insights-into-Transcription-Initiation-to</link>
-<guid>http://dx.doi.org/10.1021/acsomega.6c10338</guid>
-<pubDate>Tue, 22 Dec 2026 05:00:39 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/acsodf/pap/10.1021_acsomega.6c10338/1/m_ao6c10338_0004.png?Expires=2147483647&amp;amp;Signature=Rnpft2YXAiaMY~VCYaIuzsQlg4TB0bikXNba-LRxwzjEJVG9RSFI3-hxpw3bKBUhcyzNQ-TImVQQlhFpM-inWL79hmudSjeaT50vqmp4Watsx4UDMWpXeRltWEn6wlccgoNtrUicXYNB2EqkAKDQaa0DdbIZfpwQelW1ntbwF46L7r-rI~BNiWVrIvEKna6KHD8rhl9rvNXnkkIHHBM3EYRzR9-HF4jKi7~tcMf7rvJIxNQbhs~lCwrTDNcMLQMgBioOuqLBLkTLH1EqggyPz3dDu6QMiQVvrP8GGihjxRB5T23-uf7NXEY7Ob69BECCkVhhK8hPAyR2FVMkA0BZUA__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Insights into Transcription
-Initiation to Termination
-in Mycobacteria" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Transcription being the central event in all life forms,
-it is
-an evolutionarily conserved process. While the core RNA polymerase
-machinery generally retains similar architecture across bacterial
-kingdoms, a large variation is found in promoter elements, sigma and
-other transcription factors in different groups of bacteria. Here,
-we describe the salient features of mycobacterial transcription. From
-the substantial studies carried out with &lt;span style="font-style:italic;"&gt;Mycobacterium smegmatis&lt;/span&gt; and &lt;span style="font-style:italic;"&gt;Mycobacterium tuberculosis&lt;/span&gt;, it is apparent that several actinobacterial features are distinct
-from that of &lt;span style="font-style:italic;"&gt;Escherichia coli&lt;/span&gt; paradigm.
-In this review, starting from the RNA polymerase structure, promoter:
-polymerase interactions leading to initiation, we navigate through
-transcription elongation and termination events. In the process, we
-highlight the novel aspects of the process unique to mycobacteria.
-We summarize the current scenario of mycobacterial transcription regulation,
-emphasizing mechanistic distinctions from &lt;span style="font-style:italic;"&gt;E. coli&lt;/span&gt; and highlighting unresolved questions that may inform the development
-of next generation antimycobacterial strategies.&lt;/span&gt;</description>
 </item>
 </channel>
 </rss>

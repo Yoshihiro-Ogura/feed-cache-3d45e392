@@ -5,6 +5,75 @@
 <link>https://pubs.acs.org/rss/jcisd8/asap.xml</link>
 <description>J.Chem.Inf.Model. (mirrored feed)</description>
 <item>
+<title>Mechanistic Insights
+into MLKL Activation via Allosteric
+Pathways Identified through Molecular Models</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02329/5502688/Mechanistic-Insights-into-MLKL-Activation-via</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c02329</guid>
+<pubDate>Wed, 30 Dec 2026 09:00:51 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02329/1/m_ci6c02329_0005.svg?Expires=2147483647&amp;amp;Signature=HOTJVDiRSOzM0ab-7GhOIuqkXvZ0tFEEoWikqDrrRI1xMeGnpVejhIfVZReX4RPD9J881bXR7sbKUalp8Ews-eieiSBQ4itf1sqW1noITCeqw6fOi6ccouTPgu5SUjmGm4XJqa2ehKI4b6jZT3nptU-V4IfbTfZKxHMYj3OJzlLjIB3LRzWJgLaPVhyb7rMjaDBH~l3kxfQR6xy7RVsdC5YKLcvpoqiyxG4-Wo2f3QwCTFOUnpKmTAQfkTDHuAXQxneQo5Ax39NY1juCIu9WYfTAJ7JpGfrdhQgbyC4cYsu3DId~EROGLt8jLCJ2XpacnEB4zHW2bQ7R~RhT~dGyGw__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Mechanistic Insights
+into MLKL Activation via Allosteric
+Pathways Identified through Molecular Models" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;The mixed lineage kinase domain-like protein (MLKL) is
+responsible
+for plasma membrane (PM) permeabilization during the last stage of
+necroptosis, a pro-inflammatory programmed cell death pathway. MLKL
+contains three domains: the pseudokinase domain (PsKD), the brace
+region, and the four-helix bundle (4HB). Phosphorylation of PsKD at
+amino acids S345 and S347 is essential for MLKL function, as it triggers
+conformational changes that expose the 4HB and enable protein oligomerization
+and subsequent PM permeabilization. Understanding the molecular mechanisms
+of this allosteric signal is critical for the rational design of ligands
+that modulate cell death via necroptosis as therapeutic alternatives
+for neurodegenerative and inflammatory disorders. We simulated the
+wild-type, phosphorylated, and mutant MLKL proteoforms to build a
+Markov state model that revealed three dominant macrostates corresponding
+to the opened, transition, and closed conformations. Hydrogen-bond/hydrophobic
+network analysis, with a novel clustering approach, identified a switch
+in the allosteric pathways that favors the opened state. On the basis
+of this model, we identified and tested computationally an MLKL mutant
+that facilitates 4HB exposure and could favor protein oligomerization
+and compromise plasma membrane integrity. We present a comprehensive
+all-atom molecular dynamics study to characterize the conformational
+changes that enable the exposure of the 4HB at the molecular level.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Decoding Allosteric
+Landscapes of GPCRs through FTMap
+Guided Ligand Design</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03230/5502594/Decoding-Allosteric-Landscapes-of-GPCRs-through</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c03230</guid>
+<pubDate>Wed, 30 Dec 2026 05:00:45 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c03230/1/m_ci6c03230_0005.png?Expires=2147483647&amp;amp;Signature=iab6pX5gdbW0NqiPYWB0BBbib6kmZ6SyxdOcULcXD15nzkETmUXbUmNrGQA2kDHlyHFA5-DUTvGyW6BKaxtz1ywwNvL25MnBXs7jVmjriOGi9nLgU-VwnjqK4hF-SpanP435beP9uWcDjVptInXPNHJr3fREJWufdZGxjJNLiSQWHZfI6RNoCVcKwgTNNxg4VvuFlQA~NQNWiTwuzsSNzSC88uPJdfcvwGVZxq692nQ-825sEFoHdAtCG0UAjbiSovf37XO6OrqhzIMNO5G~SDiVMd5coVc4Di5lygF3nwpBcm1tYu0gcWP5FVsnv1CyxQ~UUyZTtgdtuJVgNQ033g__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Decoding Allosteric
+Landscapes of GPCRs through FTMap
+Guided Ligand Design" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Effective targeting of G-protein-coupled receptors (GPCRs)
+requires
+the accurate identification of ligandable binding hot spots, which
+is crucial for structure-based drug discovery. This is particularly
+critical for allosteric sites that offer a pathway to high-precision
+GPCR drugs. However, finding these sites remains a significant challenge.
+FTMap, a fragment-based binding site detection algorithm, has previously
+shown success in identifying both canonical and cryptic pockets in
+soluble proteins, but its standard probe set and energy function were
+not optimized for GPCRs, particularly for detecting membrane-facing
+sites. Here, we extend the capabilities of FTMap to GPCRs by incorporating
+chemically relevant fragments derived from structurally resolved extrahelical
+allosteric GPCR ligands. Additionally, the cavity term of the FTMap
+energy function was optimized to better account for the membrane environment.
+This augmented FTMap achieves a 96% success rate, having retrospectively
+recovered 24 of 25 experimentally validated allosteric sites across
+diverse GPCRs. Beyond site detection, we demonstrate that the predicted
+probe fragments from hot spots provide valuable input for rational
+ligand design. Through the synthesis and experimental validation of
+ligand–probe hybrid compounds targeting the C5a and CB1 receptors,
+we confirmed that fragment-level insights can dictate pharmacological
+outcomes. Notably, we utilized these hot spots to convert a CB1 negative
+allosteric modulator (NAM) into an allosteric agonist, revealing that
+extrahelical sites harbor conformational toggle switches that can
+be biased by design. These findings establish the membrane-aware FTMap
+as a practical, unbiased route to discover and exploit GPCR allosteric
+sites.&lt;/span&gt;</description>
+</item>
+<item>
 <title>Evolutionary Exploration
 of Drug-like Chemical Space
 Utilizing Generative AI and Virtual Screening</title>
@@ -4974,82 +5043,6 @@ similarity annotations and a companion web interface, CROWN provides
 a scalable resource for scoring-function development, pose prediction,
 binder generation, ligand-conditioned protein design, and other structure-based
 machine-learning applications.&lt;/span&gt;</description>
-</item>
-<item>
-<title>PertiNet: Interaction-Aware Multimodal Modeling of
-Protein–Protein Interactions</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03062/5469120/PertiNet-Interaction-Aware-Multimodal-Modeling-of</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c03062</guid>
-<pubDate>Thu, 12 Nov 2026 10:00:36 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c03062/1/m_ci6c03062_0006.png?Expires=2147483647&amp;amp;Signature=YTlIjMegElS9JWyv3CTQf-eAjZMjeDNpdNZeorHqg-1gQS2F~Wcd2eIESzdWZtI6slJe1S-eN0Tncle6lBuyaw1GNfqW6cDpLn-dhJkETDUahz7pRPOKrBs5-M4tMcF7y1-QHr9JaqUrwAfrbexXd3lghQdGqVYIyRpuvQpQCwS1-kmoV78m01IjVCgQ340XTzkQ5tpdvruCsDSYosY~Y7ZM~z4EDKPVGsFqboZlIlu7KM79fcFzmwgbxKo6sF62lzI8PEYQr1xarErwAjKVz7rixkM3yT0NJ~~gfJs13FifPd222DtjpCXIuQmugdoR6mLXwY66Y1VMbcU4Vin6VA__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="PertiNet: Interaction-Aware Multimodal Modeling of
-Protein–Protein Interactions" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Protein–protein
-interaction (PPI) prediction requires models
-that combine sequence, structure and functional evidence for proteins
-excluded from training. We developed PertiNet, which represents these
-inputs as separate modality tokens, models their interactions and
-assigns each token a protein-pair-specific weight. On the fixed protein-disjoint
-Bernett benchmark, PertiNet using sequence and structure achieved
-AUROC, AUPRC, balanced accuracy and MCC values of 0.71, 0.72, 0.66
-and 0.33, respectively. Adding Gene Ontology (GO) annotations increased
-these values to 0.72, 0.73, 0.67 and 0.35, compared with published
-TUnA values of 0.70, 0.69, 0.65, and 0.30. Within-study Bernett controls
-showed that complete fusion improved on concat–MLP with identical
-sequence and structural inputs, using either the original sequence
-representation or ESM-2. Matched RBP400 ablations examined the contributions
-of modalities and fusion components, and Dset_186_72_PDB164 provided
-a complementary evaluation of residue-level interface localization.
-These results support integrating structural and functional context
-with sequence representations through interactions among modality
-tokens.&lt;/span&gt;</description>
-</item>
-<item>
-<title>FUSED: A Functional
-Representation for Joint Structural
-and Elemental Analysis of Protein–Ligand Binding Sites</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03105/5469063/FUSED-A-Functional-Representation-for-Joint</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c03105</guid>
-<pubDate>Thu, 12 Nov 2026 08:00:35 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c03105/1/m_ci6c03105_0013.svg?Expires=2147483647&amp;amp;Signature=F~L0ylFYaVB3OyN8cPt5IXgZfsYN9nyqBoUKSjgO8uOlgDDe4stRW5FkVHb5JAQTir~FeLDo7imJuey4RxhGkVE6hWgnSFGH6gEf9T~P7mtm21g-lmpe6Qn0EOYNN3jVlOp67BrtFN2QhKcmDjIhaBQqp1r5aoz-MySl8NjnRKcKMOYbpnrHjQbhpDirRPKgCcGy5wXzejkdAt0Au0gSFZRJMuugehFoUatLV7Xdtu6FYXEF8AmC521aodhZqkv748U7TzqwAJCWqH7s7-wKNv~odcIkXB7zPBgWmctsLAHqJBu8nQ33K7XZAaM~-3QhOjs1aGHpBQmocfREMBdVPQ__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="FUSED: A Functional
-Representation for Joint Structural
-and Elemental Analysis of Protein–Ligand Binding Sites" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Ligand binding site representations are central to the
-analysis
-of protein–ligand interactions, with applications in functional
-characterization, binding-site comparison, and ligand recognition.
-Many descriptor-based approaches characterize ligand binding sites
-using a fixed distance threshold from the ligand, despite substantial
-variability in how such thresholds are defined and the possibility
-that relevant structural and compositional information changes across
-spatial scales. We propose Functional Unification of Structural and
-Elemental Descriptors (FUSED), a multivariate functional representation
-that jointly models structural and elemental compositional information
-on ligand binding sites as functions of distance from the ligand.
-Structural information is captured through covariance-based descriptors
-derived from the CDPA framework, while chemical composition is represented
-through isometric log-ratio coordinates to account appropriately for
-compositional geometry. Treating distance from the ligand as a functional
-domain allows structural and compositional characteristics to be examined
-across distance thresholds rather than at a single prespecified value.
-The resulting representation can be used directly or combined with
-dimension-reduction, statistical-learning, and/or machine-learning
-procedures, with the distance interval tailored to the data set, analytical
-task, and procedure. We evaluate FUSED on three benchmark data sets
-spanning complementary ligand binding-site analysis tasks: the Extended
-Kahraman data set for multiclass ligand discrimination, TOUGH-C1 for
-three-class binding-site classification, and TOUGH-M1 for pairwise
-matching of pockets associated with drug-like ligands. FUSED supports
-strong discrimination in the EK and TOUGH-C1 tasks using standard
-statistical-learning procedures, while a supervised Siamese neural
-network applied to the full FUSED representation achieves a mean ROC-AUC
-of 0.9375 on TOUGH-M1 under repeated sequence-cluster-disjoint evaluation.
-Matched evaluations against leading available methods demonstrate
-competitive performance, with relative advantages depending on the
-task and comparator. Two illustrative retrieval cases identify pockets
-binding identical or chemically related ligands despite low global
-sequence and structural similarity between the proteins. These results
-demonstrate that FUSED provides a flexible, alignment-free representation
-that supports both direct examination of threshold-dependent binding-site
-characteristics and competitive downstream classification and pocket
-matching while remaining computationally practical.&lt;/span&gt;</description>
 </item>
 </channel>
 </rss>
