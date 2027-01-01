@@ -5,6 +5,153 @@
 <link>https://pubs.acs.org/rss/jcisd8/asap.xml</link>
 <description>J.Chem.Inf.Model. (mirrored feed)</description>
 <item>
+<title>Calibrating Docking
+Enrichment in Pocket-Conditioned
+3D Molecular Generation</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02601/5503843/Calibrating-Docking-Enrichment-in-Pocket</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c02601</guid>
+<pubDate>Thu, 31 Dec 2026 21:00:35 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02601/1/m_ci6c02601_0009.png?Expires=2147483647&amp;amp;Signature=uHTh~7FcScwjUngi6atQ8DpLIyIr5Ca~ftJF0ukaLy~S61oqF8egqTtrYrdegO8E7HYlXo-NkKmRE8CMSRpbNSwe0PAKGp4nqlOIJHlIgssOXgxfU4JRwA0GJbKrMYv0Gh1VVWdfonWsqv7MguoXawMGb0ecP3B6q01NtmBgJD1WeYVzUIHM1YJRSoqEeIMjNesC85pl2PCUYVlrrxRmKbaq5jpu4EGQKjo4J336t19QEA0-rSZl1MlZDKQZKvh-Y6xOv1SnkDorU6Te7~tINY5SAhYdfXMUtbiiqYEG0g3a-Nv2KswosFOFJY6ZjfcmgEbAgMv63IjD6F1DKJ9Puw__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Calibrating Docking
+Enrichment in Pocket-Conditioned
+3D Molecular Generation" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Docking enrichment can guide computational follow-up
+of molecular
+libraries generated for protein binding pockets, but favorable rankings
+may also depend on molecular size and chemical redundancy. We evaluated
+seven released pocket-conditioned 3D generative configurations across
+four targets (FXR, CB2, HDAC8, and CaV1.2), ranking generated libraries
+and known active ligands separately against receptor-specific ChEMBL-random
+backgrounds and examining molecular-size effects, statistical uncertainty,
+and chemotype redundancy. After adjusting docking scores for molecular
+size and reranking compounds, 16 of 28 model–target comparisons
+showed above-neutral enrichment, compared with 21 using raw scores.
+All 16 adjusted-positive comparisons also satisfied the uncertainty
+and chemotype-persistence criteria. Together with receptor-control,
+library-usability, and interaction evidence, these results informed
+computational follow-up priorities specific to the evaluated receptor
+structures, docking workflow, and chemical background, without establishing
+experimental binding or biological activity.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Structural Hypothesis
+for the Function of the LanFEG
+Transporter NisFEG in Lantibiotic Immunity</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03654/5503834/Structural-Hypothesis-for-the-Function-of-the</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c03654</guid>
+<pubDate>Thu, 31 Dec 2026 20:00:39 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c03654/1/ci6c03654_0010.png?Expires=2147483647&amp;amp;Signature=lCryYqvmfLml1dISRpK46bkDtOA5ggBnsriAPCpeHvx-GmGBlnAn8eHOzlScYCBr6wcE5slAmbaU2JevSOVIaPPTb-YTBpHKHteXTMAjMfpR5Dm6Z6FtNhAITS7N~yhzMLT4DaawoYpGEhWgHsXdujGNlw6i7CYIZoJLnb7qJF0qFjNyp40KWCCxZWw6zGnIcyI-UFgF4IbW9z7NAut2d8WPdbpxfn1tbUkF8JheGyADqXU7wUbXR8eVcGAriQzNWg3o72uAQTi9Fwy1Xrm~QWLf~yXZX0SZNazv2BMfaT8qC3wc12emnRpllA7tBra~ZiuGPe8JeNw3ADW1qtSf5Q__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Structural Hypothesis
+for the Function of the LanFEG
+Transporter NisFEG in Lantibiotic Immunity" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Nisin is one of the best studied antimicrobial peptides.
+Still,
+how nisin-producing strains can protect themselves against nisin’s
+bactericidal effects is only partially understood. Located within
+the nisin biosynthesis operon, the heterotetrameric ABC transporter
+NisFEG transports nisin to the extracellular environment, granting
+autoimmunity to the producer strain. NisFEG belongs to the LanFEG
+family of ABC transporters, members of which are found in some lantibiotic-producing
+bacterial strains. However, their structure has not been elucidated.
+In this work, we constructed a full atom model of NisFEG in the ATP-bound
+conformation. The architecture of the complex reveals a narrow contact
+interface between the two transmembrane chains, with prominent lateral
+clefts, similar to those observed in other exporters of hydrophobic
+compounds. Through molecular dynamics (MD) simulations, we observed
+that one of the most conserved elements of the LanFEG family, the
+E-loop of the nucleotide-binding domain, interacts preferentially
+with a small intracellular helix of the NisG transmembrane chain.
+By integrating cosolvent molecular dynamics (MD) simulations with
+predicted binding modes of the terminal segment of nisin, we identified
+a putative interaction surface located predominantly on NisE. Altogether,
+the data lead us to hypothesize an asymmetric model for nisin extrusion,
+wherein E-loop/NisG contacts potentially drive ATP hydrolysis-induced
+conformational changes, whereas the NisE subunit predominantly mediates
+lantibiotic interactions. Such functional asymmetry offers a plausible
+evolutionary explanation for the two distinct transmembrane chains
+within the LanFEG family, suggesting that each chain may have been
+selected to specialize in a single step to optimize the immunity of
+lantibiotic-producing bacteria.&lt;/span&gt;</description>
+</item>
+<item>
+<title>BioMDbench: A Benchmark
+for Evaluating Large Language
+Model Agents in Biomolecular Simulation with SPONGE as a Case Study</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03446/5503498/BioMDbench-A-Benchmark-for-Evaluating-Large</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c03446</guid>
+<pubDate>Thu, 31 Dec 2026 15:00:46 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c03446/1/ci6c03446_0008.png?Expires=2147483647&amp;amp;Signature=NC6b16RibS98pSfd6teo~poq0XdFi1gJsrA02PrF55kmLWbWOoFH7E1Y-rHGOQGAYai~vIaffA6Glp2W16eJaE06v8bP~POzP6pbRZCD0Op9EqMkele2YsXi-Ahinua7j7KDpc9Xctc~6UVilsmSFl7MwZk5to0PyHxSrHi4QLhRVzpNCaOUpzU3aSR-YQ02If6oPVG90e~LSsSwH1nvU42tJmavWqbi8EyZmJfq5ajZ02hztQVIi5GXjmanAsdEdHcpWWf1vtZGRYdXb5UYarDONH8iWc6XUj-ep54rHJhBoMlQsK8yr1ZBnv93U1CSqadTCCf-ER8jCDxiJLk~Rg__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="BioMDbench: A Benchmark
+for Evaluating Large Language
+Model Agents in Biomolecular Simulation with SPONGE as a Case Study" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Large language models (LLMs) are rapidly evolving from
+conversational
+assistants into autonomous agents capable of planning and executing
+scientific workflows. Molecular dynamics (MD) simulation represents
+a particularly valuable yet challenging domain for such agents, because
+practical MD tasks require long-horizon decision making, system-specific
+modeling, error recovery, computational resource management, and scientifically
+grounded postsimulation analysis. To quantitatively evaluate LLM capabilities
+in MD, we introduce &lt;strong&gt;BioMDbench&lt;/strong&gt;, a benchmark comprising
+96 curated biomolecular simulation tasks with difficulty scores calibrated
+from expert preferences. BioMDbench decomposes MD workflows into topology
+construction, computational environment assembly, simulation execution,
+and analysis. It evaluates task successfulness through both an LLM-based
+judge and deterministic hard-coded checks. We also present &lt;strong&gt;SPONGE
+Agent&lt;/strong&gt;, an LLM-based agentic framework for biomolecular MD simulation
+built upon the ADAM Tool Protocol (ATP) and the SPONGE simulation
+engine. SPONGE Agent integrates planning, system construction, simulation
+execution, trajectory analysis, multimodal result inspection, hallucination
+detection, error recovery, and human-in-the-loop intervention within
+a cloud-accessible high-performance computing environment. Benchmarking
+results show that a SPONGE Agent powered by Qwen3-Max can complete
+complex MD workflows, including simulations involving protein–ligand
+binding stability analysis and nonstandard residues. We also evaluated
+Codex, a general-purpose coding harness powered by GPT-6.1 Sol, on
+the same 96 tasks. Codex achieved overall success rates of 84.4% with
+SPONGE and 74.0% with GROMACS, compared with 59.4% for Qwen3-Max-powered
+SPONGE Agent, with the largest gains at middle- to high-level tasks.
+Our analysis of failed tasks showed that completing MD workflows end
+to end and producing scientifically sound results remained major challenges
+for both harnesses. These results demonstrate both the promise and
+current boundaries of autonomous MD agents and highlight benchmark-driven
+harness engineering as a critical step toward more reliable LLM-assisted
+biomolecular simulation.&lt;/span&gt;</description>
+</item>
+<item>
+<title>Computational Exploration
+of ActRII-Coupled Conformational
+Dynamics during Myostatin Signaling-Complex Assembly</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c04243/5503423/Computational-Exploration-of-ActRII-Coupled</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c04243</guid>
+<pubDate>Thu, 31 Dec 2026 14:00:43 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c04243/1/m_ci6c04243_0011.png?Expires=2147483647&amp;amp;Signature=S0U7~XlHNojjQ9XpefoBublfFfujn3ZsVIJ5o1EfMqQ4sl2DIkXXLyGIPO2FfCMcZ-Bgs4d8EaHi8zphVZr6iDNjuLCOIrKd8ekam3T8nVFkm1GUf1wJLEWQcwsczfl6zQ0S7HMNepfP2PBcRc3A4DUu6FQuWJzAsZyiqVdjjQ-aDnCcRuW4lZOooU7kTlNM8IbcxLf3l0rLlqdES66vbh~pRZo1OlQAxPtjNmqeSzA~m1xbtGF333ioqhXhMV8-jryQq93ct8CwYQALc3FMpN4YVSOH2LoPeeVn3NSc-8qD4570tcIxuQgwA9F8shbzLN~sE8UNlyRfc6NBC0daJQ__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Computational Exploration
+of ActRII-Coupled Conformational
+Dynamics during Myostatin Signaling-Complex Assembly" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Myostatin (MSTN) is a critical negative regulator of
+skeletal muscle
+growth, and dysregulated MSTN signaling is associated with sarcopenia,
+pathological muscle wasting, and metabolic dysfunction. Although MSTN
+inhibition represents a promising therapeutic strategy, its clinical
+translation remains challenging because of limited efficacy and selectivity,
+partly arising from receptor sharing within the TGF-β superfamily.
+The structural transitions connecting ActRII engagement to the formation
+of an active signaling assembly remain incompletely understood. Here,
+we combined Gaussian accelerated molecular dynamics (GaMD) and conventional
+molecular dynamics (cMD) simulations to compare the conformational
+landscapes of receptor-free and ActRII-bound MSTN. The simulations
+identified a coupled transition involving global intermonomer opening
+and local remodeling of the wrist region from a β-sheet or disordered
+loop into a partial helix. ActRII-associated systems preferentially
+sampled open, active-like intermonomer orientations and extended wrist
+helices, accompanied by wrist–fingertip compaction and reorganization
+of local interaction networks involving K320 and Y321. Clustering
+of the simulated ensembles further identified intermediate states
+containing transient solvent-accessible regions that were not apparent
+in the selected static crystal structures. Molecular docking of natural-products
+revealed recurrent Y321-centered interaction patterns within these
+regions and generated candidate poses for experimental evaluation.
+Together, these results provide a simulation-derived structural framework
+for how ActRII engagement is associated with MSTN conformational reorganization
+toward active-like states and identify state-dependent solvent-accessible
+regions as potential sites for modulating this process. The predicted
+conformational states and ligand-interaction patterns provide specific
+hypotheses for subsequent structural and biophysical testing.&lt;/span&gt;</description>
+</item>
+<item>
 <title>Mechanistic Insights
 into MLKL Activation via Allosteric
 Pathways Identified through Molecular Models</title>
@@ -4899,150 +5046,6 @@ competitive, and that peptides can inhibit or completely block phospholipid
 scrambling. Scramblases and insertases thus provide a general route
 for moving amphiphiles across membranes, and offer a molecular rationale
 for the cytosolic entry of cell-penetrating peptides.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Inverse Design
-of Potential Dicyanamide Anion Based
-Ionic Liquids with High Nernst–Einstein Conductivity</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02873/5469746/Inverse-Design-of-Potential-Dicyanamide-Anion</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c02873</guid>
-<pubDate>Thu, 12 Nov 2026 20:00:33 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02873/1/m_ci6c02873_0010.png?Expires=2147483647&amp;amp;Signature=CW45~yM7bE8XYx~HDy06u-enMhpMvJ0RyAiEY1oskhWWOMIa-0vcLrkccXOSLFdY2SO6WXTqtDAxdXZft-SEyFFFb5c9s2Rqw4ujXxSvlaigBYZp143GfmI2XSL~Nm0MfaUy5nnWjudeopYT3kwjVa8OD7vEf7P~E6-ejHB52xMVoxyNXr2Xv1kXqNNNScC1~M7gbZpON7Vrs7OmX22V7Y2rWMz5hWbijjlVmpp3ei1Y~QiHor3YRfCX4dfYC04vnzuZ7U8fz-4kHMkrBggPlKtEiWCHt71NB~3D1QQwGPKK4plXoEZ~xcTeHCimpQ2QkfJiURHCiF-~z~H-FeNwdg__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Inverse Design
-of Potential Dicyanamide Anion Based
-Ionic Liquids with High Nernst–Einstein Conductivity" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Ionic
-liquids exhibit wide electrochemical windows, negligible
-volatility, and strong design flexibility, making them promising electrolytes
-for next-generation energy storage devices. However, the vast design
-space renders conventional trial-and-error discovery inefficient.
-Here, we develop a reinforcement learning framework for the &lt;span style="font-style:italic;"&gt;de novo&lt;/span&gt; inverse design of potential dicyanamide-anion-based
-ionic liquids with enhanced Nernst–Einstein conductivity. A
-recurrent neural network trained on known cation structures was coupled
-with Monte Carlo tree search to generate novel cations. A forward
-predictive machine learning model was implemented as the reward function,
-guiding the search toward candidates with high Nernst–Einstein
-conductivity. Generated structures were subsequently evaluated using
-molecular dynamics simulations, and the resulting Nernst–Einstein
-conductivity data were iteratively incorporated to retrain and refine
-the forward model, forming a closed reinforcement learning loop. Through
-five iterations, the maximum molecular-dynamics-simulated Nernst–Einstein
-conductivity of the generated potential ionic liquids increased from
-0.61 S/m to 3.77 S/m. The liquid-state character and the synthesizability
-of the generated candidates remain to be established. The proposed
-framework could facilitate the computational screening of ionic liquids
-with desired properties.&lt;/span&gt;</description>
-</item>
-<item>
-<title>CPPainter: Painting
-Cell-Penetrating Peptides for
-Identification and Generation through Reinforcement Learning</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02507/5469545/CPPainter-Painting-Cell-Penetrating-Peptides-for</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c02507</guid>
-<pubDate>Thu, 12 Nov 2026 15:00:36 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02507/1/m_ci6c02507_0009.png?Expires=2147483647&amp;amp;Signature=tK1E-nQ9VXRsbCG3AHPpS4oA1-ho3ZwGpHFEK5HP02jy-J7b4EZhbvdXTBKlwTVWelKLSH2JEFvfe~7CfWjMWLgj6ey0pF-12amBK0WjPygGmSxpoJw3LrUIGAcQPT6Aev9wK6UbyvlamrQK2i7VNzk8v~-3Vv0Z9X8O1MaSFxCH54CxY-gGJWG2PXULctsM0mn3lKbqx9Jvlz3ZXINgIY~0uR7GLIKRsC8r9zjpIBLsUTLUlDY1~4CwGzNWIsDA2kmLYR6emS~qcR~yi48nIfjrQG8oWaC-fgf3zTWDMAAalHGcz06XLdcQrvPgpQkHioLn6w3gXsCiY~epavRMXA__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="CPPainter: Painting
-Cell-Penetrating Peptides for
-Identification and Generation through Reinforcement Learning" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Cell-penetrating peptides (CPPs) are promising intracellular
-delivery
-vectors, but computational CPP identification, sequence optimization,
-and candidate generation are often studied as separate tasks. This
-study aimed to develop an integrated framework for CPP prediction
-and reward-guided sequence design. We developed CPPainter, a computational
-framework that couples a protein language model ensemble classifier
-with a reinforcement-learning-guided generator. CPPainter-Classifier
-outputs a continuous CPP probability score for CPP identification
-and sequence-level reward assignment. The CPPainter-Generator selects
-mutation sites with a trainable policy network, proposes amino acid
-substitutions using a masked language model, and updates the policy
-through REINFORCE. CPPainter-Classifier achieved a Matthews correlation
-coefficient (MCC) of 0.9482 on the internal CPPainter-Bench and scores
-of 0.9002, 0.9348, and 0.7339 on the external CPPCGM-Bench, SiameseCPP-Bench,
-and MLCPP2-Bench, respectively, outperforming previously reported
-methods by 1.2 to 7.0 percentage points. Starting from three seed
-pools, including known CPPs, bacterial signal peptides, and random
-sequences, the CPPainter-Generator produced 924 high-confidence, strictly
-novel CPP candidates. The generated candidates successfully reproduced
-canonical CPP amino acid patterns and physicochemical profiles, achieving
-Pearson correlations against the positive reference of 0.97 for molecular
-weight, 0.86 for the Eisenberg hydrophobic moment, and 0.80 for GRAVY
-hydropathy. CPPainter provides a unified computational framework for
-CPP identification, sequence optimization, and candidate generation.
-The generated sequences should be regarded as computationally prioritized
-CPP candidates and require further experimental validation.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Ceci n ’ est  pas  le benzène : The Treachery of Chemical
-Representations in Machine Learning for Drug Discovery</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03172/5469422/Ceci-n-est-pas-le-benze-ne-The-Treachery-of</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c03172</guid>
-<pubDate>Thu, 12 Nov 2026 14:00:35 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c03172/1/m_ci6c03172_0003.png?Expires=2147483647&amp;amp;Signature=bidhp4mI5B-sSeNAwIX-jOZy~AChzsZ~a56AUSofwUMOmMM5wHNwd4eJ23gDZTjOMEJlisoid8vbODVv7QjtgYKpjSeCujh~RVcEowqxUdMUwrgj6CI6UWxBl23esjtLi9Agp3dX3QsErCpoOndrWdHjtYEvl~CGsmMItrytgugCKaNu8-rDRAKuMADZR5dxg0JoYbvA9R9HoVSlWHFoAErAYlG1ztvd~FrMbLHJRodSeY7CsW6ugbEyhfH3hp~p~4XgQuuYXtID6CTLYtTgtcnHAsRhbwdbljcORl1n73udk5pMTEPnreSdeNuAZGxQZxAREQxcOkneDQihHRzZRg__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt=" Ceci n ’ est  pas  le benzène : The Treachery of Chemical
-Representations in Machine Learning for Drug Discovery" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Chemists do not draw molecules; they draw agreements
-about molecules.
-A hexagon with three alternating lines is not benzene, and, read literally,
-it is not even an adequate model, since it localizes bonds that experiment
-treats as equivalent. Chemists repair this discrepancy automatically
-and never write the repair down; a machine receives the convention,
-plus whatever further theory its software compiles into it. This Perspective
-asks what our models actually see, across structural formulas, SMILES,
-fingerprints, graphs, conformers, simulated ensembles and the token
-sequences on which chemical language models are trained. We argue
-that both members of the training pair are representations─one
-of a chemical entity, the other of an assay-conditioned observation─and
-interpret tautomeric ambiguity, stereochemical and solid-form identity,
-activity cliffs, heterogeneous bioactivity labels and generative failure
-as consequences of this double reduction. We propose accountability,
-not realism, as the operative standard: explicit entity definitions,
-complementary representations, assay provenance, calibrated uncertainty,
-prospective testing. We then make the standard operational, setting
-out the controlled comparisons that separate representational loss
-from model limitation, sparse training coverage and experimental heterogeneity,
-and specifying for each perturbation test the control that makes it
-interpretable, the criterion for an actionable failure, and the corrective
-action it implies.&lt;/span&gt;</description>
-</item>
-<item>
-<title>CROWN: Curated
-Repository of Well-Resolved Noncovalent
-Interactions</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03343/5469374/CROWN-Curated-Repository-of-Well-Resolved</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c03343</guid>
-<pubDate>Thu, 12 Nov 2026 14:00:35 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c03343/1/m_ci6c03343_0006.svg?Expires=2147483647&amp;amp;Signature=f7Gjt4KB648Xwu89cUpKdJOGg2lnMWCeujguBF9MUbfKT8rCvVR-mNleAd3k-tRYeoULaVkK7K3r5Qyo2G2EUuDGSrUXswcxZbMt62~04MGHJk7y0F3MEEoY7uZTspn26xvGwWDI2PXY2tjY0FbPxKYvXR1iaX5tcMzzvgI28~VPQd6Jf4MYEITKKCpssryBFDKjqA3Xs-WFevH38UJKF-sevHhV5BWvlCdlM946SA0YE1aUVAsLbmf1H9UDXyi1xTK~xGRpyHDC3G3JLwuRs72m2i7iAGz0ReBtl0g8wl8mur5E0vil17ymas4RVed37Y9q6jFMJpxmUS3Dllu5ag__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="CROWN: Curated
-Repository of Well-Resolved Noncovalent
-Interactions" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;The usefulness of structural data sets for machine-learning
-models
-of protein–ligand recognition depends not only on their size,
-but also on how structural imperfections are handled. Existing resources
-typically trade structural rigor for scale. Recent data sets such
-as SPINDR improve large-scale structural data through systematic preprocessing,
-but restrictive inclusion criteria still discard much of the chemical
-and biological complexity represented in the Protein Data Bank (PDB).
-Here, we present Curated Repository Of Well-resolved Noncovalent interactions
-(CROWN), a machine-learning–ready data set built around a repair-first
-curation philosophy: structural inconsistencies are corrected whenever
-this can be done without compromising experimental evidence at the
-binding interface, while filtering is reserved for cases that cannot
-be repaired conservatively. Starting directly from deposited PDB structures,
-CROWN resolves alternate conformers and connectivity errors, reconstructs
-complete interaction environments, repairs missing or nonstandard
-regions outside the binding pocket, assigns protonation states at
-physiological pH and applies constrained energy minimization using
-flat-bottomed restraints to relieve local strain while preserving
-experimentally supported geometry. This strategy yields 193,374 protein–ligand
-complexes spanning 81,606 PDB entries and 18,516 UniProt accessions,
-representing more than a 5-fold increase in both complex count and
-protein diversity relative to SPINDR while retaining a uniform structural
-representation. Rather than organizing the data set around sparsely
-available binding-affinity measurements, CROWN adopts a geometry-centric
-design in which the three-dimensional arrangement of atoms at the
-binding interface provides the primary source of information. On CASF-2016,
-CROWN-trained knowledge-based potentials achieved the highest scoring
-and ranking performance among five training resources, while matching
-PDBbind- and HiQBind-trained models in docking and screening and consistently
-outperforming SPINDR-trained counterparts. Together with multiaxis
-similarity annotations and a companion web interface, CROWN provides
-a scalable resource for scoring-function development, pose prediction,
-binder generation, ligand-conditioned protein design, and other structure-based
-machine-learning applications.&lt;/span&gt;</description>
 </item>
 </channel>
 </rss>
