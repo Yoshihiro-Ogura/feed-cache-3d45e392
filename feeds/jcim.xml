@@ -5,6 +5,69 @@
 <link>https://pubs.acs.org/rss/jcisd8/asap.xml</link>
 <description>J.Chem.Inf.Model. (mirrored feed)</description>
 <item>
+<title>Benchmarking Docking
+Protocols for GPCR Allosteric
+Modulators</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02748/5503888/Benchmarking-Docking-Protocols-for-GPCR-Allosteric</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c02748</guid>
+<pubDate>Fri, 01 Jan 2027 12:00:36 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02748/1/m_ci6c02748_0007.png?Expires=2147483647&amp;amp;Signature=axJYG8Lr1F0-Dosve5PfSDDdyNk4YRATu~ltc0kJarduO2JL4LTdLd10wjnFXatrh7OfpYJIFFbCR1ZIe85pqfIA8tB3BvvcCJVaTJpK3rZNkIgfV-~HZTKHoyqO7ZTaalVPYCnM1QODIpVoQk0W~BxCZIQrAWQZR58gRJyvYtd8ZJlLca2fXu3isLGgmJlPPmAF93GTwAwNCZbc~X0XjG44piuxfSaOo9PkpexWXkfVClI-Y4mjulFUW0B5jx-~iWa9Sz7IS-9OVsKkBQIOgmr2GBsH-6xIu1w6z~TQ63CDfhb6j-v0Jlq92-auvl3qMfK3eidsMz8vLt27k7C0dA__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Benchmarking Docking
+Protocols for GPCR Allosteric
+Modulators" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;G protein-coupled receptor (GPCR) allosteric modulators
+(AMs) offer
+significant therapeutic advantages over orthosteric drugs, yet structure-based
+virtual screening lacks validated protocols accounting for the conformational
+complexity of GPCR allosteric sites. We benchmark docking protocols
+using PDB experimental structures and structural ensembles derived
+from Gaussian accelerated Molecular Dynamics (GaMD) simulations across
+four Class A GPCRs (including the muscarinic M2 and M4 receptors,
+the β2-adrenergic receptor, and the C–C chemokine receptor
+type 2) with four programs (Glide HTVS, AutoDock Vina, DOCK3.8, and
+Boltz-2) against experimentally validated modulator libraries and
+property-matched decoys. Compared with PDB-based docking, GaMD ensemble
+docking improved retrospective early enrichment across all four targets
+under at least one program and Glide HTVS shows the most consistent
+improvement across targets. Certain individual GaMD-derived conformations
+accounted for much of the enrichment improvement at selected targets
+without requiring exhaustive ensemble docking. The relative performance
+of top and average binding energy rankings (&lt;span style="font-style:italic;"&gt;BE&lt;/span&gt;&lt;sub&gt;&lt;span style="font-style:italic;"&gt;min&lt;/span&gt;&lt;/sub&gt; and &lt;span style="font-style:italic;"&gt;BE&lt;/span&gt;&lt;sub&gt;&lt;span style="font-style:italic;"&gt;avg&lt;/span&gt;&lt;/sub&gt;) varied across receptors and docking programs, without a consistent
+relationship to GaMD-reweighted free-energy landscapes. Scaffold-level
+analyses further revealed improvements in the recovery of distinct
+active chemical series. Boltz-2 was competitive in differentiating
+actives from decoys for the entire library, but showed poor early
+enrichment and limited sensitivity to GaMD-derived structural templates.
+This emphasized the need for further improvement of deep learning
+models for virtual screening of flexible receptors. Together, these
+findings support dynamics-informed conformer docking as an efficient
+approach to virtual screening of GPCR AMs.&lt;/span&gt;</description>
+</item>
+<item>
+<title>VDG-PPIS: Virtual-Node-Enhanced
+Dual-Space Equivariant
+Graph Learning for Protein–Protein Interaction Site Prediction</title>
+<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03228/5503860/VDG-PPIS-Virtual-Node-Enhanced-Dual-Space</link>
+<guid>http://dx.doi.org/10.1021/acs.jcim.6c03228</guid>
+<pubDate>Fri, 01 Jan 2027 06:00:53 GMT</pubDate>
+<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c03228/1/m_ci6c03228_0011.png?Expires=2147483647&amp;amp;Signature=UfvXo6iKoSr9K385mAZR4GI7~5CVWM8n7pV6Q81s4stbjSX-biuQkuBuef8McjDXpZzkjI~YkGE1HvaQcTg3poEEqYxiA0ERLCziUgssKSsVgDeLedPw-Ug1qrW6O32DE4-pNd8hGUnRGJU3D4hsuvwC6CKxBFqAUpPY9FmK0GZtVKevgGP0PE0mEBc9WoTDr3VHzRI4jz4c-oQwr8XzIglPz8AL0YUjCUn2bjVt4wBf6oDaUkCz29fzNreyZoXywYLyyCJRaqNMpzes5AFjLiQk2FOI4nFQ5RmyxmxKPJUIDEiJfYBf4jZ7BQO5tNyon71dJWSyx36AaC5zcPUsmA__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="VDG-PPIS: Virtual-Node-Enhanced
+Dual-Space Equivariant
+Graph Learning for Protein–Protein Interaction Site Prediction" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Protein–protein interaction site (PPIS) prediction
+remains
+limited by incomplete modeling of three-dimensional geometry and information
+oversquashing in deep graph models. To address these issues, we developed
+a virtual-node-enhanced dual-space equivariant graph learning framework
+for PPIS prediction (VDG-PPIS). It consists of the Euclidean and spherical-harmonic
+branches coupled through a dual-space gating mechanism, complementing
+Euclidean distance representations with angular geometric relationships.
+The routing virtual nodes aggregate global context and alleviate propagation
+bottlenecks in deep graph networks. A meta-classifier fuses prediction
+outputs from base models built on handcrafted and SaProt features
+to generate the final residue-level PPIS prediction probabilities.
+On the principal benchmark set (Test_60), VDG-PPIS achieved an area
+under the precision-recall curve (AUPRC) of 0.704 and a Matthews correlation
+coefficient (MCC) of 0.580. This framework fuses complementary geometric
+representations and facilitates feature transfer between distant residues.&lt;/span&gt;</description>
+</item>
+<item>
 <title>Calibrating Docking
 Enrichment in Pocket-Conditioned
 3D Molecular Generation</title>
@@ -4984,68 +5047,6 @@ but its closed-shell QM9 benchmark does not validate the open-shell
 species considered here, and its output is not used to rank, filter,
 or interpret the case-study records. Alchemy therefore, provides a reproducible route to bounded reaction-space
 construction and downstream graph inspection.&lt;/span&gt;</description>
-</item>
-<item>
-<title>CadreAI: Agentic
-AI for Semantically Decoupled Protein–Drug
-Design and Optimization</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c02788/5469888/CadreAI-Agentic-AI-for-Semantically-Decoupled</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c02788</guid>
-<pubDate>Fri, 13 Nov 2026 04:00:46 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c02788/1/m_ci6c02788_0006.png?Expires=2147483647&amp;amp;Signature=ezObI9DN3p9hYJfy4jgwMS4ogpF2ZDnqdMWC64IHxBso-5RxK3BGiWyC9vDg4nkdd3JU1Jyb7lXM8SOURS3azXZ4iLZQG2tAYPTWff3HXi0FJ4geP2meU7~OQzCaptpNuFDAQQDv6VHl5Z9p~Du5oe3Z-Qy-3nKgcTIj2Ks11aOjBpJ7~YxilOvU8dE4utTvuBzLbxfs9iP~gi9ZRZseNh5sv0-1gWkWdpV4gOId9-u-5Ao7wtxWLhpxfJEKS2eI0Xnf7VbRd8ScTWv-hUaf1h2Dlem~amRAZxqgx2Mqlxg5iM4Am7xKVaQWxElo36MCigkErv9QJ3Z2yI5-F0r1mg__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="CadreAI: Agentic
-AI for Semantically Decoupled Protein–Drug
-Design and Optimization" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;&lt;span style="font-style:italic;"&gt;De novo&lt;/span&gt; drug design must balance global
-drug properties
-with local structural determinants of target specificity. However,
-existing methods often reduce both objectives to local geometric optimization,
-relying on blind, reward-driven perturbations that can disrupt essential
-scaffolds and compromise overall drug-likeness. To resolve this destructive
-optimization trap, we propose CadreAI, a semantically decoupled agentic
-de novo drug design framework. CadreAI explicitly decomposes the entire
-drug design process into two independent subtasks: target-oriented
-semantic planning and plan-conditioned molecular generation. This
-strict separation mitigates potential task interference, allowing
-each module to focus exclusively on its dedicated objective without
-mutual disruption. Crucially, the strategic logic of &lt;span style="font-style:italic;"&gt;how&lt;/span&gt; to formulate these target-oriented plans is driven by Simulation-Guided
-Insight Consolidation (SGIC). To eliminate trial-and-error guessing,
-this persistent memory mechanism translates transient numerical docking
-feedback into reusable textual heuristics, allowing the agent to continuously
-learn and logically deduce subsequent structural edits. Evaluated
-on the CrossDocked2020 and DrugGen benchmarks, molecules generated
-by CadreAI achieve superior docking performance with suitable drug-likeness
-and synthetic accessibility. Additional Boltz-2 evaluations provide
-orthogonal computational validation of predicted structural plausibility
-and binding affinity. These results demonstrate that semantically
-decoupled reasoning offers a highly controllable and practical route
-for &lt;span style="font-style:italic;"&gt;in silico&lt;/span&gt; therapeutic design.&lt;/span&gt;</description>
-</item>
-<item>
-<title>Scramblases and
-Insertases Facilitate Transmembrane
-Translocation of Amphiphilic Peptides</title>
-<link>https://pubs.acs.org/jcisd8/article/doi/10.1021/acs.jcim.6c03159/5469816/Scramblases-and-Insertases-Facilitate</link>
-<guid>http://dx.doi.org/10.1021/acs.jcim.6c03159</guid>
-<pubDate>Fri, 13 Nov 2026 02:01:01 GMT</pubDate>
-<description>&lt;img src="https://acs.silverchair-cdn.com/acs/content_public/journal/jcisd8/pap/10.1021_acs.jcim.6c03159/1/m_ci6c03159_0006.png?Expires=2147483647&amp;amp;Signature=TlyKU-3XUtJ5FvBHckVFATq5KADjiG5ICqya3TeQDhpntELq-jN2A8vB0Y3qYq6j2n8CdkO4Ic4lbGSNPQ69vh91pD1xNdNUA3zumQxwB-DbQuGBxPYrnF4rgYfWsKysiYhkJiDLCljFcUkiK29jBTVHGdmtrxvo7MIusOrwRBYbAIPa43aZOUPp72exSqnYF10yzwb2HIM-jfbYqVkJVUZB4Os0NtOGVFStRn7mvsU-u2CW1zRGCTlXWvdMYODpPASYkFxNEeyhWFXfo99Pk6BwwQAnIglqOpyywgl9rSE5w8sX5Tu5m1l09c8QmdgAkxDvK~WW-7n1iml19vvsvw__&amp;amp;Key-Pair-Id=APKAIE5G5CRDK6RD3PGA" alt="Scramblases and
-Insertases Facilitate Transmembrane
-Translocation of Amphiphilic Peptides" /&gt;&lt;span class="paragraphSection"&gt;&lt;div class="boxTitle"&gt;Abstract&lt;/div&gt;Translocation of amphiphilic peptides across a lipid
-membrane requires
-getting polar groups through the hydrophobic membrane core and is
-therefore prohibitively slow in a protein-free bilayer. Here we show
-that lipid scramblases can dramatically lower this barrier, effectively
-acting as bidirectional peptide translocases. Using coarse-grained
-molecular dynamics simulations, we calculated free energy profiles
-for the translocation of a model amphiphilic peptide across phospholipid
-membranes, each containing one of six scramblases or insertases. Most
-of these proteins reduce the free energy barrier by roughly 80%. Peptide
-translocation and lipid scrambling share the same mechanism: both
-proceed along the same hydrophilic groove on the protein surface,
-and the transition of both is enabled by local membrane defects induced
-by the groove. We further show that peptide and lipid transport are
-competitive, and that peptides can inhibit or completely block phospholipid
-scrambling. Scramblases and insertases thus provide a general route
-for moving amphiphiles across membranes, and offer a molecular rationale
-for the cytosolic entry of cell-penetrating peptides.&lt;/span&gt;</description>
 </item>
 </channel>
 </rss>
